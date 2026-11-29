@@ -5,7 +5,7 @@ kisaca:
   - "TMK m. 640/3 uyarınca mirasçılardan birinin istemi üzerine sulh mahkemesi miras ortaklığına paylaşmaya kadar bir temsilci atayabilir."
   - "Öğretide aktarıldığına göre Yargıtay temsilciyi özel kayyım olarak niteler ve kayyımlığa ilişkin hükümleri kıyasen uygular."
   - "Temsilci terekeyi yönetir ve korur; terekeyi paylaştıramaz, taşınmaz satışı için öğretide sulh hukuk mahkemesinin izni aranır."
-  - "Tek mirasçının açtığı alacak davasında diğer mirasçıların katılımı, muvafakati ya da temsilci atanması için süre verilmesi gündeme gelir."
+  - "Tek mirasçının tereke adına açtığı davada diğer mirasçıların katılımı, muvafakati ya da terekeye temsilci atanması gündeme gelir."
 tarih: 2026-11-29
 alan: miras-hukuku
 dayanak:
@@ -20,6 +20,8 @@ dayanak:
     not: "Mirasın mirasbırakanın yerleşim yerinde açılması"
   - ad: "4721 sayılı Türk Medeni Kanunu m. 589"
     not: "Sulh hâkiminin tereke mallarını koruma önlemleri"
+  - ad: "4721 sayılı Türk Medeni Kanunu m. 592"
+    not: "Sulh hâkiminin resen resmen yönetim kararı"
   - ad: "4721 sayılı Türk Medeni Kanunu m. 593"
     not: "Resmen yönetimde tereke yöneticisinin ortaklığı temsili"
   - ad: "4721 sayılı Türk Medeni Kanunu m. 444"
@@ -41,6 +43,8 @@ dayanak:
     not: "Çekişmesiz yargıda yetki"
   - ad: "6100 sayılı Hukuk Muhakemeleri Kanunu m. 385"
     not: "Basit yargılama usulü ve resen araştırma"
+  - ad: "6100 sayılı Hukuk Muhakemeleri Kanunu m. 387"
+    not: "Çekişmesiz yargı kararlarına karşı istinaf"
   - ad: "6100 sayılı Hukuk Muhakemeleri Kanunu m. 388"
     not: "Çekişmesiz yargı kararlarının maddi anlamda kesin hüküm oluşturmaması"
 sss:
@@ -51,7 +55,7 @@ sss:
   - soru: "Temsilci, mirasçılar arasındaki paylaşma davasında ortaklığı temsil eder mi?"
     cevap: "Öğretide temsilcinin mirasçılar arasındaki paylaşma, tenkis ve iptal davalarında rolü olmadığı belirtilir. Bu davalarda mirasçılar kendi adlarına taraf olur. Temsilcinin alanı terekenin yönetimi, korunması ve üçüncü kişilere karşı tereke haklarının takibidir."
   - soru: "Temsilci atanması kararına karşı yeniden başvuru yapılabilir mi?"
-    cevap: "Kanunda aksine hüküm bulunmayan hâllerde çekişmesiz yargı kararları maddi anlamda kesin hüküm oluşturmaz (HMK m. 388). Bu nedenle değişen koşullar, temsilcinin değiştirilmesi ya da görevinin sona erdirilmesi için yeni bir başvuruya konu olabilir; karara karşı kanun yolları ise genel hükümlere tabidir."
+    cevap: "Kanunda aksine hüküm bulunmayan hâllerde çekişmesiz yargı kararları maddi anlamda kesin hüküm oluşturmaz (HMK m. 388). Bu nedenle değişen koşullar, temsilcinin değiştirilmesi ya da görevinin sona erdirilmesi için yeni bir başvuruya konu olabilir. Karara karşı ise hukuki yararı bulunan ilgililer, özel düzenlemeler saklı kalmak üzere, kararın öğrenilmesinden itibaren iki hafta içinde istinaf yoluna başvurabilir (HMK m. 387)."
 ---
 Birden çok mirasçının bulunduğu terekede ortak karar alınamaması, mirasın paylaşılmasından önceki dönemin en sık rastlanan sorunudur. Kira tahsil edilemez, tereke alacağı zamanaşımına yaklaşır, işletme yönetimsiz kalır; mirasçılardan biri ise ne ortak işleme imza verir ne de paylaşmaya yanaşır. TMK m. 640/3 bu kilitlenmeye karşı sulh mahkemesine miras ortaklığına temsilci atama imkânı tanır. Uygulamada aynı kurum "tereke temsilcisi" ya da "miras şirketine temsilci" adlarıyla da anılır.
 
@@ -75,7 +79,7 @@ Kanun yalnızca iki unsur arar: bir mirasçının istemi ve paylaşmanın henüz
 
 Lafız "atayabilir" der; atama hâkimin takdirindedir. Dönmez'e göre hâkim, mirasçılar arasındaki önemli çekişmeler ya da mirasçılardan biri veya birkaçına ulaşılamaması gibi sebeplerle tereke işlerinin gerçekten tıkanıp tıkanmadığını değerlendirir; olağan görüş ayrılıkları yeterli görülmez. Talepte bu nedenle somut tıkanma gösterilmelidir: tahsil edilemeyen kira, işlem yapılamayan banka hesabı, yönetilemeyen işletme, süresi işleyen alacak gibi.
 
-Talep edenin mirasçılık sıfatını ispat etmesi gerekir. Öğretide, mirasçılık belgesine ilişkin bir dava sürüyorsa bunun temsilci atanması davasında bekletici mesele yapılacağı belirtilmektedir (Dönmez, Gümüş'e atıfla). Vesayet altındaki mirasçı adına talepte vasinin hareket etmesi ve vesayet makamının izni de gündeme gelir.
+Talep edenin mirasçılık sıfatını ispat etmesi gerekir. Öğretide, mirasçılık belgesine ilişkin bir dava sürüyorsa bunun temsilci atanması davasında bekletici mesele yapılacağı belirtilmektedir (Dönmez, Gümüş'e atıfla). Dönmez'e göre talepte bulunacak mirasçı vesayet altındaysa vasinin vesayet makamından izin alması gerekir (TMK m. 462/8).
 
 Dönmez, reddi miras süresi içinde temsilci atanması talep edilmesinin mirasın örtülü olarak kabulü sayılacağını ve mirasın artık reddedilemeyeceğini belirtir. Terekenin borca batık olabileceği dosyalarda bu görüş dikkate alınmalı; ret süresi ve sonuçları için [mirasın reddi](/yazilar/mirasin-reddi-sure-ve-usul/) yazısına bakılabilir.
 
@@ -89,7 +93,7 @@ Temsilci, terekenin yönetimi ve korunması için gerekli olan her türlü hukuk
 - elatmanın önlenmesi gibi koruma davaları ile üçüncü kişilere karşı tahsil, istirdat ve benzeri davaların açılması ve takibi,
 - terekenin korunmasına ilişkin önlemlerin sulh hâkiminden istenmesi (Aydemir, İnÜHFD, C. 16, S. 2, 2025).
 
-Sınırlar da aynı ölçüde önemlidir. Durhan'a göre temsilci tereke mallarını üçüncü kişiye devredemez ve terekeyi mirasçılar arasında paylaştıramaz. Dönmez, taşınmaz satışı için TMK m. 444/1'e dayanarak sulh hukuk mahkemesinin izninin gerektiğini belirtir. M. 444'e göre vesayette taşınmaz satışı açık artırmayla yapılır ve ihale vesayet makamının onamasıyla tamamlanır. Dönmez kefalet, bağışlama, devir ve takyit gibi olağan dışı işlemler için de özel yetki gerektiğini, bu yetkinin atamayla birlikte ya da sonradan mahkemece verilebileceğini savunur.
+Sınırlar da aynı ölçüde önemlidir. Durhan'a göre temsilci tereke mallarını üçüncü kişiye devredemez ve terekeyi mirasçılar arasında paylaştıramaz. Dönmez, TMK m. 444'ün kıyasen uygulanmasına dayanarak taşınmaz satışı için sulh hukuk mahkemesinin izninin gerektiğini belirtir. M. 444'e göre vesayette taşınmaz satışı vesayet makamının talimatıyla ve ancak vesayet altındaki kişinin menfaati gerektirdiğinde mümkündür; satış kural olarak açık artırmayla yapılır ve ihale vesayet makamının onamasıyla tamamlanır. Dönmez bağışlama, devir ve takyit gibi olağan dışı işlemler için de mahkemece özel yetki tanınması gerektiğini, bu yetkinin atamayla birlikte ya da sonradan verilebileceğini savunur; kefalet için ise bütün mirasçıların kanuni şekle uygun yetki vermesini arar.
 
 Dönmez'in aktardığına göre Yargıtay birçok kararında yalnızca belirli bir mal için sınırlı yetkili temsilci atanmasını kabul etmemiştir; yazar bunun mümkün olması gerektiğini savunur. Talep bu nedenle kanaatimizce terekenin bütünü için kurulmalı, belirli işlemler için özel yetki ayrıca istenmelidir.
 
@@ -99,7 +103,7 @@ Temsilcinin atanmasının mirasçıların yetkisine etkisi tartışmalıdır. D�
 
 Temsilcinin yaptığı hukuki işlemlerden doğan sorumluluk mirasçılara aittir (Durhan, 2022). Terekeye ait borçlardan mirasçılar müteselsilen sorumlu olduğundan (m. 641/1), temsilcinin tereke adına üstlendiği borçlar da kanaatimizce bu kapsamda değerlendirilir. Mirasçıların sorumluluğunun genel çerçevesi için [mirasçıların borçlardan sorumluluğu](/yazilar/mirascilarin-borclardan-sorumlulugu/) yazısına bakılabilir.
 
-İç ilişkide temsilci özenle hareket etmekle yükümlüdür. Dönmez, özen ölçüsünü vekilin özen borcuna kıyasla belirler; zararın bütün terekeyi mi yoksa yalnız bir mirasçıyı mı etkilediğine göre sorumluluğun kime karşı doğacağını ayırır. Temsilcinin işleri kural olarak bizzat görmesi gerekir, uzman yardımı alabilir. Yazar ayrıca temsilcinin tereke mal, hak ve borçlarının dökümünü çıkarması ve belgelere dayanan hesabı her üç ayda bir mirasçılara ve sulh hâkimine vermesi gerektiğini, ilgili tüzük hükmüne dayanarak belirtir. Atama zilyetliği kendiliğinden geçirmez; temsilci malların teslimini mirasçılardan ister, verilmezse dava yoluna gider.
+İç ilişkide temsilci özenle hareket etmekle yükümlüdür. Dönmez, özen ölçüsünü vekilin özen borcuna kıyasla belirler; zararın bütün terekeyi mi yoksa yalnız bir mirasçıyı mı etkilediğine göre sorumluluğun kime karşı doğacağını ayırır. Temsilcinin işleri kural olarak bizzat görmesi gerekir, uzman yardımı alabilir. Yazar ayrıca temsilcinin tereke mal, hak ve borçlarının dökümünü çıkarması ve belgelere dayanan hesabı her üç ayda bir mirasçılara ve sulh hâkimine vermesi gerektiğini, Türk Medeni Kanununun Velayet, Vesayet ve Miras Hükümlerinin Uygulanmasına İlişkin Tüzük'e dayanarak belirtir. Atama zilyetliği kendiliğinden geçirmez; temsilci malların teslimini mirasçılardan ister, verilmezse dava yoluna gider.
 
 Görevden alma için TMK m. 483'ün kıyasen uygulanacağı öğretide kabul edilmektedir (Dönmez). M. 483'e göre görevini ağır surette savsaklayan, yetkilerini kötüye kullanan, güveni sarsıcı davranışlarda bulunan ya da borç ödemede acze düşen vasi görevden alınır; yetersizlik sebebiyle menfaatler tehlikeye düşerse kusur aranmaz. Temsilcinin görevi paylaşmaya kadar sürer; atama sebebi ortadan kalkmışsa mirasçıların talebiyle de sona erdirilebilir.
 
@@ -109,7 +113,7 @@ M. 640/4 her mirasçıya terekedeki hakların korunmasını isteme imkânı veri
 
 Durhan'ın aktardığı kararlara göre terekeye dahil taşınmaza elatmanın önlenmesi davası mirasçılardan herhangi biri tarafından açılabilir; ecrimisil davası ise terekedeki hakların korunmasıyla ilgili görülmediğinden birlikte hareketi gerektirir. Tapu iptali ve tescil talebi de bütün mirasçıların haklarını kapsayan ve onlar adına tasarrufu gerektiren bir talep olarak nitelendirilmiştir. Ketmi verese davalarında da tüm mirasçıların davaya katılımının sağlanması veya m. 640/3 uyarınca terekeye temsilci atanması gerektiği belirtilmektedir (Akbıyık, Prof. Dr. Bülent Tahiroğlu'na Armağan).
 
-Tek mirasçının tereke adına açtığı alacak davasında uygulamanın çizgisi buradan çıkar. Öğretide aktarılan bir Yargıtay kararına göre böyle bir davada diğer mirasçıların davaya katılmasının sağlanması ya da açılan davaya muvafakatlerinin alınması gerekir; bu eksiklik giderilmeden davacı tereke adına tek başına dava açamaz (Durhan, 2022). Eksiklik dava hemen reddedilmeden giderilmeye çalışılır: davacıya diğer mirasçıların katılımını veya muvafakatini sağlaması ya da sulh hukuk mahkemesinden temsilci atanmasını istemesi için süre verilir.
+Tek mirasçının tereke adına açtığı davalarda uygulamanın çizgisi buradan çıkar. Öğretide aktarılan bir Yargıtay kararında, tereke adına tapu iptali ve tescil isteyen tek mirasçı bakımından diğer mirasçıların davaya katılmasının sağlanması ya da açılan davaya muvafakatlerinin alınması, aksi hâlde terekeye temsilci atanarak davanın temsilci aracılığıyla yürütülmesi gerektiği belirtilmiştir (Durhan, 2022). Kanaatimizce aynı çizgi, koruma kapsamına girmeyen tereke alacağı davalarında da geçerlidir ve eksiklik davanın hemen reddine değil, davacıya diğer mirasçıların katılımını veya muvafakatini sağlaması ya da sulh hukuk mahkemesinden temsilci atanmasını istemesi için süre verilmesine yol açmalıdır.
 
 Temsilci atanması ayrı bir sulh hukuk dosyasında yürüdüğünden esas mahkeme bu dosyanın sonucunu bekler. Kanaatimizce bunun usul çerçevesi bekletici soruna ilişkin HMK m. 165'tir: bir davanın sonuçlandırılması başka bir davanın çözümüne bağlıysa mahkeme ilgili tarafa görevli mahkemeye başvurması için uygun bir süre verir; bu sürede başvurulmazsa ilgili taraf bu husustaki iddiasından vazgeçmiş sayılarak esas dava hakkında karar verilir (m. 165/2). Kurumun genel işleyişi için [hukuk davasında ön sorun ve bekletici sorun](/yazilar/hukuk-davasinda-on-sorun-ve-bekletici-sorun/) yazısına bakılabilir. Atanan temsilci davayı takip eder ya da önceki işlemlere onay verir; bu aşamadan sonra dosya kaldığı yerden yürür.
 
@@ -117,7 +121,7 @@ Temsilci atanması ayrı bir sulh hukuk dosyasında yürüdüğünden esas mahke
 
 Temsilci atanması ortaklığı sona erdirmez, yalnızca paylaşmaya kadar yönetilebilir hâle getirir. Ortaklığı sona erdiren yol, sözleşme veya kanun gereği ortaklığı sürdürme yükümlülüğü yoksa her mirasçının her zaman isteyebildiği paylaşmadır (m. 642/1). Paylaşma davasında ve ortaklığın giderilmesinde mirasçılar kendi adlarına taraf olur; öğretide temsilcinin mirasçılar arasındaki paylaşma, tenkis ve iptal davalarında rolü olmadığı belirtilir (Dönmez). Bu davaların şartları için [ortaklığın giderilmesi davası](/yazilar/ortakligin-giderilmesi-izale-i-suyu-davasi/) yazısına bakılabilir.
 
-Resmen yönetimle fark, atamanın sebebinde ve resen yapılıp yapılamamasındadır. Sulh hâkimi koruma önlemlerini istem üzerine veya resen alır (m. 589/1); resmen yönetim kanunda sayılan hâllerde resen kararlaştırılır ve tereke yöneticisi görevine giren hususlarda miras ortaklığının temsilcisidir, ortaklık aleyhine açılan davalarda ve icra takiplerinde ortaklığı temsil eder (m. 593). M. 640/3'teki temsilci ise mirasçılar belli olduğu hâlde ortaklığın işleyemediği durumlar için ve ancak istem üzerine atanır. Durhan, mirasbırakanın vasiyeti yerine getirme görevlisi atadığı ya da mahkemenin tereke yöneticisi görevlendirdiği hâllerde temsilci atanmasına gerek olmadığını belirtir.
+Resmen yönetimle fark, atamanın sebebinde ve resen yapılıp yapılamamasındadır. Sulh hâkimi koruma önlemlerini istem üzerine veya resen alır (m. 589/1); resmen yönetim kanunda sayılan hâllerde resen kararlaştırılır (m. 592) ve tereke yöneticisi görevine giren hususlarda miras ortaklığının temsilcisidir, ortaklık aleyhine açılan davalarda ve icra takiplerinde ortaklığı temsil eder (m. 593). M. 640/3'teki temsilci ise mirasçılar belli olduğu hâlde ortaklığın işleyemediği durumlar için ve ancak istem üzerine atanır. Durhan, mirasbırakanın vasiyeti yerine getirme görevlisi atadığı ya da mahkemenin tereke yöneticisi görevlendirdiği hâllerde artık temsilci atanamayacağını belirtir.
 
 Mirasçıların sözleşmeyle bir temsilci belirlemesi de mümkündür; ancak bu oybirliği gerektirir ve sözleşmeyle belirlenen temsilci mirasçılarca azledilebilir, mahkeme denetimine tabi değildir (Dönmez; Durhan). Temsilciye ihtiyaç uzun süreli değilse elbirliğinin paylı mülkiyete dönüştürülmesi de değerlendirilebilir.
 
@@ -125,21 +129,21 @@ Mirasçıların sözleşmeyle bir temsilci belirlemesi de mümkündür; ancak bu
 
 Görevli mahkeme: TMK m. 640/3 açıkça sulh mahkemesini görevlendirir. Çekişmesiz yargı işlerinde de görevli mahkeme, aksine bir düzenleme bulunmadığı sürece sulh hukuk mahkemesidir (HMK m. 383).
 
-Niteliği: Temsilci atanması HMK m. 382/2'de sayılan işler arasında yer almaz; m. 382/2-c'deki miras hukukuna ilişkin dokuz işten hiçbiri bu konuyu içermez. Öğretide işin çekişmesiz yargı işi olduğu kabul edilmektedir (Dönmez). Bunun hasımsız başvuru anlamına gelmediği, diğer mirasçıların baştan karşı taraf olarak gösterilmesi gerektiği de vurgulanır.
+Niteliği: Temsilci atanması HMK m. 382/2'de sayılan işler arasında yer almaz; m. 382/2-c'deki miras hukukuna ilişkin dokuz işten hiçbiri bu konuyu içermez. Öğretide işin çekişmesiz yargı işi olduğu kabul edilmektedir (Dönmez, Gümüş ve Oruç'a atıfla). Bunun hasımsız başvuru anlamına gelmediği, diğer mirasçıların baştan karşı taraf olarak gösterilmesi gerektiği de vurgulanır.
 
-Yetkili mahkeme: TMK m. 576/1'e göre miras, malvarlığının tamamı için mirasbırakanın yerleşim yerinde açılır; m. 576/2'deki yetki kuralı ise iptal, tenkis, paylaştırma ve istihkak davalarını sayar, temsilci atanmasını anmaz. Çekişmesiz yargıda genel kural, talepte bulunanın veya ilgililerden birinin oturduğu yer mahkemesinin yetkisidir (HMK m. 384). Öğretide temsilci atanması talebinde mirasbırakanın son yerleşim yeri sulh hukuk mahkemesinin yetkili olduğu belirtilmektedir (Durhan; Dönmez). Kanaatimizce yetki itirazıyla vakit kaybetmemek için başvuru mirasbırakanın son yerleşim yerinde yapılmalıdır.
+Yetkili mahkeme: TMK m. 576/1'e göre miras, malvarlığının tamamı için mirasbırakanın yerleşim yerinde açılır; m. 576/2'deki yetki kuralı ise iptal, tenkis, paylaştırma ve istihkak davalarını sayar, temsilci atanmasını anmaz. Çekişmesiz yargıda genel kural, talepte bulunanın veya ilgililerden birinin oturduğu yer mahkemesinin yetkisidir (HMK m. 384). Öğretide temsilci atanması talebinde mirasbırakanın son yerleşim yeri sulh hukuk mahkemesinin yetkili olduğu belirtilmektedir (Durhan; Dönmez). Türk Medeni Kanununun Velayet, Vesayet ve Miras Hükümlerinin Uygulanmasına İlişkin Tüzük de temsilci atanması isteminin mirasbırakanın yerleşim yeri sulh hâkimine yapılacağını öngörür. Kanaatimizce yetki itirazıyla vakit kaybetmemek için başvuru mirasbırakanın son yerleşim yerinde yapılmalıdır.
 
 Yargılama usulü: Çekişmesiz yargı işlerinde niteliğine uygun düştüğü ölçüde basit yargılama usulü uygulanır ve aksine hüküm yoksa resen araştırma ilkesi geçerlidir (HMK m. 385/1-2). Öğretide aktarıldığına göre Yargıtay duruşma yapılarak karar verilmesini zorunlu görmektedir (Dönmez).
 
 Süre ve dava şartı: Kanun temsilci atanmasını bir süreye bağlamaz; istem paylaşmaya kadar yapılabilir. M. 640/3'te özel bir dava şartı öngörülmemiştir.
 
-Harç ve giderler: Talep bir para alacağı içermediğinden kanaatimizce maktu harca tabidir; tutar her yıl yeniden belirlenir. Öğretide temsilcilik giderlerinin terekeden karşılandığı belirtilir (Dönmez).
+Harç ve giderler: Talep bir para alacağı içermediğinden kanaatimizce maktu harca tabidir; tutar her yıl yeniden belirlenir. Öğretide temsilcilik giderlerinin terekeden karşılandığı belirtilir (Dönmez); anılan Tüzük, tereke yetmezse giderlerin talep eden mirasçıca karşılanacağını öngörür.
 
 İspat: Talep eden mirasçılık sıfatını mirasçılık belgesiyle, tıkanmayı ise tapu ve banka kayıtları, kira sözleşmeleri, ihtarnameler ve mirasçılar arasındaki yazışmalarla ortaya koyar. Mirasçılık belgesinin nasıl alınacağı [mirasçılık belgesi](/yazilar/mirascilik-belgesi-veraset-ilami-nasil-alinir/) yazısında anlatılmıştır.
 
 Tedbir: Atama beklenirken acil bir koruma ihtiyacı varsa her mirasçı m. 640/4'e dayanarak terekedeki hakların korunmasını isteyebilir; sulh hâkiminin m. 589'daki koruma önlemleri de ayrıca talep edilebilir.
 
-Kararın niteliği ve kanun yolu: Kanunda aksine hüküm bulunmayan hâllerde çekişmesiz yargı kararları maddi anlamda kesin hüküm oluşturmaz (HMK m. 388). Öğretide temsilci atanması kararının yenilik doğuran nitelikte olduğu ve bütün mirasçıları bağladığı belirtilir (Dönmez). Kanun yolu genel hükümlere tabidir.
+Kararın niteliği ve kanun yolu: Kanunda aksine hüküm bulunmayan hâllerde çekişmesiz yargı kararları maddi anlamda kesin hüküm oluşturmaz (HMK m. 388). Öğretide temsilci atanması kararının yenilik doğuran nitelikte olduğu ve bütün mirasçılar için sonuç doğurduğu belirtilir (Dönmez). Karara karşı hukuki yararı bulunan ilgililer, özel düzenlemeler saklı kalmak üzere, kararın öğrenilmesinden itibaren iki hafta içinde istinaf yoluna başvurabilir (HMK m. 387).
 
 ## Dilekçede ve dosyada dikkat edilecekler
 
@@ -161,4 +165,4 @@ Sık yapılan hatalar:
 - Atamadan sonra temsilciyi devre dışı bırakarak mirasçılarca tasarruf işlemi yapmak.
 - Borca batık olma ihtimali olan terekede ret süresi dolmadan, sonuçlarını değerlendirmeden talepte bulunmak.
 
-Karşı tarafın muhtemel savunmaları şunlardır: ortaklıkta gerçek bir tıkanma olmadığı, talep edenin mirasçı olmadığı veya mirasçılığın tartışmalı olduğu, vasiyeti yerine getirme görevlisi ya da tereke yöneticisi bulunduğu için temsilciye gerek olmadığı, önerilen kişinin tarafsız olmadığı ve sorunun paylaşma davasıyla çözülmesi gerektiği. Esas davada ise davalı, tek mirasçının dava ehliyetine itiraz ederek davanın reddini isteyecektir. Davacının buna karşı ilk itirazda süre talep etmesi ve temsilci başvurusunu gecikmeden yapması, davanın usulden reddedilmesi riskini azaltır.
+Karşı tarafın muhtemel savunmaları şunlardır: ortaklıkta gerçek bir tıkanma olmadığı, talep edenin mirasçı olmadığı veya mirasçılığın tartışmalı olduğu, vasiyeti yerine getirme görevlisi ya da tereke yöneticisi bulunduğu için temsilciye gerek olmadığı, önerilen kişinin tarafsız olmadığı ve sorunun paylaşma davasıyla çözülmesi gerektiği. Esas davada ise davalı, tek mirasçının tereke adına tek başına dava açamayacağını ileri sürerek davanın reddini isteyecektir. Davacının buna karşı ilk fırsatta süre talep etmesi ve temsilci başvurusunu gecikmeden yapması, davanın usulden reddedilmesi riskini azaltır.
