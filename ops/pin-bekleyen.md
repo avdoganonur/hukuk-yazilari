@@ -54,3 +54,5 @@ Son planlanan pin: 15.11.2026 11:00 (garanti-sozlesmesi-ve-teminat-mektubu). Met
 - isverenin-talimat-hakki-ve-sinirlari (27.11)
 - tehlike-sorumlulugu-tbk-71 (28.11)
 - imar-planina-itiraz-ve-iptal-davasi (28.11)
+- miras-ortakligina-temsilci-atanmasi (29.11)
+- hukuk-davasinda-on-inceleme (29.11)
