@@ -104,7 +104,7 @@ Dilekçe aşamasında isim bildirmenin ayrı bir riski vardır. Öğretide, list
 
 HMK m. 243/1 tanık listesinin işlevini kısmen yumuşatır. Tanık davetiyeyle çağrılır; ancak davetiye gönderilmeden taraflarca hazır bulundurulan tanık da dinlenir. Tanık listesi için kesin süre verilmiş ve dinlenme günü belirlenmişse, liste verilmemiş olsa dahi taraf o duruşmada hazır bulundurursa tanıklar dinlenir. Öğretide bu imkânın yalnız hiç liste verilmemiş hâlde kullanılabileceği, listede yer almayan ek tanığın bu yolla dinletilemeyeceği belirtilmektedir.
 
-Sonradan delil gösterme yasağı (m. 145) tanık için de geçerlidir. Taraflar kanunda belirtilen süreden sonra delil gösteremez; mahkeme ancak sonradan gösterme yargılamayı geciktirme amacı taşımıyor veya tarafın ihmalinden kaynaklanmıyorsa sonradan gösterilmesine izin verebilir.
+Sonradan delil gösterme yasağı (m. 145) tanık için de geçerlidir. Taraflar kanunda belirtilen süreden sonra delil gösteremez; mahkeme ancak sonradan gösterilmesi yargılamayı geciktirme amacı taşımıyor veya süresinde ileri sürülememesi ilgili tarafın kusurundan kaynaklanmıyorsa sonradan delil gösterilmesine izin verebilir.
 
 ## Tanığın çağrılması ve tanık sayısı
 
