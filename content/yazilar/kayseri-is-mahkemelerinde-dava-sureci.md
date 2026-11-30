@@ -66,7 +66,7 @@ Bu yazı, Kayseri'de bir iş davası açacak ya da savunacak meslektaş için s�
 
 Uygulamada görev tartışması çoğunlukla birinci bentte çıkar. Belirleyici olan, uyuşmazlığın iş ilişkisinden kaynaklanıp kaynaklanmadığıdır. Kıdem ve ihbar tazminatı, ücret, fazla çalışma, yıllık izin ücreti, işe iade ve işverenin işçiden alacağı bu kapsamdadır. Buna karşılık taraflar arasında iş ilişkisi dışında kurulmuş bir kira, satış veya ödünç ilişkisinden doğan alacak, taraflardan biri işçi olsa da genel mahkemelerin görevine girer. Kanaatimizce dilekçede talebin iş ilişkisiyle bağlantısı somut olarak kurulmalıdır; aksi hâlde davalı görev itirazıyla dosyayı ilk duruşmada bölebilir.
 
-Görev bir dava şartıdır (HMK m. 114/1-c) ve mahkemece kendiliğinden gözetilir. Asliye hukuk mahkemesinde genel hükümlere göre açılan bir iş davası, il merkezinde iş mahkemesi bulunduğu sürece görevsizlikle sonuçlanır. Bu, Kayseri merkezde çalışan meslektaş için basit ama sık rastlanan bir hatadır: işçinin iş ilişkisine dayanan ancak tazminat hukuku görünümündeki taleplerinin, örneğin işçinin kişilik haklarına saldırıdan doğan manevi tazminatın, iş ilişkisinden doğduğu gözden kaçırılabilir.
+Görev bir dava şartıdır (HMK m. 114/1-c) ve mahkemece kendiliğinden gözetilir. Asliye hukuk mahkemesinde genel hükümlere göre açılan bir iş davası, il merkezinde iş mahkemesi bulunduğu sürece görevsizlikle sonuçlanır. Bu, Kayseri merkezde dava açan meslektaş için basit ama gözden kaçabilen bir hatadır: işçinin iş ilişkisine dayanan ancak tazminat hukuku görünümündeki taleplerinin, örneğin işçinin kişilik haklarına saldırıdan doğan manevi tazminatın, iş ilişkisinden doğduğu gözden kaçırılabilir.
 
 ## Yetki ve Kayseri'de iş mahkemesi bulunmayan yerler
 
@@ -92,7 +92,7 @@ Uygulamada sık tartışılan nokta, arabuluculuk başvurusunda yer almayan bir 
 
 ## Dava dilekçesi ve basit yargılama usulü
 
-İş mahkemelerinde basit yargılama usulü uygulanır (7036 m. 7/1). Bu tercih, dilekçe aşamasını yazılı yargılamadan belirgin biçimde kısaltır ve bir meslektaşın en çok hata yaptığı yer de burasıdır.
+İş mahkemelerinde basit yargılama usulü uygulanır (7036 m. 7/1). Bu tercih, dilekçe aşamasını yazılı yargılamadan belirgin biçimde kısaltır ve usul hatalarının sık görüldüğü aşama da burasıdır.
 
 - Dilekçeler: Taraflar cevaba cevap ve ikinci cevap dilekçesi veremez (HMK m. 317/3). Davacının cevaba karşı söyleyeceklerini ilk duruşmada ya da beyan dilekçesiyle sınırlı olarak dile getirmesi gerekir; iddianın genişletilmesi yasağı bu beyanlar için de geçerlidir.
 - Cevap süresi: Dava dilekçesinin tebliğinden itibaren iki haftadır. Cevabın bu sürede hazırlanması çok zor veya imkânsızsa, süre içinde başvuran davalıya bir defaya mahsus olmak ve iki haftayı geçmemek üzere ek süre verilebilir (HMK m. 317/2).
@@ -134,15 +134,15 @@ Dava dilekçesi, cevap dilekçesi, beyanlar ve istinaf dilekçesi UYAP üzerinde
 - Süreler: Arabuluculukta geçen süre zamanaşımını durdurur. Alacak kalemlerinin zamanaşımı ayrı yazıda ele alınmıştır.
 - Harç: Alacak talepleri için nispi harç alınır; tutarlar her yıl yeniden belirlendiğinden dava tarihindeki tarife esas alınır.
 - İspat: Her talebin vakıası, ispat yükü ve delili ayrı değerlendirilir (7036 m. 7). Ödeme savunmasının ispatı işverendedir; fazla çalışma ve gerçek ücret gibi vakıaları ise kural olarak işçi ispat eder.
-- Geçici hukuki koruma: Muaccel işçilik alacakları için genel şartlarla ihtiyati haciz istenebilir; işverenin malvarlığını elden çıkarma ihtimali somut olgularla gösterilmelidir.
-- Kanun yolu: HMK'nın kanun yollarına ilişkin hükümleri uygulanır; kanun yolu süresi ilamın taraflara tebliğinden itibaren başlar ve kararlar ivedilikle incelenir (7036 m. 7). İstinaf süresi iki haftadır (HMK m. 345). İşe iade davasında bölge adliye mahkemesi kesin olarak karar verir (4857 m. 20/3; 7036 m. 8). Parasal kesinlik ve temyiz sınırları her yıl güncellendiğinden ve HMK m. 362 7589 sayılı Kanunla değiştirildiğinden, karar tarihindeki güncel metin kontrol edilmelidir.
+- Geçici hukuki koruma: Vadesi gelmiş ve rehinle güvence altına alınmamış işçilik alacakları için genel şartlarla ihtiyati haciz istenebilir; alacağın varlığı mahkemeye kanaat verecek delillerle gösterilmelidir.
+- Kanun yolu: HMK'nın kanun yollarına ilişkin hükümleri uygulanır; kanun yolu süresi ilamın taraflara tebliğinden itibaren başlar ve kararlar ivedilikle incelenir (7036 m. 7). İstinaf süresi iki haftadır (HMK m. 345). İşe iade davasında bölge adliye mahkemesi kesin olarak karar verir (4857 m. 20/3; 7036 m. 8). Parasal kesinlik ve temyiz sınırları her yıl güncellendiğinden ve HMK m. 362'ye 7589 sayılı Kanunla yeni bir fıkra eklendiğinden, karar tarihindeki güncel metin kontrol edilmelidir.
 - İstinaf mercii: Kayseri Bölge Adliye Mahkemesi 02.09.2019'da faaliyete başlamıştır ve yargı çevresi Kayseri, Nevşehir, Niğde, Sivas ve Yozgat illerini kapsar. Mahkemenin 2023 ve 2024 yılı faaliyet raporlarında, iş mahkemelerince veya iş mahkemesi sıfatıyla verilen hüküm ve kararlar iş ve sosyal güvenlik hukuku ihtisas alanıyla 7. ve 8. Hukuk Dairelerine verilmiştir. İş bölümü yeniden belirlenebildiğinden güncel karar Adalet Bakanlığının resmî sitesinden kontrol edilmelidir. Süreler ve katılma yoluyla başvuru [istinaf ve temyiz süreleri yazısında](/yazilar/hukuk-davalarinda-istinaf-ve-temyiz-sureleri/) anlatılmıştır.
 
 ## Dilekçede ve dosyada dikkat edilecekler
 
 İşçi vekilinin dava dilekçesinde talep sonucu, her alacak kalemi için ayrı tutar, faiz başlangıcı ve faiz türü gösterilerek kurulmalıdır. Kısmi dava açılıyorsa hangi tutarın kısmi olarak istendiği ve artırım hakkının saklı tutulduğu açıkça yazılmalıdır. Arabuluculuk son tutanağının tarihi ve numarası dilekçede belirtilmeli, başvuruda sayılan kalemler ile davada istenen kalemlerin örtüştüğü kontrol edilmelidir.
 
-Kayseri'deki iş davalarında sık rastlanan usul hataları şunlardır:
+İş davalarında sık rastlanan usul hataları şunlardır:
 
 - İl merkezinde iş mahkemesi varken davanın asliye hukuk mahkemesinde genel sıfatla açılması.
 - İlçede açılan davada asliye hukuk mahkemesinin iş mahkemesi sıfatının dilekçede ve tensipte gösterilmemesi.

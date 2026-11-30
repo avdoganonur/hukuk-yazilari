@@ -84,7 +84,7 @@ Kuruma başvuru, dava yolunun ön şartıdır. Sosyal güvenlik mevzuatından do
 
 ## Geçici iş göremezlik ödeneği ve sürekli iş göremezlik geliri
 
-İş kazasından sonra istirahat raporu alan işçiye, rapor süresinin her günü için geçici iş göremezlik ödeneği verilir (5510 m. 18). İş kazasında, hastalıktan farklı olarak, ödenek raporun ilk gününden başlar ve önceden belirli bir prim gün sayısı aranmaz. Ödeneğin oranı ve raporlu dönemde iş sözleşmesinin durumu [geçici iş göremezlik ödeneği](/yazilar/gecici-is-goremezlik-odenegi/) yazısında anlatılmıştır.
+İş kazasından sonra istirahat raporu alan işçiye, rapor süresinin her günü için geçici iş göremezlik ödeneği verilir (5510 m. 18). İş kazasında, hastalık hâlinden farklı olarak, ödenek için önceden belirli bir prim gün sayısı aranmaz. Ödeneğin oranı ve raporlu dönemde iş sözleşmesinin durumu [geçici iş göremezlik ödeneği](/yazilar/gecici-is-goremezlik-odenegi/) yazısında anlatılmıştır.
 
 Tedavi sona erdikten sonra kalıcı bir kayıp varsa sürekli iş göremezlik geliri gündeme gelir. 5510 m. 19'a göre meslekte kazanma gücünün en az yüzde on oranında azaldığı Kurum Sağlık Kurulunca tespit edilen sigortalı bu gelire hak kazanır. Tam iş göremezlik hâlinde gelir, sigortalının aylık kazancının yüzde yetmişi üzerinden bağlanır; kısmi iş göremezlikte tam gelir gibi hesaplanıp iş göremezlik oranında ödenir. Sigortalının başkasının sürekli bakımına muhtaç olduğu durumda bu oran yüzde yüz olarak uygulanır.
 
@@ -94,7 +94,7 @@ SGK'nın ödediği ödenek ve bağladığı gelir, işverenin tazminat sorumlulu
 
 ## Maluliyet oranının belirlenmesi ve itiraz
 
-Sürekli iş göremezlik geliri de işverenden istenecek maddi tazminat da büyük ölçüde meslekte kazanma gücü kaybı oranına, uygulamadaki adıyla maluliyet oranına dayanır. Oranı ilk olarak Kurum Sağlık Kurulu belirler. 5510 m. 19, kayıp oranının sonradan yeniden tespit edilebileceğini de öngörür; tedavinin devam ettiği ya da iyileşmenin beklendiği durumlarda kontrol muayenesi yapılarak oran değişebilir.
+Sürekli iş göremezlik geliri de işverenden istenecek maddi tazminat da büyük ölçüde meslekte kazanma gücü kaybı oranına, uygulamadaki adıyla maluliyet oranına dayanır. Oranı ilk olarak Kurum Sağlık Kurulu belirler. 5510 m. 19, sürekli iş göremezlik geliri bağlanmış sigortalının yeniden tedavi ettirilmesi hâlinde kayıp oranının yeniden belirlenmesini de öngörür; uygulamada kontrol muayenesine bağlanan oranlar da sonradan değişebilir.
 
 Uygulamada izlenen yol şöyle özetlenebilir. Kurum kararına karşı Sosyal Sigorta Yüksek Sağlık Kuruluna itiraz edilir. Yargıtay uygulamasında aktarıldığına göre Yüksek Sağlık Kurulu kararı Kurumu bağlar, ancak diğer ilgilileri bağlamaz; bu karara itiraz edildiğinde inceleme Adli Tıp Kurumu aracılığıyla yaptırılır. Dosyadaki raporlar arasında oran ya da başlangıç tarihi yönünden çelişki varsa, bu çelişki Adli Tıp Kurumu üst kurulundan rapor alınarak giderilmeden hüküm kurulmamalıdır.
 
