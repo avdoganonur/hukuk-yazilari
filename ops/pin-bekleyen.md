@@ -56,3 +56,5 @@ Son planlanan pin: 15.11.2026 11:00 (garanti-sozlesmesi-ve-teminat-mektubu). Met
 - imar-planina-itiraz-ve-iptal-davasi (28.11)
 - miras-ortakligina-temsilci-atanmasi (29.11)
 - hukuk-davasinda-on-inceleme (29.11)
+- tapu-kaydinin-duzeltilmesi-davasi (30.11)
+- yabanci-unsurlu-bosanmada-uygulanacak-hukuk (30.11)
