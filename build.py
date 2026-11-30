@@ -491,16 +491,18 @@ def tum_yazilar(yazilar: list[dict]) -> str:
 
 
 def konu_sayfasi(anahtar: str, ad: str, yazilar: list[dict], tumu: list[dict]) -> str:
+    tanit = (SITE.get("konu_tanitim") or {}).get(anahtar, {})
     icerik = f"""<section class="kap sayfa-bas">
   <p class="ust-baglanti"><a href="/yazilar/">Tüm yazılar</a></p>
-  <h1>{e(ad)}</h1>
+  <h1>{e(tanit.get("h1", ad))}</h1>
+  {"".join(f'<p class="sayfa-acik">{e(par)}</p>' for par in tanit.get("giris", []))}
   <p class="sayfa-acik">{len(yazilar)} yazı.</p>
   <nav class="konu-serit" aria-label="Konulara göre">{konu_menusu(tumu, anahtar)}</nav>
 </section>
 <section class="kap liste-bolum">{liste(yazilar, 2)}</section>
 <script>(function(){{var a=document.querySelector('.konu-serit [aria-current="page"]');if(!a)return;var s=a.closest('.konu-serit');if(s.scrollWidth<=s.clientWidth)return;s.scrollLeft=a.offsetLeft-(s.clientWidth-a.offsetWidth)/2;}})();</script>"""
-    return sayfa(baslik=f"{ad} yazıları",
-                 aciklama=f"{SITE['ad']}: {ad.lower()} alanında hukukçu olmayan okurlar için yazılar.",
+    return sayfa(baslik=tanit.get("baslik", f"{ad} yazıları"),
+                 aciklama=tanit.get("aciklama", f"{SITE['ad']}: {ad.lower()} alanında hukukçu olmayan okurlar için yazılar."),
                  yol=f"/konu/{anahtar}/", icerik=icerik, aktif="yazilar")
 
 

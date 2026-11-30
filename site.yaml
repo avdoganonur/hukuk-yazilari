@@ -39,3 +39,13 @@ alanlar:
   tuketici-hukuku: "Tüketici hukuku"
   tazminat-hukuku: "Tazminat hukuku"
   vergi-hukuku: "Vergi ve idare hukuku"
+
+# Konu sayfalarının başlık/açıklama/giriş metni (Onur 30.11.2026: iş hukukuna ağırlık). Reklam yasağına uygun, bilgilendirici.
+konu_tanitim:
+  is-hukuku:
+    baslik: "İş Hukuku ve İşçi Hakları Yazıları – Kayseri"
+    h1: "İş hukuku ve işçi hakları"
+    aciklama: "Kıdem ve ihbar tazminatı, fazla çalışma, işe iade, iş kazası, zorunlu arabuluculuk ve Kayseri iş mahkemelerinde görülen işçi–işveren uyuşmazlıklarına ilişkin hukuk yazıları."
+    giris:
+      - "Bu bölümde işçi ile işveren arasındaki uyuşmazlıklara ilişkin yazılar yer alır: kıdem ve ihbar tazminatı, ücret ve fazla çalışma alacakları, işe iade davası, iş kazası ve meslek hastalığı, sigortasız çalışma ve hizmet tespiti, iş hukukunda zorunlu arabuluculuk."
+      - "Yazılar Türk iş hukukuna ilişkin genel bilgilendirme metinleridir; Kayseri ve çevresindeki iş mahkemelerinde izlenen usule ilişkin notlar da içerir. Somut bir uyuşmazlık için dosyanın kendi belgeleriyle değerlendirilmesi gerekir."
