@@ -7,6 +7,7 @@ kisaca:
   - "Boşanma davasında istenmeyen tazminat, hükmün kesinleşmesinden itibaren bir yıllık zamanaşımı süresi içinde ayrı davayla istenebilir."
   - "Tazminat talepleri değeri belli talepler olduğundan nispi harca tabidir ve talep sonucunda miktar açıkça gösterilmelidir."
 tarih: 2026-10-31
+guncelleme: 2026-11-30
 alan: aile-hukuku
 dayanak:
   - ad: "4721 sayılı Türk Medeni Kanunu m. 174"
@@ -66,7 +67,7 @@ sss:
   - soru: "Anlaşmalı boşanmada tazminattan feragat edilmesi geçerli midir?"
     cevap: "Maddi ve manevi tazminat talepleri tarafların serbestçe tasarruf edebileceği haklardır; protokolde feragat ya da belirli bir miktar üzerinde uzlaşma mümkündür. Ancak boşanmanın fer'î sonuçlarına ilişkin anlaşmalar hâkim tarafından onaylanmadıkça geçerli olmaz (TMK m. 184/5). Onaylanan protokol hükmün parçası olur."
 ---
-Boşanma davalarında maddi ve manevi tazminat talepleri, boşanma hükmünün fer'î sonucu olarak TMK m. 174'te düzenlenmiştir. Talebin kaderini çoğu zaman boşanma sebebinin kendisinden çok kusur belirlemesi tayin eder. Bu yazı, iki tazminat türünün şartlarını, kusur karşılaştırmasına ilişkin tartışmalı noktaları, ödeme biçimini, feragat ve sulhu, zamanaşımını ve dilekçe tekniğini ele almaktadır. Konunun halka yönelik sade anlatımı için [Boşanmada maddi ve manevi tazminat](/yazilar/bosanmada-maddi-ve-manevi-tazminat/) yazısına, genel boşanma sebebi için [evlilik birliğinin temelinden sarsılması](/yazilar/evlilik-birliginin-temelinden-sarsilmasi/) yazısına, yargılamanın genel akışı için [çekişmeli boşanma davası süreci](/yazilar/cekismeli-bosanma-davasi-sureci/) yazısına bakılabilir.
+Boşanma davalarında maddi ve manevi tazminat talepleri, boşanma hükmünün fer'î sonucu olarak TMK m. 174'te düzenlenmiştir. Talebin kaderini çoğu zaman boşanma sebebinin kendisinden çok kusur belirlemesi tayin eder. Bu yazı, iki tazminat türünün şartlarını, kusur karşılaştırmasına ilişkin tartışmalı noktaları, ödeme biçimini, feragat ve sulhu, zamanaşımını ve dilekçe tekniğini ele almaktadır. Genel boşanma sebebi için [evlilik birliğinin temelinden sarsılması](/yazilar/evlilik-birliginin-temelinden-sarsilmasi/) yazısına, yargılamanın genel akışı için [çekişmeli boşanma davası süreci](/yazilar/cekismeli-bosanma-davasi-sureci/) yazısına bakılabilir.
 
 ## Dayanak hükümler ve talebin niteliği
 
@@ -77,7 +78,7 @@ TMK m. 174 iki ayrı tazminatı düzenler:
 
 Her iki talep de boşanma hükmüne bağlıdır; boşanma kararı verilmeden ya da boşanma davası reddedilmişken TMK m. 174'e dayalı tazminata hükmedilemez. Tazminat, ödeme biçimi bakımından TMK m. 176'ya, zamanaşımı bakımından TMK m. 178'e tabidir. Hükümde açıkça yer almayan konularda Türk Borçlar Kanunu'nun genel hükümleri, TMK m. 5 uyarınca uygun düştüğü ölçüde uygulanır; özellikle tazminatın belirlenmesinde kusurun ağırlığı (TBK m. 51) ve indirim sebepleri (TBK m. 52) bu yolla dikkate alınır.
 
-Tazminat talepleri yoksulluk nafakasıyla karıştırılmamalıdır. TMK m. 175'te nafaka yükümlüsünün kusuru aranmaz; isteyenin kusurunun daha ağır olmaması ve boşanma yüzünden yoksulluğa düşecek olması yeterlidir. Tazminatta ise davalının kusuru kurucu unsurdur. Nafaka türleri için [nafaka türleri](/yazilar/nafaka-turleri/) yazısına bakılabilir.
+Tazminat talepleri yoksulluk nafakasıyla karıştırılmamalıdır. TMK m. 175'te nafaka yükümlüsünün kusuru aranmaz; isteyenin kusurunun daha ağır olmaması ve boşanma yüzünden yoksulluğa düşecek olması yeterlidir. Tazminatta ise davalının kusuru kurucu unsurdur. Talepler birbirinden bağımsız olduğundan şartları varsa yoksulluk nafakası ile maddi ve manevi tazminat aynı davada birlikte istenebilir. Nafaka türleri için [nafaka türleri](/yazilar/nafaka-turleri/) yazısına bakılabilir.
 
 ## Maddi tazminatın şartları
 

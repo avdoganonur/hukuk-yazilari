@@ -70,7 +70,7 @@ sss:
 ---
 Aile konutunun kullanımı, boşanma uyuşmazlığının en erken başlayan ve çoğu zaman en geç biten kısmıdır. Eşlerden birinin evden çıkması, dava açılmadan önce, dava süresince ve hüküm kesinleştikten sonra farklı hükümlere bağlanır. Her dönemin dayanağı, hâkimin yetkisi ve kararın niteliği ayrıdır. Uygulamadaki hataların önemli bir kısmı da bu dönemlerin birbirine karıştırılmasından doğar.
 
-Bu yazı, konutun fiilen kimin kullanacağı sorusunu ele alır. Konutun devri ve eşin rızası [aile konutu şerhi](/yazilar/aile-konutu-serhi/) ile [aile konutu şerhi ve eşin rızası](/yazilar/aile-konutu-serhi-ve-esin-rizasi/) yazılarında, konutun mal rejimi tasfiyesindeki değeri ise [boşanmada mal paylaşımı](/yazilar/bosanmada-mal-paylasimi/) ve [boşanmada kredili konutun tasfiyesi](/yazilar/bosanmada-kredili-konutun-paylasimi/) yazılarında anlatıldığından burada tekrar edilmez.
+Bu yazı, konutun fiilen kimin kullanacağı sorusunu ele alır. Konutun devri ve eşin rızası [aile konutu şerhi ve eşin açık rızası](/yazilar/aile-konutu-serhi/) yazısında, konutun mal rejimi tasfiyesindeki değeri ise [boşanmada mal paylaşımı](/yazilar/bosanmada-mal-paylasimi/) ve [boşanmada kredili konutun tasfiyesi](/yazilar/bosanmada-kredili-konutun-paylasimi/) yazılarında anlatıldığından burada tekrar edilmez.
 
 ## Dönemlere göre uygulanacak hükümler
 

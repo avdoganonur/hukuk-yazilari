@@ -1,87 +1,117 @@
 ---
-baslik: Ceza soruşturmasında veya davasında tanıklıktan kimler çekinebilir?
-aciklama: Yakınlık, meslek sırrı ve kişinin kendisini suçlayabilecek sorular bakımından tanıklıktan çekinme hakkının
-  sınırları.
+baslik: "Ceza Yargılamasında Tanığın Çağrılması ve Tanıklıktan Çekinme"
+aciklama: "CMK uyarınca tanığın çağrılması, gelmemenin sonuçları, yakınlık ve meslek nedeniyle çekinme, hatırlatma eksikliği ve önceki ifadenin okunamaması."
+kisaca:
+  - "Şüpheli veya sanığın belirli yakınları tanıklıktan çekinebilir; bu hak dinlemeden önce hatırlatılmalıdır."
+  - "Çekinme hakkı hatırlatılmadan alınan beyan delil olarak değerlendirilemez; duruşmada çekinen tanığın önceki ifadesi okunamaz."
+  - "Usulüne uygun çağrıldığı hâlde mazeretsiz gelmeyen tanık zorla getirilir; kanuni sebep olmadan çekinen tanığa disiplin hapsi verilebilir."
 tarih: 2026-10-18
+guncelleme: 2026-11-30
 alan: ceza-hukuku
 dayanak:
-- ad: 5271 sayılı Ceza Muhakemesi Kanunu m. 2, 43–46, 48–51
-  not: Tanığın çağrılması, yakınlık ve meslek nedeniyle çekinme, cevap vermeme ve yemin
-  baglanti: https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5271.pdf
-- ad: 4721 sayılı Türk Medenî Kanunu m. 17–18
-  not: Kan ve kayın hısımlığı
-  baglanti: https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4721.pdf
+  - ad: "5271 sayılı Ceza Muhakemesi Kanunu m. 43"
+    not: "Tanıkların çağrılması"
+    baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5"
+  - ad: "5271 sayılı Ceza Muhakemesi Kanunu m. 44"
+    not: "Çağrıya uymayan tanık: zorla getirme ve giderler"
+  - ad: "5271 sayılı Ceza Muhakemesi Kanunu m. 45"
+    not: "Yakınlık nedeniyle tanıklıktan çekinme ve hakkın hatırlatılması"
+  - ad: "5271 sayılı Ceza Muhakemesi Kanunu m. 46"
+    not: "Meslek ve sürekli uğraşılar sebebiyle tanıklıktan çekinme"
+  - ad: "5271 sayılı Ceza Muhakemesi Kanunu m. 47"
+    not: "Devlet sırrı niteliğindeki bilgilerle ilgili tanıklık"
+  - ad: "5271 sayılı Ceza Muhakemesi Kanunu m. 48"
+    not: "Kendisi veya yakınları aleyhine tanıklıktan çekinme"
+  - ad: "5271 sayılı Ceza Muhakemesi Kanunu m. 49"
+    not: "Çekinme sebebinin bildirilmesi ve yemin"
+  - ad: "5271 sayılı Ceza Muhakemesi Kanunu m. 50"
+    not: "Yeminsiz dinlenecek tanıklar"
+  - ad: "5271 sayılı Ceza Muhakemesi Kanunu m. 51"
+    not: "Yemin etmekten çekinme"
+  - ad: "5271 sayılı Ceza Muhakemesi Kanunu m. 60"
+    not: "Tanıklıktan ve yeminden sebepsiz çekinme"
+  - ad: "5271 sayılı Ceza Muhakemesi Kanunu m. 210"
+    not: "Duruşmada okunmayacak belgeler; çekinen tanığın önceki ifadesi"
+  - ad: "4721 sayılı Türk Medeni Kanunu m. 17–18"
+    not: "Kan ve kayın hısımlığı"
+    baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
 sss:
-- soru: Eski eşimin davasında tanıklık yapmaya mecbur muyum?
-  cevap: CMK 45, evlilik bağı kalmasa bile şüpheli veya sanığın eşine tanıklıktan çekinme hakkı tanır. Ancak çekinme
-    hakkı, usulüne uygun çağrıyı cevapsız bırakmakla aynı şey değildir. Çağrıya ilişkin yükümlülükler ayrıca değerlendirilir;
-    çekinme hakkı yetkili makam önünde kullanılmalıdır.
-- soru: İlk soruları cevapladım; sonradan çekinebilir miyim?
-  cevap: Yakınlık nedeniyle CMK 45 kapsamına giriyorsanız, dinlenirken de her zaman tanıklıktan çekinebilirsiniz.
-    Başta konuşmuş olmanız kanunun tanıdığı bu hakkı ortadan kaldırmaz. Ayrıca sizi veya maddede sayılan yakınlarınızı
-    ceza kovuşturmasına uğratabilecek sorular için CMK 48 uygulanır.
-- soru: Mesleğim gereği öğrendiğim her bilgiyi açıklamak zorunda mıyım?
-  cevap: CMK 46, belirli meslekler bakımından bu sıfatla öğrenilen bilgileri korur. Kapsam, mesleğinize ve bilginin
-    nasıl öğrenildiğine göre belirlenir. İlgilinin rızası bulunmasının sonucu da avukatlar, stajyerleri ve yardımcıları
-    ile maddede sayılan diğer kişiler açısından aynı değildir.
-kisaca:
-- Belirli yakınlık ilişkileri ceza yargılamasında tanıklıktan çekinme hakkı sağlar.
-- Tanık, kendisini veya kanunda sayılan yakınlarını suçlayabilecek soruları cevaplamaktan çekinebilir.
-- Tanıklıktan çekinme hakkı ile usulüne uygun çağrıya uyma yükümlülüğü ayrı değerlendirilir.
+  - soru: "Boşanmış eş, eski eşinin ceza davasında tanıklıktan çekinebilir mi?"
+    cevap: "Evet. CMK m. 45, evlilik bağı kalmasa bile şüpheli veya sanığın eşine tanıklıktan çekinme hakkı tanır. Ancak çekinme hakkı usulüne uygun çağrıya uymama gerekçesi değildir; hak, yetkili merci önünde kullanılmalıdır."
+  - soru: "Soruşturmada ifade veren yakın, duruşmada çekinirse önceki ifadesi kullanılabilir mi?"
+    cevap: "Hayır. Tanıklıktan çekinebilecek olan kişi duruşmada tanıklıktan çekindiğinde önceki ifadesine ilişkin tutanak okunamaz (CMK m. 210/2). Öğretide bu yasağın yalnız okumayı değil, ifadenin hükme esas alınmasını da kapsayan bir değerlendirme yasağı olduğu kabul edilmektedir."
+  - soru: "Telefonla yapılan çağrıya uyulmazsa tanık zorla getirilebilir mi?"
+    cevap: "Çağrı telefon veya elektronik posta gibi araçlarla da yapılabilir; ancak kanun, çağrı kâğıdına bağlanan sonuçların bu durumda uygulanmayacağını belirtir (CMK m. 43). Zorla getirme ve gider yükletme, usulüne uygun çağrıya rağmen mazeretsiz gelinmemesine bağlıdır."
+  - soru: "Avukat, müvekkilinin rızası olsa da tanıklıktan çekinebilir mi?"
+    cevap: "Evet. Avukatlar, stajyerleri ve yardımcıları bu sıfatları veya yüklendikleri yargı görevi nedeniyle öğrendikleri bilgiler hakkında çekinebilir. Kanun, ilgilinin rızası hâlinde çekinemeyecek kişileri bu grup dışındaki meslek mensuplarıyla sınırlamıştır (CMK m. 46)."
 ---
+Ceza soruşturması ve kovuşturmasında tanık, bildiği olguları yetkili merci önünde anlatmakla yükümlüdür; ancak bu yükümlülük, çağrının biçimine, tanığın şüpheli veya sanıkla ilişkisine, bilgiyi hangi sıfatla öğrendiğine ve sorunun niteliğine göre sınırlanır. Ceza Muhakemesi Kanunu m. 43–51 çağrı ve çekinme kurallarını, m. 60 sebepsiz çekinmenin yaptırımını, m. 210/2 ise duruşmada çekinen tanığın önceki ifadesinin akıbetini düzenler. Uygulamada en sık bozma sebebi, çekinme hakkı hatırlatılmadan alınan beyanın hükme esas alınmasıdır. Bu yazı kuralları müdafi ve katılan vekili gözüyle ele alır.
 
-Ceza soruşturması veya davasında tanık olarak çağrılmak, her konuda ve her koşulda açıklama yapmak zorunda olmak anlamına gelmez. Ceza Muhakemesi Kanunu, belirli yakınlık ilişkileri, meslek nedeniyle öğrenilen bilgiler ve kişinin kendisini veya yakınlarını suçlayabilecek sorular için koruma sağlar. Hangi hakkın uygulanacağı, tanığın dosyadaki kişilerle ilişkisine ve sorulan sorunun içeriğine bağlıdır.
+## Tanığın çağrılması ve çağrıya uymamanın sonuçları
 
-Tanıklıktan tamamen çekinme ile belirli bir soruya cevap vermekten çekinme birbirinden ayrılmalıdır. Birincisinde kanunun tanıdığı bir ilişki veya mesleki sebep vardır. İkincisinde ise cevabın tanığı ya da belirli yakınlarını ceza kovuşturmasına uğratabilecek nitelikte olması önem taşır. Ayrıca tanık çağrısına uyma meselesi, çekinme hakkından ayrı kurallara tabidir.
+Tanıklar çağrı kâğıdıyla çağrılır; çağrı kâğıdında gelmemenin sonuçları bildirilir. Tutuklu işlerde tanık hakkında zorla getirme kararı verilebilir; kararda bu yola neden başvurulduğu gösterilir. Çağrı telefon, telgraf, faks veya elektronik posta gibi araçlarla da yapılabilir; ancak çağrı kâğıdına bağlanan sonuçlar bu durumda uygulanmaz (m. 43). Bu hükümler kişinin Cumhuriyet savcısı, hâkim veya mahkeme önünde tanık olarak dinlenmesine ilişkindir. Öğretide aktarıldığına göre kolluk tanık dinleyemez; kolluğun yaptığı dinleme bilgi alma niteliğindedir, kolluk çağrıya uymayan kişiyi zorla getiremez ve kolluk ifadesinde yemin teklif edilemez (F. S. Mahmutoğlu, Nur Centel'e Armağan; F. Turhan, Selçuk Üniversitesi Hukuk Fakültesi Dergisi, C. 28, S. 3, 2020).
+
+Usulüne uygun çağrıldığı hâlde mazeretini bildirmeden gelmeyen tanık zorla getirilir ve gelmemesinin sebep olduğu giderler kamu alacaklarının tahsili usulüne göre kendisine ödettirilir. Zorla getirilen tanık yokluğunu haklı gösterecek sebepleri sonradan bildirirse aleyhine hükmedilen giderler kaldırılır (m. 44). Zorla getirme kararı, iletişim bilgileri dosyada bulunan tanığa telefon, faks veya elektronik posta yoluyla da bildirilebilir.
+
+Tanık çağrısı suç isnadı anlamına gelmez; tanık, o dosyada şüpheli veya sanık sıfatını taşıyan kişi değildir ve beyanı bu sıfatla alınmaz. Çekinme hakkı bulunan kişi de çağrıya uymakla yükümlüdür; çekinme hakkı merci önünde kullanılır, çağrıyı yok saymanın gerekçesi olamaz.
 
 ## Yakınlık nedeniyle tanıklıktan çekinme
 
-CMK 45, şüpheli veya sanıkla belirli bağları bulunan kişilerin tanıklıktan çekinebileceğini düzenler. Şüpheli, soruşturma aşamasında suç şüphesi altında bulunan kişiyi; sanık ise kovuşturma aşamasındaki kişiyi ifade eder. Buradaki yakınlığın, dosyada bu sıfatı taşıyan kişiyle kurulması gerekir.
+CMK m. 45/1'e göre şu kişiler tanıklıktan çekinebilir:
 
-Kanunun 45. maddesinin birinci fıkrasında sayılan kişiler şunlardır:
+- şüpheli veya sanığın nişanlısı,
+- evlilik bağı kalmasa bile şüpheli veya sanığın eşi,
+- şüpheli veya sanığın kan hısımlığından veya kayın hısımlığından üstsoy veya altsoyu,
+- şüpheli veya sanığın üçüncü derece dahil kan veya ikinci derece dahil kayın hısımları,
+- şüpheli veya sanıkla aralarında evlâtlık bağı bulunanlar.
 
-> a) Şüpheli veya sanığın nişanlısı.
->
-> b) Evlilik bağı kalmasa bile şüpheli veya sanığın eşi.
->
-> c) Şüpheli veya sanığın kan hısımlığından veya kayın hısımlığından üstsoy veya altsoyu.
->
-> d) Şüpheli veya sanığın üçüncü derece dahil kan veya ikinci derece dahil kayın hısımları.
->
-> e) Şüpheli veya sanıkla aralarında evlâtlık bağı bulunanlar.
+Liste sınırlıdır; birlikte yaşama veya yakın arkadaşlık otomatik bir çekinme hakkı vermez. Hısımlığın derecesi TMK m. 17–18'e göre belirlenir: kardeş ikinci, amca, dayı, hala ve teyze ile yeğen üçüncü derece kan hısımıdır; eşin kardeşi ikinci derece kayın hısımıdır. Yakınlık, dosyada şüpheli veya sanık sıfatını taşıyan kişiyle kurulmalıdır.
 
-Bu liste nedeniyle yalnızca birlikte yaşama veya yakın arkadaşlık iddiası üzerinden otomatik bir çekinme hakkı bulunduğu söylenemez. İlişkinin kanunda gösterilen gruplardan birine girip girmediği belirlenmelidir. Üstsoy ve altsoy, kişinin kendisinden geldiği ve kendisinden gelen kuşakları anlatır; kayın hısımlığı ise evlilikten doğan hısımlıktır.
+Çekinme hakkı bulunan kişiye dinlenmeden önce bu hakkı bildirilir; kişi dinlenmeye başlamış olsa bile her zaman tanıklıktan çekinebilir. Yaş küçüklüğü, akıl hastalığı veya akıl zayıflığı nedeniyle çekinmenin önemini anlayamayan kişiler kanuni temsilcilerinin rızasıyla dinlenebilir; kanuni temsilcinin kendisi şüpheli veya sanıksa çekinme konusunda karar veremez (m. 45).
 
-Eşler bakımından evlilik bağının sona ermiş olması hakkı kaldırmaz. Kanun bunu açıkça belirtir. Nişanlılık ve evlatlık bağı da ayrı ayrı sayıldığı için, bütün yakınlıkları yalnızca kan bağı üzerinden değerlendirmek doğru olmaz.
+Yakınlık sebebiyle çekinebileceği hâlde tanıklık yapan kişiye yemin verilip verilmeyeceği hâkim veya mahkemenin takdirindedir; bu kişi yemin etmekten de çekinebilir ve bu hakkı kendisine bildirilir (m. 51). Dinlenme sırasında on beş yaşını doldurmamış olanlar ile ayırt etme gücü bulunmadığından yeminin önemini kavrayamayanlar ve soruşturma veya kovuşturma konusu suça iştirak, suçluyu kayırma ya da suç delillerine ilişkin fiiller nedeniyle şüpheli, sanık veya hükümlü olanlar ise yeminsiz dinlenir (m. 50).
 
-Çekinme hakkı bulunan kişiye, dinlenmeden önce bu hakkı bildirilir. Kişi dinlenmeye başlamış olsa bile her zaman tanıklıktan çekinebilir. Dolayısıyla hakkın yalnızca ilk sorudan önce kullanılabilecek bir seçenek olduğu düşünülmemelidir.
+## Meslek sırrı, Devlet sırrı ve suçlayıcı sorular
 
-## Çekinmenin önemini anlayamayan kişiler ve yemin
+CMK m. 46, avukatlar, stajyerleri ve yardımcılarının bu sıfatları veya yüklendikleri yargı görevi nedeniyle öğrendikleri bilgiler ile hekimler, diş hekimleri, eczacılar, ebeler, bunların yardımcıları ve diğer tıp meslek mensuplarının hastaları ve yakınları hakkında, mali işlerde görevlendirilmiş müşavirler ve noterlerin hizmet verdikleri kişiler hakkında mesleki sıfatlarıyla öğrendikleri bilgiler bakımından çekinme hakkı tanır. Avukatlar, stajyerleri ve yardımcıları dışındaki bu kişiler ilgilinin rızası varsa tanıklıktan çekinemez. Koruma, bilginin mesleki sıfatla öğrenilmesine bağlıdır; gündelik bir olayın doğrudan gözlemlenmesi bu kapsamda değildir.
 
-Yaş küçüklüğü, akıl hastalığı veya akıl zayıflığı nedeniyle tanıklıktan çekinmenin önemini anlayamayan kişiler için özel bir düzenleme vardır. Bu kişiler kanuni temsilcilerinin rızasıyla dinlenebilir. Kanuni temsilci, hukuken kişinin temsilini üstlenen kişidir; her yakının bu sıfatı taşıdığı varsayılamaz.
+Devlet sırrı bakımından m. 47 ayrı bir rejim öngörür: bir suç olgusuna ilişkin bilgiler, Devlet sırrı olarak mahkemeye karşı gizli tutulamaz; madde, hapis cezasının alt sınırı beş yıl veya daha fazla olan suçlarla ilgili olarak uygulanır.
 
-Temsilcinin kendisi şüpheli veya sanıksa, temsil ettiği kişinin çekinmesi konusunda karar veremez. Bu istisna, tanığın yararıyla temsilcinin dosyadaki durumunun çatışabileceği hâli düzenler. Rızanın kimden alınabileceği değerlendirilirken dosyadaki sıfatlar bu nedenle birlikte incelenmelidir.
+Tanık ayrıca kendisini veya m. 45/1'de sayılan yakınlarını ceza kovuşturmasına uğratabilecek nitelikteki sorulara cevap vermekten çekinebilir; bu hak kendisine önceden bildirilir (m. 48). Bu hak tanıklıktan tümüyle çekinme değil, soru bazında bir cevap vermeme hakkıdır. Mahkeme başkanı, hâkim veya Cumhuriyet savcısı gerekli görürse tanık çekinmesinin dayandığı olguları bildirir; gerektiğinde bu konuda yemin de verdirilebilir (m. 49).
 
-Tanıklıktan çekinme ile yeminsiz dinlenme aynı şey değildir. CMK 50, dinlenme sırasında on beş yaşını doldurmamış olanların ve ayırt etme gücü bulunmadığı için yeminin önemini kavrayamayanların yeminsiz dinleneceğini belirtir. Soruşturma veya kovuşturma konusu suçlara iştirak ya da bu suçlar nedeniyle suçluyu kayırma veya suç delillerine ilişkin maddede sayılan fiiller bakımından şüpheli, sanık veya hükümlü olanlar da bu kapsamdadır.
+## Hatırlatma eksikliği ve önceki ifadenin akıbeti
 
-Yakınlık sebebiyle çekinebileceği hâlde tanıklık yapan kişiye yemin verilip verilmeyeceği ise hâkim veya mahkemenin takdirindedir. CMK 51 uyarınca bu tanık yemin etmekten çekinebilir ve bu hakkı kendisine bildirilmelidir. Tanıklık yapmayı kabul etmek, yemin konusunda da zorunlu olarak aynı tercihin yapılacağı anlamına gelmez.
+Çekinme hakkının hatırlatılmaması uygulamada en önemli usul sorunudur. Öğretide, çekinme hakkı bildirilmeden alınan beyanın delil olarak değerlendirilemeyeceği kabul edilmekte; Yargıtay'ın da bu hak hatırlatılmadan dinlenen tanığın beyanına dayanan hükümleri bozduğu aktarılmaktadır (Turhan, 2020; Mahmutoğlu). Tanığın hakkını sonradan öğrenmiş olması bu hukuka aykırılığı gidermez. Beyanın hükme esas alınması hâlinde hukuka aykırı delil yasağı (CMK m. 206/2-a ve 217/2) kanun yolunda ileri sürülmelidir.
 
-## Meslek nedeniyle öğrenilen bilgilerin korunması
+Duruşmada tanıklıktan çekinebilecek olan kişi tanıklıktan çekindiğinde, önceki ifadesine ilişkin tutanak okunamaz (m. 210/2). Öğretide bu kuralın genel bir değerlendirme yasağı getirdiği, kolluk tarafından kaydedilen beyanın da okunamayacağı ve ifadeyi alan kolluk görevlilerinin bu beyanın içeriği hakkında tanık olarak dinlenemeyeceği savunulmaktadır (Turhan, 2020). Soruşturmada ifade veren yakının kovuşturmada çekinmesi, bu nedenle iddianamedeki delil durumunu doğrudan değiştirebilir.
 
-CMK 46, belli meslek ve uğraşlar nedeniyle öğrenilen bilgiler bakımından çekinme hakkı tanır. Avukatların, stajyerlerinin ve yardımcılarının bu sıfatları veya üstlendikleri yargı görevi nedeniyle öğrendikleri bilgiler buna dahildir. Koruma, kişinin avukat olmasından bağımsız her olay bilgisine değil, maddede belirtilen şekilde öğrenilen bilgilere ilişkindir.
+## Örnek olay
 
-Hekimler, diş hekimleri, eczacılar, ebeler, bunların yardımcıları ve diğer tıp meslek veya sanatları mensupları da hastaları ve yakınları hakkında mesleki sıfatlarıyla öğrendikleri bilgiler yönünden kapsamdadır. Mali işlerde görevlendirilmiş müşavirler ile noterlerin hizmet verdikleri kişiler hakkında bu sıfatlarıyla edindikleri bilgiler de düzenlenmiştir.
+Aşağıdaki kurgu gerçek bir dosyaya dayanmaz. Kasten yaralama soruşturmasında şüphelinin kardeşi Cumhuriyet savcılığında tanık olarak dinlenmiş, tutanakta çekinme hakkının hatırlatıldığına dair bir kayıt bulunmamaktadır. Kardeş, ifadesinde şüphelinin olay yerinde bulunduğunu anlatmıştır. Kovuşturmada duruşmaya çağrılan kardeş, mahkemece hakkı hatırlatılınca tanıklıktan çekinmiştir.
 
-İlgilinin rızası bakımından önemli bir ayrım vardır. Maddede avukatlar, stajyerleri ve yardımcıları için belirtilen grup dışındaki kişiler, ilgilinin rızası varsa tanıklıktan çekinemez. Bu yüzden bütün meslekler için aynı rıza kuralı bulunduğu söylenemez.
+Bu kurguda kardeş, üçüncü derece dahil kan hısımı olarak m. 45 kapsamındadır. Duruşmada çekindiği için önceki ifadesine ilişkin tutanak okunamaz (m. 210/2). Ayrıca soruşturmadaki ifade çekinme hakkı hatırlatılmadan alındığından, öğretide aktarılan görüşe göre bu beyan zaten delil olarak değerlendirilemez. Müdafi, tutanağın okunması veya içeriğinin başka bir yolla dosyaya taşınması girişimine derhâl itiraz etmeli, itirazını tutanağa geçirtmeli ve hükümde bu beyana dayanılırsa kanun yolunda hukuka aykırı delil yasağını ileri sürmelidir.
 
-Bir bilginin nerede öğrenildiği kadar, hangi sıfatla öğrenildiği de açıklanmalıdır. Mesleki faaliyette edinilmiş bilgi ile gündelik bir olayın doğrudan gözlemlenmesi aynı kapsamda kabul edilmemelidir. Çekinme gerekçesi sunulurken korunan ilişkinin ve bilginin bu ilişkiyle bağlantısının belirgin olması önemlidir.
+Kurguya olay yerindeki bir komşunun tanıklığı eklensin. Komşunun yakınlık nedeniyle çekinme hakkı yoktur; ancak kendisinin de olaya karıştığını gösterebilecek sorulara m. 48 uyarınca cevap vermekten çekinebilir. Bu hak tanıklıktan tümüyle çekinme değildir; komşu diğer sorulara cevap vermek zorundadır ve kanuni sebep olmadan tanıklıktan çekinirse m. 60'taki yaptırımlarla karşılaşabilir. Mahkeme gerekli görürse komşudan çekinmenin dayandığı olguları açıklamasını isteyebilir ve bu konuda yemin verdirebilir (m. 49).
 
-## Suçlayıcı sorular ve çağrıya uyma
+## Usul
 
-CMK 48, tanığın kendisini veya 45. maddenin birinci fıkrasında sayılan yakınlarını ceza kovuşturmasına uğratabilecek sorulara cevap vermekten çekinebileceğini düzenler. Bu hak tanığa önceden bildirilir. Burada korunma, belirli bir sorunun muhtemel ceza hukuku sonucuna bağlıdır; yalnızca cevap vermenin rahatsız edici olmasıyla eş tutulamaz.
+- Sebepsiz çekinme: kanuni bir sebep olmaksızın tanıklıktan veya yeminden çekinen tanığa bundan doğan giderler yükletilir; ayrıca tanıklık veya yemin yerine getirilinceye kadar, dava hakkında hüküm verilinceye dek ve en fazla üç ay süreyle disiplin hapsine karar verilebilir. Tanık yükümlülüğünü yerine getirirse derhâl serbest bırakılır. Soruşturma evresinde bu tedbire sulh ceza hâkimi karar verir ve karara itiraz edilebilir (m. 60).
+- Çekinme beyanının tutanağa geçmesi: hakkın hatırlatıldığı, tanığın çekinip çekinmediği ve yemin konusundaki tercihi tutanağa açıkça yazılmalıdır; bu kayıt, sonradan ileri sürülecek hukuka aykırılık iddiasının temelidir.
+- Yeniden dinleme talebi: çekinme hakkını kullanan tanığın tekrar dinlenmesi talebinin, öğretide aktarıldığına göre CMK m. 206/2-a uyarınca reddedilmesi gerekir.
+- Kanun yolu: hatırlatma yapılmadan alınan beyanın veya m. 210/2'ye aykırı olarak okunan tutanağın hükme esas alınması, istinaf ve temyiz dilekçesinde hukuka aykırılık olarak gösterilmelidir; ceza kararlarına karşı başvuru süreleri için [ceza kararlarına istinaf süresi](/yazilar/ceza-kararlarina-istinaf-suresi/) yazısına bakılabilir.
+- Yalan tanıklık: çekinme hakkını kullanmayıp tanıklık yapan kişi gerçeği söylemekle yükümlüdür; bu konuda [yalan tanıklık suçu](/yazilar/yalan-taniklik-sucu/) yazısına bakılabilir. Hukuk davalarında tanıklığın farklı kuralları [hukuk davasında tanık delili](/yazilar/hukuk-davasinda-tanik-delili/) yazısında ele alınmıştır.
 
-Mahkeme başkanı, hâkim veya Cumhuriyet savcısı gerekli görürse tanık, yakınlık, meslek veya suçlayıcı soru nedeniyle çekinmesinin dayandığı olguları bildirir. CMK 49, gerektiğinde bu hususta yemin verdirilmesine de imkân tanır. Bu işlem, çekinme hakkının hangi somut sebebe dayandığını belirlemeye yöneliktir.
+## Dilekçede ve dosyada dikkat edilecekler
 
-Tanıklar kural olarak çağrı kâğıdıyla çağrılır ve gelmemenin sonuçları bildirilir. Telefon veya elektronik posta gibi yollarla çağrı da mümkündür; ancak kanun, çağrı kâğıdına bağlanan sonuçların bu durumda uygulanmayacağını belirtir. Bu çağrı hükümleri, kişinin savcı, hâkim veya mahkeme önünde dinlenmesine ilişkindir.
+Müdafi bakımından ilk iş, dosyadaki her tanık beyanının alındığı merciyi, tanığın sanıkla ilişkisini ve tutanakta çekinme hakkının hatırlatılıp hatırlatılmadığını tabloya almaktır. Yakınlık ilişkisi nüfus kayıtlarıyla belgelenmeli; hatırlatma eksikliği veya m. 210/2'ye aykırı okuma, duruşmada derhâl itiraz edilerek tutanağa geçirilmelidir.
 
-Usulüne uygun çağrıldığı hâlde mazeret bildirmeden gelmeyen tanık zorla getirilir ve gelmemesinin doğurduğu giderler kendisine ödettirilir. Gelmemeyi haklı gösteren sebepler sonradan bildirilirse hükmedilen giderler kaldırılır. Çekinme hakkı bulunduğu düşüncesiyle çağrıyı yok saymak yerine, çağrının türünü, mazereti ve kullanılacak hakkı birbirinden ayırmak gerekir.
+Sık yapılan hatalar:
+
+- Kolluk ifadesinin tanık beyanı gibi değerlendirilmesine karşı çıkılmaması.
+- Duruşmada çekinen yakının soruşturma ifadesinin okunmasına veya özetlenmesine itiraz edilmemesi.
+- Tanıklıktan tümüyle çekinme ile belirli sorulara cevap vermeme hakkının karıştırılması; m. 48 hakkı soru bazında ileri sürülür.
+- Mesleki çekinmede bilginin hangi sıfatla öğrenildiğinin açıklanmaması.
+
+Katılan vekili veya savcılık tarafından ileri sürülebilecek muhtemel karşı görüşler şunlardır: tanığın kanunda sayılan yakınlar arasında olmadığı, hakkın tutanağa geçmese de fiilen hatırlatıldığı, beyanın hükümde tek başına değil diğer delillerle birlikte değerlendirildiği ve mesleki sırrın ilgilinin rızasıyla kalktığı. Bu nedenle itiraz, hangi beyanın hükmün hangi kısmına dayanak yapıldığı gösterilerek somutlaştırılmalıdır. Beyan diğer delillerle birlikte değerlendirilmiş olsa bile, hukuka aykırı beyan çıkarıldığında kalan delillerin mahkûmiyete yeterli olup olmadığı ayrıca tartışılmalı; kanun yolu dilekçesinde bu ayrım açıkça yapılmalıdır.
+
+Katılan vekili veya mağdur tarafı bakımından da bu kurallar önemlidir. Sanığın yakını olan tanığın beyanına dayanılacaksa, soruşturma aşamasında tanığın Cumhuriyet savcısı önünde ve çekinme hakkı hatırlatılarak dinlenmesi istenmeli, hatırlatmanın tutanağa geçtiği kontrol edilmelidir. Tanığın kovuşturmada çekinme ihtimali her zaman bulunduğundan, iddia yalnız bu beyana bırakılmamalı; olay yeri kayıtları, sağlık raporları ve yakınlık ilişkisi bulunmayan tanıklar gibi bağımsız deliller de dosyaya kazandırılmalıdır.

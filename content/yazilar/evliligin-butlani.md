@@ -1,11 +1,12 @@
 ---
-baslik: "Evliliğin butlanı: mutlak ve nispi butlan sebepleri, dava ve sonuçları"
-aciklama: "Hangi hâllerde evlilik batıl sayılır, butlan davasını kim ve hangi sürede açabilir, butlan kararının eşlere ve çocuklara etkisi nedir?"
+baslik: "Evliliğin Butlanı: Mutlak ve Nispi Butlan Sebepleri, Dava ve Sonuçları"
+aciklama: "TMK m. 145–160 uyarınca mutlak ve nispi butlan sebepleri, dava hakkı, hak düşürücü süreler, butlan kararının eşlere ve çocuklara etkisi ve dava usulü."
 kisaca:
   - "Batıl bir evlilik ancak hâkim kararıyla sona erer; karar verilinceye kadar geçerli bir evliliğin bütün sonuçlarını doğurur."
-  - "Aldatma, yanılma veya korkutmaya dayanan iptal davası, sebebin öğrenilmesinden itibaren altı ay ve evlenmeden itibaren beş yıl içinde açılmalıdır."
+  - "Nispi butlana dayanan iptal davası, sebebin öğrenilmesinden itibaren altı ay ve evlenmeden itibaren beş yıl içinde açılmalıdır."
   - "Butlanına karar verilen evlilikten doğan çocuklar, ana ve baba iyiniyetli olmasa bile evlilik içinde doğmuş sayılır."
 tarih: 2026-10-17
+guncelleme: 2026-11-30
 alan: aile-hukuku
 dayanak:
   - ad: "4721 sayılı Türk Medeni Kanunu m. 145"
@@ -48,60 +49,98 @@ dayanak:
   - ad: "4787 sayılı Aile Mahkemelerinin Kuruluş, Görev ve Yargılama Usullerine Dair Kanun m. 4"
     not: "Görevli mahkeme"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4787&MevzuatTur=1&MevzuatTertip=5"
+  - ad: "6100 sayılı Hukuk Muhakemeleri Kanunu m. 345"
+    not: "İki haftalık istinaf süresi"
+    baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5"
+  - ad: "6100 sayılı Hukuk Muhakemeleri Kanunu m. 350"
+    not: "Aile hukukuna ilişkin kararların kesinleşmeden yerine getirilememesi"
 sss:
-  - soru: "Eşim evlenirken başka biriyle hâlâ evliymiş. Evliliğimiz kendiliğinden geçersiz mi?"
-    cevap: "Hayır. Bu durum mutlak butlan sebebidir, ama evlilik ancak mahkeme kararıyla sona erer. Karar verilinceye kadar evlilik bütün sonuçlarıyla geçerli sayılır. Bu yüzden mahkemeye başvurmak gerekir. Önceki evlilik butlan kararından önce sona ermişse ve siz iyiniyetliyseniz, sizin evliliğinizin butlanına karar verilemez."
-  - soru: "Aldatıldığımı evlendikten üç yıl sonra öğrendim. İptal davası açabilir miyim?"
-    cevap: "Süre, aldatmanın öğrenildiği tarihten başlayarak altı aydır. Evlenmenin üzerinden beş yıl geçmemişse ve öğrenmenizin üzerinden altı ay dolmamışsa dava açabilirsiniz. Beş yıl dolduktan sonra, sebep yeni öğrenilmiş olsa bile iptal davası açılamaz."
-  - soru: "Butlan kararı verilirse çocuklarımızın durumu ne olur?"
-    cevap: "Çocuklar evlilik içinde doğmuş sayılır; ana ve baba iyiniyetli olmasa bile bu kural değişmez. Velayet, kişisel ilişki ve nafaka gibi konularda boşanmaya ilişkin hükümler uygulanır."
-  - soru: "Kadın bekleme süresi dolmadan evlendi. Bu evlilik iptal edilebilir mi?"
-    cevap: "Hayır. Kanun, kadının bekleme süresi bitmeden evlenmesinin butlan sebebi olmadığını açıkça söyler. Evlendirme memuru önünde yapılmış bir evlilik, diğer şekil kurallarına uyulmadığı gerekçesiyle de batıl sayılamaz."
+  - soru: "Önceki evlilik sürerken yapılan ikinci evlilik kendiliğinden geçersiz midir?"
+    cevap: "Hayır. Bu durum mutlak butlan sebebidir, ancak evlilik hâkim kararıyla sona erer ve karar verilinceye kadar bütün sonuçlarını doğurur (TMK m. 156). Önceki evlilik butlan kararından önce sona ermişse ve ikinci evlilikteki eş iyiniyetliyse ikinci evliliğin butlanına karar verilemez (m. 147)."
+  - soru: "Aldatma evlenmeden üç yıl sonra öğrenildiyse iptal davası açılabilir mi?"
+    cevap: "Evlenmenin üzerinden beş yıl geçmemişse ve öğrenmeden itibaren altı ay dolmamışsa açılabilir (m. 152). Beş yıl dolduktan sonra sebep yeni öğrenilmiş olsa bile iptal davası açılamaz. Süreler hak düşürücü niteliktedir."
+  - soru: "Butlan talebiyle birlikte terditli olarak boşanma istenebilir mi?"
+    cevap: "Evet. Uygulamada butlan talebi asıl, boşanma talebi terditli olarak ileri sürülebilmektedir; butlan talebi reddedilirse mahkemenin terditli boşanma talebi hakkında ayrıca olumlu ya da olumsuz hüküm kurması gerekir."
+  - soru: "Kadın bekleme süresi dolmadan evlendiyse evlilik iptal edilebilir mi?"
+    cevap: "Hayır. Kanun, kadının bekleme süresi bitmeden evlenmesinin butlan sebebi olmadığını açıkça söyler (m. 154). Evlendirme memuru önünde yapılmış bir evlilik, diğer şekil kurallarına uyulmadığı gerekçesiyle de batıl sayılamaz (m. 155)."
 ---
-Butlan, evliliğin kurulduğu anda var olan ağır bir eksiklik yüzünden geçersiz sayılmasıdır. Boşanmadan farkı burada yatar: boşanmada sağlıklı kurulmuş bir evlilik sonradan bozulur, butlanda ise sorun evlenme anında vardır. Türk Medeni Kanunu butlanı ikiye ayırır. Mutlak butlanda kamu düzenini ilgilendiren bir engel söz konusudur. Nispi butlanda ise kusurlu olan, eşlerden birinin evlenme iradesidir ve kanun bu evliliğin iptalini o eşin tercihine bırakır.
+Butlan, evlenmenin kurulduğu anda var olan ve kanunda sınırlı olarak sayılan bir sakatlık nedeniyle evliliğin hâkim kararıyla sona erdirilmesidir. Boşanmadan farkı sakatlığın zamanındadır: boşanmada geçerli kurulmuş bir evlilik sonradan sarsılır, butlanda ise sorun evlenme anında vardır. TMK iki tür öngörür. Mutlak butlanda kamu düzenini ilgilendiren bir evlenme engeli söz konusudur ve dava hakkı geniştir. Nispi butlanda ("evlenmenin iptali") eşlerden birinin evlenme iradesi sakattır ve iptal, süreye bağlı olarak o eşin tercihine bırakılmıştır. Bu yazı sebepleri, dava hakkını, süreleri, butlan kararının sonuçlarını ve davanın usulünü ele alır.
 
-## Mutlak butlan sebepleri
+## Mutlak butlan sebepleri ve dava hakkı
 
-Kanun mutlak butlan sebeplerini sınırlı olarak sayar (TMK m. 145). Bunlar dışında bir sebeple evliliğin mutlak butlanı istenemez:
+Mutlak butlan sebepleri TMK m. 145'te sınırlı olarak sayılmıştır; bunlar dışında bir sebeple mutlak butlan istenemez:
 
-1. Eşlerden birinin evlenme sırasında başka biriyle evli olması.
-2. Eşlerden birinin evlenme sırasında sürekli bir sebeple ayırt etme gücünden yoksun olması. Ayırt etme gücü, kişinin yaptığı işin anlamını ve sonuçlarını kavrayabilme yeteneğidir.
+1. Eşlerden birinin evlenme sırasında evli olması.
+2. Eşlerden birinin evlenme sırasında sürekli bir sebeple ayırt etme gücünden yoksun olması.
 3. Eşlerden birinde evlenmeye engel olacak derecede akıl hastalığı bulunması.
-4. Eşler arasında evlenmeye engel olacak derecede hısımlık bulunması. Üstsoy ile altsoy, kardeşler, amca, dayı, hala, teyze ile yeğenleri arasındaki evlilikler bu kapsamdadır.
+4. Eşler arasında evlenmeye engel derecede hısımlık bulunması.
 
-Mutlak butlan davasını Cumhuriyet savcısı kendiliğinden açar. İlgisi olan herkes de bu davayı açabilir (m. 146). Kanun bu dava için bir süre öngörmemiştir.
+Kanunun kullandığı nitelendirmeler belirleyicidir. Her sağlık sorunu "evlenmeye engel derecede akıl hastalığı" değildir; sürekli ayırt etme gücü yokluğu ile geçici yoksunluk da ayrı hükümlere tabidir (m. 145 ve 148). Bu nedenle sağlık temelli iddialarda tıbbi delilin evlenme tarihindeki durumu göstermesi gerekir.
 
-Bazı durumlarda dava hakkı daralır. Evlilik ölüm ya da boşanmayla sona ermişse savcı artık kendiliğinden dava açamaz, ama her ilgili butlanın tespitini isteyebilir. Ayırt etme gücü sonradan kazanılmışsa ya da akıl hastalığı iyileşmişse, davayı yalnızca bu durumdaki eş açabilir. Evliyken yeniden evlenen kişinin önceki evliliği, butlan kararı verilmeden önce sona ermişse ve ikinci evlilikteki eş iyiniyetliyse ikinci evliliğin butlanına karar verilemez (m. 147).
+Mutlak butlan davası Cumhuriyet savcısı tarafından kendiliğinden açılır; ilgisi olan herkes de bu davayı açabilir (m. 146). Kanun bu dava için bir süre öngörmemiştir. Dava hakkı m. 147 ile daraltılır:
 
-## Nispi butlan: evlenmenin iptali
+- Evlilik ölüm veya boşanmayla sona ermişse savcı kendiliğinden dava açamaz; ancak her ilgili butlanın karar altına alınmasını isteyebilir.
+- Ayırt etme gücü sonradan kazanılmış veya akıl hastalığı iyileşmişse bu sebebe dayanan davayı yalnızca ilgili eş açabilir.
+- Evliyken yeniden evlenen kişinin önceki evliliği butlan kararından önce sona ermişse ve ikinci evlenmedeki eş iyiniyetliyse ikinci evlenmenin butlanına karar verilemez.
 
-Nispi butlanda kanun "evlenmenin iptali" ifadesini kullanır. İptal davası açılabilecek hâller şunlardır:
+Bu sınırlamalar nedeniyle dava dilekçesinde evliliğin dava tarihinde sürüp sürmediği ve davacının hangi sıfatla (savcı, eş, ilgili) dava açtığı açıkça gösterilmelidir.
 
-- Geçici ayırt etme gücü yokluğu: Evlenme sırasında geçici bir sebeple, örneğin ağır bir sarhoşluk ya da ilaç etkisiyle ayırt etme gücünden yoksun olan eş iptal isteyebilir (m. 148).
-- Yanılma: Eş, evlenmeyi hiç istemediği hâlde ya da başka biriyle evlendiğini sanarak razı olmuşsa ya da diğer eşte bulunmaması birlikte yaşamayı kendisi için çekilmez kılacak derecede önemli bir nitelik konusunda yanılmışsa dava açabilir (m. 149).
-- Aldatma: Eşin namus ve onuru hakkında onun tarafından ya da onun bilgisi altında başkası tarafından aldatılarak evlenmeye razı olunmuşsa veya davacının ya da altsoyunun sağlığı için ağır tehlike oluşturan bir hastalık gizlenmişse iptal istenebilir (m. 150).
-- Korkutma: Kendisinin ya da bir yakınının hayatı, sağlığı veya namus ve onuruna yönelik pek yakın ve ağır bir tehlikeyle korkutularak evlenmeye razı edilen eş iptal davası açabilir (m. 151).
+## Nispi butlan sebepleri ve hak düşürücü süre
 
-Bu davalarda süre kısadır. Dava hakkı, iptal sebebinin öğrenildiği ya da korkunun etkisinin ortadan kalktığı tarihten başlayarak altı ay içinde kullanılmalıdır. Her hâlükârda evlenmenin üzerinden beş yıl geçince dava hakkı düşer (m. 152). Bu süreler hak düşürücü süredir; geçirildiğinde mahkeme davayı kendiliğinden reddeder.
+İptal davası açılabilecek hâller şunlardır:
 
-Yasal temsilcinin de bir iptal hakkı vardır. Küçük ya da kısıtlı kişi, yani hakkında vesayet kararı verilmiş kişi, yasal temsilcisinin izni olmadan evlenirse izni alınmayan temsilci evlenmenin iptalini dava edebilir. Ancak evlenen kişi sonradan on sekiz yaşını doldurmuşsa, kısıtlılığı kalkmışsa ya da kadın gebe kalmışsa iptale karar verilemez (m. 153).
+- Geçici ayırt etme gücü yokluğu: evlenme sırasında geçici bir sebeple ayırt etme gücünden yoksun olan eş iptal isteyebilir (m. 148).
+- Yanılma: evlenmeyi hiç istemediği hâlde ya da evlendiği kişiyle evlenmeyi istemediği hâlde yanılarak razı olan eş ile diğer eşte bulunmaması birlikte yaşamayı çekilmez kılacak derecede önemli bir nitelik konusunda yanılan eş dava açabilir (m. 149).
+- Aldatma: eşin namus ve onuru hakkında onun tarafından veya onun bilgisi altında başkası tarafından aldatılarak evlenmeye razı olan eş ile davacının veya altsoyunun sağlığı için ağır tehlike oluşturan bir hastalığın gizlenmesi hâli (m. 150).
+- Korkutma: kendisinin ya da yakınının hayatı, sağlığı veya namus ve onuruna yönelik pek yakın ve ağır bir tehlikeyle korkutularak evlenmeye razı edilen eş (m. 151).
+
+Nispi butlanda Cumhuriyet savcısının ve diğer ilgililerin dava hakkı yoktur; dava, iradesi sakatlanan eş ve m. 153'teki hâlde yasal temsilci tarafından açılır. İptal hakkı, sebebin öğrenildiği veya korkunun etkisinin ortadan kalktığı tarihten başlayarak altı ay ve her hâlde evlenmenin üzerinden beş yıl geçmekle düşer (m. 152). Süreler hak düşürücü niteliktedir; iki süre birlikte işler ve öğrenme tarihinin somut olarak gösterilmesi davacıya düşer.
+
+Yanılma ve aldatmada ölçü ağırdır. Evlilikteki beklentilerin karşılanmaması veya sonradan çıkan geçimsizlik, m. 149'daki "birlikte yaşamayı çekilmez kılacak" önemdeki nitelik yanılmasını kendiliğinden oluşturmaz. Gizlenen hastalığın veya yanılınan niteliğin evlenmeden önce de var olduğu ve davacının bunu bilmediği ispat edilmelidir.
+
+Yasal temsilcinin de iptal hakkı vardır. Küçük veya kısıtlı, yasal temsilcisinin izni olmadan evlenmişse izni alınmayan temsilci iptal davası açabilir. Ancak evlenen kişi on sekiz yaşını doldurmuşsa, kısıtlılığı kalkmışsa veya kadın gebe kalmışsa iptale karar verilemez (m. 153).
 
 ## Butlan sebebi sayılmayan durumlar
 
-Her usulsüzlük evliliği geçersiz kılmaz. Kadının, önceki evliliğin sona ermesinden sonra kanunda öngörülen bekleme süresi dolmadan evlenmesi butlan sebebi değildir (m. 154). Evlendirmeye yetkili memur önünde yapılmış bir evlilik, kanunun diğer şekil kurallarına uyulmadığı gerekçesiyle de batıl sayılamaz (m. 155).
+Her usulsüzlük evliliği geçersiz kılmaz. Kadının, önceki evliliğin sona ermesinden sonra kanunda öngörülen bekleme süresi dolmadan evlenmesi butlan sebebi değildir (m. 154). Evlendirmeye yetkili memur önünde yapılmış bir evlilik, kanunun diğer şekil kurallarına uyulmadığı gerekçesiyle de batıl sayılamaz (m. 155). Evlenme işlemindeki usul tartışmalarını doğrudan butlan sebebi olarak dilekçeye taşımak bu nedenle sonuç vermez.
 
 ## Butlan kararının sonuçları
 
-Batıl bir evlilik ancak hâkim kararıyla sona erer. Mutlak butlan hâlinde bile evlilik, karar verilinceye kadar geçerli bir evliliğin bütün sonuçlarını doğurur (m. 156). Bu nedenle eşler, aradaki engel ne kadar açık olursa olsun, mahkeme kararı olmadan evliliği yok sayamaz.
+Batıl bir evlilik ancak hâkim kararıyla sona erer; mutlak butlan hâlinde bile karar verilinceye kadar geçerli bir evliliğin bütün sonuçlarını doğurur (m. 156). Öğretide incelenen bir Hukuk Genel Kurulu kararında da iptal kararının geçmişe etkili olmadığı vurgulanmıştır (T. Tekben, Yeni Yüzyıl Üniversitesi Hukuk Fakültesi Dergisi, C. XVI, 2019/2). Eşler, engel ne kadar açık olursa olsun, mahkeme kararı olmadan evliliği yok sayamaz ve ilişkilerini kendi iradeleriyle tasfiye edemez.
 
-Çocuklar bakımından kanun nettir: butlanına karar verilen evlilikten doğan çocuklar, ana ve baba iyiniyetli olmasalar bile evlilik içinde doğmuş sayılır. Çocuklarla ana ve baba arasındaki ilişkilerde, yani velayet, kişisel ilişki ve iştirak nafakası konularında boşanmaya ilişkin hükümler uygulanır (m. 157).
+- Çocuklar: butlanına karar verilen evlilikten doğan çocuklar, ana ve baba iyiniyetli olmasalar bile evlilik içinde doğmuş sayılır. Velayet, kişisel ilişki ve iştirak nafakası gibi konularda boşanmaya ilişkin hükümler uygulanır (m. 157).
+- Eşler: evlenirken iyiniyetli olan eş bu evlenmeyle kazandığı kişisel durumunu korur. Mal rejiminin tasfiyesi, tazminat, nafaka ve soyadı konularında boşanma hükümleri uygulanır (m. 158). Butlan davasında da mal rejiminin tasfiyesi, maddi ve manevi tazminat ve yoksulluk nafakası talepleri bu nedenle gündeme gelir; tazminat bakımından [boşanmada maddi ve manevi tazminat](/yazilar/bosanmada-maddi-ve-manevi-tazminat-davasi/) yazısına bakılabilir.
+- Miras: butlan davası açma hakkı mirasçılara geçmez; mirasçılar ancak açılmış davayı sürdürebilir. Dava sonunda evlenme sırasında iyiniyetli olmadığı anlaşılan sağ kalan eş yasal mirasçı olamaz ve ölüme bağlı tasarruflarla sağlanan haklarını da kaybeder (m. 159).
 
-Eşler yönünden iyiniyet belirleyicidir. Evlenirken iyiniyetli olan eş, bu evlenmeyle kazandığı kişisel durumunu korur. Mal rejiminin tasfiyesi, tazminat, nafaka ve soyadı konularında da boşanma hükümleri uygulanır (m. 158). Dolayısıyla butlan davasında da mal paylaşımı, maddi ve manevi tazminat ya da yoksulluk nafakası talepleri gündeme gelebilir.
+İyiniyet tespiti bu nedenle hükmün ayrılmaz parçasıdır. Mirasa ilişkin sonuç, yalnızca bir iptal davasının varlığına değil, m. 159'daki koşulların gerçekleşmesine bağlıdır; gerekçede iyiniyet hakkındaki tespitin açıkça yer alması istenmelidir.
 
-Butlan davası açma hakkı mirasçılara geçmez. Mirasçılar ancak eşin açtığı ve sürmekte olan davayı devam ettirebilir. Dava sonunda evlenme sırasında iyiniyetli olmadığı anlaşılan sağ kalan eş, yasal mirasçı olamaz. Ölüme bağlı tasarruflarla, örneğin vasiyetnameyle kendisine sağlanan hakları da kaybeder (m. 159).
+## Örnek olay
 
-## Dava nerede ve nasıl görülür
+Aşağıdaki kurgu gerçek bir dosyaya dayanmaz. Evlenmeden iki yıl sonra eşlerden biri, diğer eşin evlenmeden önce teşhis konmuş ve kendisinin sağlığı için ağır tehlike oluşturan bulaşıcı bir hastalığını gizlediğini, eşinin sağlık kayıtlarını gördüğü gün öğrenmiştir. Öğrenmeden dört ay sonra dava açmayı düşünmektedir.
 
-Butlan davasında yetki ve yargılama usulü bakımından boşanmaya ilişkin hükümler uygulanır (m. 160). Dava aile mahkemesinde görülür; eşlerden birinin yerleşim yeri ya da davadan önce son altı aydır birlikte oturdukları yer mahkemesi yetkilidir. Boşanma davalarında olduğu gibi tarafların ikrarı hâkimi bağlamaz ve hâkim, butlan sebebinin varlığına vicdanen kanaat getirmedikçe onu ispatlanmış saymaz.
+Bu kurgu m. 150'deki hastalığın gizlenmesi hâline girer. Evlenmenin üzerinden beş yıl geçmemiştir; öğrenme tarihinden itibaren altı aylık süre de dolmamıştır, ancak yalnız iki ay kalmıştır. Davacı vekilinin ilk işi öğrenme tarihini belgelemek ve süre dolmadan davayı açmaktır. İspat bakımından hastalığın evlenmeden önce var olduğu, diğer eşin bunu bildiği ve gizlediği, hastalığın davacının sağlığı için ağır tehlike oluşturduğu sağlık kayıtları ve gerekirse bilirkişi incelemesiyle ortaya konmalıdır.
 
-Uygulamada en sık karşılaşılan güçlük ispattır. Aldatma ya da yanılmaya dayanan bir iptal davasında, gizlenen hastalığın ya da yanılınan niteliğin evlenmeden önce de var olduğu ve davacının bunu bilmediği gösterilmelidir. Sağlık raporları, yazışmalar ve tanık beyanları bu noktada önem taşır. Butlan şartları oluşmuyorsa, aynı olaylar şartları varsa bir boşanma sebebi olarak değerlendirilebilir; bu ayrı bir dava konusudur.
+Butlan şartlarının ispatlanamaması ihtimaline karşı dilekçede terditli olarak boşanma talebi de ileri sürülmelidir; aynı olgular evlilik birliğinin temelinden sarsılması bakımından değerlendirilebilir. Davacının evlenmede iyiniyetli olduğunun tespiti istenmeli, şartları varsa m. 158 yollamasıyla tazminat ve nafaka talepleri de aynı davada ileri sürülmelidir. Çocuk varsa, butlan kararı verilse bile çocuk evlilik içinde doğmuş sayılacağından velayet ve iştirak nafakası talepleri boşanma hükümlerine göre kurulur.
+
+## Usul
+
+- Görevli mahkeme: aile mahkemesidir (4787 sayılı Kanun m. 4); aile mahkemesi bulunmayan yerlerde asliye hukuk mahkemesi aile mahkemesi sıfatıyla bakar.
+- Yetki ve yargılama usulü: butlan davasında boşanmaya ilişkin hükümler uygulanır (m. 160). Buna göre eşlerden birinin yerleşim yeri veya davadan önce son altı aydan beri birlikte oturdukları yer mahkemesi yetkilidir (m. 168).
+- İspat: boşanmadaki özel ispat kuralları uygulanır; hâkim, olguların varlığına vicdanen kanaat getirmedikçe bunları ispatlanmış sayamaz ve tarafların ikrarı hâkimi bağlamaz (m. 184). Sağlık raporları, nüfus kayıtları, önceki evliliğe ilişkin kayıtlar, yazışmalar ve tanık beyanları başlıca delillerdir.
+- Süre: mutlak butlanda süre yoktur; nispi butlanda m. 152'deki altı ay ve beş yıllık hak düşürücü süreler uygulanır.
+- Terditli talep: butlan talebi asıl, boşanma talebi terditli olarak ileri sürülebilir. Uygulamada aktarıldığına göre butlan talebi reddedilirse terditli boşanma talebi hakkında ayrıca olumlu ya da olumsuz hüküm kurulması gerekir; bu husus öğretide incelenen Hukuk Genel Kurulu kararında da kabul edilmiştir (Tekben, 2019).
+- Harç: butlan talebi kişi hâline ilişkin olduğundan maktu harca tabidir; butlana bağlı maddi ve manevi tazminat talepleri ise değeri belli talepler olarak nispi harca tabidir.
+- Kanun yolu: istinaf süresi kararın tebliğinden itibaren iki haftadır (HMK m. 345). Aile hukukuna ilişkin kararlar kesinleşmedikçe yerine getirilemez (HMK m. 350/2).
+
+## Dilekçede ve dosyada dikkat edilecekler
+
+Talep sonucu, dayanılan sebep ve sonuçlar ayrı ayrı gösterilerek kurulmalıdır. Örnek bir kurgu (gerçek bir dosyaya dayanmaz): "Taraflar arasındaki evliliğin TMK m. 150 uyarınca iptaline; kabul edilmemesi hâlinde TMK m. 166/1 uyarınca boşanmalarına; davacının evlenmede iyiniyetli olduğunun tespitine; TMK m. 158 delaletiyle m. 174 uyarınca ... TL maddi ve ... TL manevi tazminatın davalıdan alınarak davacıya verilmesine..."
+
+Sık yapılan hatalar:
+
+- Mutlak ve nispi butlan sebeplerinin karıştırılması; örneğin geçici ayırt etme gücü yokluğuna mutlak butlan gibi süresiz dava açılabileceğinin varsayılması.
+- Nispi butlanda öğrenme tarihinin dilekçede somut olarak gösterilmemesi; altı aylık süre bu tarihe bağlıdır.
+- Evlilik sonrası ortaya çıkan geçimsizlik olgularının butlan sebebi gibi sunulması; bu olgular ancak boşanma sebebi olarak değerlendirilebilir ve terditli talep kurulmamışsa dosyada karşılıksız kalır.
+- İyiniyet tespitinin talep edilmemesi; m. 158 ve 159'daki sonuçlar bu tespite bağlıdır.
+
+Karşı tarafın muhtemel savunmaları şunlardır: m. 152'deki sürelerin geçtiği, davacının sakatlığı evlenmeden önce bildiği, yanılınan niteliğin kanundaki ağırlıkta olmadığı, hastalığın evlenmeden sonra ortaya çıktığı, m. 147 veya 153'teki engellerin gerçekleştiği (önceki evliliğin sona ermesi, erginlik, gebelik) ve dava açanın ilgili sıfatını taşımadığı. Bu savunmalar dikkate alınarak delil listesi, her vakıayı ve özellikle tarihleri ispatlayacak biçimde hazırlanmalıdır.

@@ -62,7 +62,7 @@ jobs:
           urls = {site + "/", site + "/yazilar/", site + "/hesaplama-araclari/"}
           if once and not set(once) <= {"0"}:
               try:
-                  dosyalar = subprocess.check_output(["git", "diff", "--name-only", "--diff-filter=AM", once, simdi], text=True).split()
+                  dosyalar = subprocess.check_output(["git", "diff", "--name-only", "--diff-filter=AMD", once, simdi], text=True).split()
               except subprocess.CalledProcessError:
                   dosyalar = []
               for d in dosyalar:

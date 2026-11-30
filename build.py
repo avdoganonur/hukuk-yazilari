@@ -216,6 +216,88 @@ def yazilari_yukle() -> tuple[list[dict], list[str]]:
     return yazilar, hatalar
 
 
+# ---------------------------------------------------------------- yönlendirmeler
+
+def _yol_normal(deger: str) -> str:
+    """site.yaml'daki "eski-slug", "/yazilar/eski-slug/" gibi yazımları "/yazilar/eski-slug/" biçimine getirir."""
+    deger = str(deger).strip()
+    if not deger.startswith("/"):
+        deger = f"/yazilar/{deger}/"
+    if not deger.endswith("/") and not re.search(r"\.[a-z0-9]+$", deger):
+        deger += "/"
+    return deger
+
+
+def yonlendirmeleri_yukle(yazilar: list[dict]) -> tuple[dict[str, str], list[str]]:
+    """site.yaml "yonlendirmeler" sözlüğünü okur; zincirleri çözer ve denetler.
+
+    Birleştirilen ya da kaldırılan yazıların eski adresleri, yeni adrese yönlendiren
+    küçük bir sayfayla yayımlanır. Eski adres site haritası, RSS, llms.txt ve listelere girmez.
+    """
+    ham = SITE.get("yonlendirmeler") or {}
+    hatalar: list[str] = []
+    if not isinstance(ham, dict):
+        return {}, ["site.yaml: yonlendirmeler bir sözlük olmalı (eski-yol: yeni-yol)"]
+    harita = {_yol_normal(k): _yol_normal(v) for k, v in ham.items()}
+    yazi_yollari = {y["yol"] for y in yazilar}
+    sonuc: dict[str, str] = {}
+    for eski in harita:
+        hedef, gorulen = harita[eski], {eski}
+        while hedef in harita:
+            if hedef in gorulen:
+                hatalar.append(f"yönlendirme döngüsü: {eski}")
+                break
+            gorulen.add(hedef)
+            hedef = harita[hedef]
+        if eski in yazi_yollari:
+            hatalar.append(f"yönlendirme: {eski} için hâlâ bir yazı dosyası var; dosyayı silin ya da yönlendirmeyi kaldırın")
+        if hedef.startswith("/yazilar/") and hedef != "/yazilar/" and hedef not in yazi_yollari:
+            hatalar.append(f"yönlendirme: {eski} → {hedef} hedef yazı bulunamadı")
+        sonuc[eski] = hedef
+    return sonuc, hatalar
+
+
+IC_BAGLANTI_RE = re.compile(r"\(/yazilar/([a-z0-9-]+)/(?:#[^)]*)?\)")
+
+
+def ic_baglanti_uyarilari(yazilar: list[dict], yonlendirmeler: dict[str, str]) -> list[str]:
+    """Yazılardaki /yazilar/<slug>/ bağlantılarını denetler: olmayan ya da yönlendirilmiş adres."""
+    sluglar = {y["slug"] for y in yazilar}
+    uyarilar = []
+    for y in yazilar:
+        metin = y["govde"] + " ".join(str(s.get("cevap", "")) for s in y["sss"])
+        for s in sorted(set(IC_BAGLANTI_RE.findall(metin))):
+            yol = f"/yazilar/{s}/"
+            if yol in yonlendirmeler:
+                uyarilar.append(f"{y['slug']}: eski adrese bağlantı {yol} → {yonlendirmeler[yol]}")
+            elif s not in sluglar:
+                uyarilar.append(f"{y['slug']}: kırık iç bağlantı {yol}")
+    return uyarilar
+
+
+def yonlendirme_sayfasi(eski: str, yeni: str) -> str:
+    hedef_tam = tam_url(yeni)
+    hedef_yerel = ON_EK + yeni
+    return f"""<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yazı taşındı | {e(SITE['ad'])}</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{e(hedef_tam)}">
+<meta http-equiv="refresh" content="0; url={e(hedef_yerel)}">
+<style>body{{font:1rem/1.6 system-ui,sans-serif;margin:3rem auto;max-width:36rem;padding:0 1rem;color:#1f2428;background:#f5f7f6}}a{{color:#5a3f96}}@media (prefers-color-scheme:dark){{body{{color:#e6e8e7;background:#16191c}}a{{color:#b9a3e6}}}}</style>
+</head>
+<body>
+<p>Bu yazı güncellenerek yeni adresine taşındı.</p>
+<p><a href="{e(yeni)}">{e(hedef_tam)}</a></p>
+<script>location.replace({json.dumps(hedef_yerel)});</script>
+</body>
+</html>
+"""
+
+
 # ---------------------------------------------------------------- şablonlar
 
 CSS_SURUM = ""
@@ -1000,8 +1082,17 @@ def main() -> int:
     if len(set(sluglar)) != len(sluglar):
         print("Aynı dosya adına sahip iki yazı var.")
         return 1
+    yonlendirmeler, yon_hatalari = yonlendirmeleri_yukle(yazilar)
+    if yon_hatalari:
+        print("Yönlendirmelerde düzeltilmesi gereken hatalar var:\n  - " + "\n  - ".join(yon_hatalari))
+        return 1
+    for u in ic_baglanti_uyarilari(yazilar, yonlendirmeler):
+        print(f"Uyarı – {u}")
+    if yonlendirmeler:
+        print(f"{len(yonlendirmeler)} eski adres yönlendiriliyor.")
 
-    yayinda = sorted((y for y in yazilar if not y["taslak"] and y["tarih"] <= BUGUN),
+    yayinda = sorted((y for y in yazilar if not y["taslak"] and y["tarih"] <= BUGUN
+                      and y["yol"] not in yonlendirmeler),
                      key=lambda y: (y["tarih"], y["slug"]), reverse=True)
     bekleyen = [y["slug"] for y in yazilar if y not in yayinda]
     print(f"{len(yayinda)} yazı yayında" + (f", {len(bekleyen)} yazı bekliyor: {', '.join(bekleyen)}" if bekleyen else "."))
@@ -1035,6 +1126,8 @@ def main() -> int:
     yaz("/hakkinda/", md_sayfa("hakkinda.md", "/hakkinda/", "hakkinda", [kisi_jsonld(), buro_jsonld()]))
     yaz("/yasal-uyari/", md_sayfa("yasal-uyari.md", "/yasal-uyari/"))
     yaz("/404.html", bulunamadi())
+    for eski, yeni in yonlendirmeler.items():
+        yaz(eski, yonlendirme_sayfasi(eski, yeni))
     yaz("/rss.xml", rss(yayinda))
     yaz("/sitemap.xml", site_haritasi(yayinda, araclar))
     yapay_zeka = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",

@@ -132,7 +132,7 @@ Ziynet eşyasının bozdurulup peşinata katılması da sık rastlanan bir iddia
 
 ## Aile konutu şerhi ve geçici önlemler
 
-Kredili konut çoğu zaman aile konutudur. Eşlerden biri, diğerinin açık rızası olmadıkça aile konutunu devredemez ve üzerindeki hakları sınırlayamaz; malik olmayan eş tapu kütüğüne gerekli şerhin verilmesini tapu müdürlüğünden isteyebilir (TMK m. 194). Şerhin işleyişi ve rızanın kapsamı [aile konutu şerhi](/yazilar/aile-konutu-serhi/) ve [aile konutu şerhi ve eşin rızası](/yazilar/aile-konutu-serhi-ve-esin-rizasi/) yazılarında ele alınmıştır.
+Kredili konut çoğu zaman aile konutudur. Eşlerden biri, diğerinin açık rızası olmadıkça aile konutunu devredemez ve üzerindeki hakları sınırlayamaz; malik olmayan eş tapu kütüğüne gerekli şerhin verilmesini tapu müdürlüğünden isteyebilir (TMK m. 194). Şerhin işleyişi ve rızanın kapsamı [aile konutu şerhi ve eşin açık rızası](/yazilar/aile-konutu-serhi/) yazısında ele alınmıştır.
 
 Şerh, tasfiye alacağını güvenceye alan bir araç değildir. Şerh devir ve sınırlamayı eşin rızasına bağlar; katılma alacağının ödenmesini sağlamaz. Alacağın güvencesi için ayrıca düşünülmesi gereken araçlar şunlardır:
 

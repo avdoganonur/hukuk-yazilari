@@ -49,3 +49,17 @@ konu_tanitim:
     giris:
       - "Bu bölümde işçi ile işveren arasındaki uyuşmazlıklara ilişkin yazılar yer alır: kıdem ve ihbar tazminatı, ücret ve fazla çalışma alacakları, işe iade davası, iş kazası ve meslek hastalığı, sigortasız çalışma ve hizmet tespiti, iş hukukunda zorunlu arabuluculuk."
       - "Yazılar Türk iş hukukuna ilişkin genel bilgilendirme metinleridir; Kayseri ve çevresindeki iş mahkemelerinde izlenen usule ilişkin notlar da içerir. Somut bir uyuşmazlık için dosyanın kendi belgeleriyle değerlendirilmesi gerekir."
+
+# Birleştirilen (mükerrer) yazıların eski adresleri → yeni adres (Onur 30.11.2026, anahtar kelime yamyamlığı).
+# Her eski adres için yönlendirme sayfası üretilir (meta refresh + canonical + noindex);
+# eski adresler site haritası, RSS, llms.txt ve listelere girmez. Eski yazının .md dosyası silinmiş olmalıdır.
+yonlendirmeler:
+  /yazilar/bosanmada-maddi-ve-manevi-tazminat/: /yazilar/bosanmada-maddi-ve-manevi-tazminat-davasi/
+  /yazilar/aile-konutu-serhi-ve-esin-rizasi/: /yazilar/aile-konutu-serhi/
+  /yazilar/evliligin-iptali-mutlak-ve-nisbi-butlan/: /yazilar/evliligin-butlani/
+  /yazilar/kira-depozitosu-siniri-saklanmasi-ve-iadesi/: /yazilar/kira-depozitosu-guvence-bedeli/
+  /yazilar/toplu-isci-cikarma-bildirim-ve-sartlar/: /yazilar/toplu-isten-cikarma/
+  /yazilar/yillik-ucretli-izin-hakki-ve-kullanilmayan-izinler/: /yazilar/yillik-izin-sureleri-ve-kullanimi/
+  /yazilar/ceza-yargilamasinda-tanigin-cagrilmasi-ve-cekinmesi/: /yazilar/ceza-yargilamasinda-tanikliktan-cekinme/
+  /yazilar/apartman-aidati-ortak-gider-ve-isletme-projesi/: /yazilar/apartman-aidati-odenmezse-ne-olur/
+  /yazilar/fazla-mesai-ucreti-ve-serbest-zaman/: /yazilar/fazla-calisma-ucreti-nasil-hesaplanir/
