@@ -1,0 +1,15 @@
+# Ölçüm notları (site trafiği ve Google görünürlüğü)
+
+Sayaç: GoatCounter (çerezsiz), avukatonurdogan.goatcounter.com. Onur'un kendi ziyaretleri IP ile hariç tutuldu; IP değişirse GoatCounter ayarlarından güncellenir.
+Search Console: URL önekli mülk https://avukatonurdogan.com/ (alan adı mülküne erişim yok); Onur'un bilgisayarındaki yerleşik tarayıcıdan bakılır.
+
+## 30.11.2026 Search Console anlık görüntü (16.10–28.11.2026)
+- 34 tıklama, ~3.000 gösterim, TO %1,1, ortalama konum 21,6. Tıklamaların 22'si ana sayfaya.
+- Sorgular: "kayseri tazminat avukatı" 133 gösterim, "kayseri avukat" 109, "doğan hukuk bürosu" 57 (4 tık), "iş davaları" 45, "kayseri ceza avukatı" 44, "işçi avukatı" 14, "kayseri iş hukuku avukatı" 14.
+- Dizine ekleme: 565 sayfadan 55'i dizinde; 309 "Tarandı – dizine eklenmemiş", 201 "Keşfedildi – dizine eklenmemiş". Site haritası başarılı.
+- Yorum: yeni alan adı + kısa sürede çok içerik + dış bağlantı yok. Nitelik ve iç bağlantı güçlendirmesi öncelikli.
+
+## Haftalık nitelik turu (her pazartesi; Onur 30.11.2026: "niteliği de artıracağız, ikisini de yapacağız")
+1. GoatCounter (son 7 gün en çok okunanlar) ve Search Console (gösterim alan sayfalar/sorgular) verisini al; buraya tarihli kısa satır ekle.
+2. En çok gösterim/okuma alan 2–3 yazıyı güncelle ve derinleştir (usul, güncel değişiklik, SSS, Kayseri usul notu, iç bağlantılar), `guncelleme:` tarihini ekle, ayrı denetçiden geçir, yayınla.
+3. Onur'a kısa haftalık rapor: ziyaretçi, en çok okunanlar, gösterim/tıklama, dizindeki sayfa sayısı, güncellenen yazılar.

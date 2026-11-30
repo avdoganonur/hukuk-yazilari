@@ -13,6 +13,7 @@ Onur 30.11.2026: "websitesindeki yazıları günde 5 e yükseltelim" → TUR BA�
 5. Ara kayıt: stop hook temiz ağaç ister; taslakları yazilar-100'e commit+push et.
 6. YAYINLA: `git -C /home/claude/hukuk-yazilari show origin/main:ops/yayinla.sh > /tmp/yayinla.sh && bash /tmp/yayinla.sh "Yeni yazılar: ..." <slug1> <slug2>` (betik kendi geçici worktree.sini açar). Sonra `gh run list -R avdoganonur/hukuk-yazilari -L 1` ile "Siteyi yayınla" başarı kontrolü. geo-konular'dan seçildiyse satırları "- [x]" yap.
 7. PİN (Onur 22.10.2026): Metricool (blogId 7460259) bağlıysa her yazı için Pinterest pini: providers [{"network":"pinterest"}], media ["https://avukatonurdogan.com/og/<slug>.png"], pinterestData {"boardId":"774619273348500994","pinTitle": kurumsal başlık ≤100 karakter,"pinLink":"https://avukatonurdogan.com/yazilar/<slug>/","pinNewFormat":true}, text = aciklama. Günde en çok 2 pin (11:00 ve 19:00 İstanbul), dolu saatleri atla. Bağlı değilse veya o ayın ücretsiz plan hakkı (20) dolmuşsa ops/pin-bekleyen.md'ye ekle; ay başında o dosyadaki kurala göre planla.
+7b. PAZARTESİ: ops/olcum.md "Haftalık nitelik turu" adımlarını da uygula (yeni 5 yazıya ek olarak).
 8. BİLDİR: SendUserMessage ile kısa Türkçe: yayınlanan başlıklar, önemli düzeltmeler, yayınlanmayan varsa nedeni, bekleyen pin sayısı.
 
 Kurallar: Türk hukuku; reklam yasağı; karar künyesi yalnız resmî karar aramada bulunursa; değişken tutar yok; Instagram/WhatsApp/Facebook açılmaz; mevzuat.gov.tr/resmigazete WebFetch engelini aşmaya çalışma.
