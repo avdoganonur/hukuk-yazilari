@@ -482,6 +482,9 @@ def ana_sayfa(yazilar: list[dict]) -> str:
     <li><a href="/yazilar/iscinin-hakli-nedenle-derhal-feshi/">İşçinin haklı feshi</a></li>
     <li><a href="/yazilar/iscilik-alacaklarinda-zorunlu-arabuluculuk/">İşçi davalarında arabuluculuk</a></li>
     <li><a href="/hesaplama-araclari/kidem-tazminati-hesaplama/">Kıdem tazminatı hesaplama</a></li>
+    <li><a href="/yazilar/kayseri-is-mahkemelerinde-dava-sureci/">Kayseri iş mahkemelerinde dava süreci</a></li>
+    <li><a href="/yazilar/kayseride-iscilik-alacaklarinda-arabuluculuk-sureci/">Kayseri'de arabuluculuk süreci</a></li>
+    <li><a href="/yazilar/kayseride-is-kazasi-sonrasi-izlenecek-yol/">Kayseri'de iş kazası sonrası yol</a></li>
   </ul>
 </section>
 <section class="arac-vitrini" aria-labelledby="vitrin-b"><div><p class="bolum-etiket">PRATİK ARAÇLAR</p><h2 id="vitrin-b">Hesaplamalar, bir arada.</h2><p>İlgili açıklama ve kaynaklarıyla hukuki hesaplama araçları.</p></div><a href="/hesaplama-araclari/">Araçları inceleyin <span aria-hidden="true">↗</span></a></section>
