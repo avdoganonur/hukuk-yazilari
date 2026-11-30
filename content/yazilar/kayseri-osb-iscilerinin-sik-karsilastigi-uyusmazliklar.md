@@ -90,7 +90,7 @@ Ulusal bayram ve genel tatil günlerinde çalışılmazsa o günün ücreti tam 
 
 ## İş kazası ve iş sağlığı ve güvenliği yükümlülükleri
 
-6331 sayılı İş Sağlığı ve Güvenliği Kanunu m. 4'e göre işveren, çalışanların işle ilgili sağlık ve güvenliğini sağlamakla yükümlüdür. İşverenin dışarıdan uzman kişi veya kuruluştan hizmet alması bu sorumluluğu ortadan kaldırmaz; çalışanların yükümlülükleri de işverenin sorumluluğunu etkilemez. Ciddi ve yakın tehlike ile karşılaşan çalışan kurula, kurul yoksa işverene başvurarak durumun tespitini ve tedbir alınmasını isteyebilir. Talep yerinde görülürse tedbir alınıncaya kadar çalışmaktan kaçınabilir; bu süre içinde ücreti ve diğer hakları saklıdır (6331 m. 13).
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu m. 4'e göre işveren, çalışanların işle ilgili sağlık ve güvenliğini sağlamakla yükümlüdür. İşverenin dışarıdan uzman kişi veya kuruluştan hizmet alması bu sorumluluğu ortadan kaldırmaz. Ciddi ve yakın tehlike ile karşılaşan çalışan kurula, kurul yoksa işverene başvurarak durumun tespitini ve tedbir alınmasını isteyebilir. Talep yerinde görülürse tedbir alınıncaya kadar çalışmaktan kaçınabilir; bu süre içinde ücreti ve diğer hakları saklıdır (6331 m. 13).
 
 İş kazası kavramı 5510 sayılı Kanunun 13. maddesinde düzenlenir. Sanayi bölgelerinde önem taşıyan hâllerden biri, sigortalının işverence sağlanan bir taşıtla işin yapıldığı yere gidiş gelişi sırasında meydana gelen kazadır. Servis aracında geçirilen kaza bu nedenle, servis süresinin çalışma süresinden sayılıp sayılmadığından bağımsız olarak iş kazası sayılır.
 
