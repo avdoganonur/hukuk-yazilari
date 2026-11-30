@@ -111,3 +111,5 @@ Sık yapılan hatalar şunlardır:
 - Anlaşma belgesinde tutarların brüt/net ayrımı yapılmadan yazılması ve icra aşamasında kesinti tartışmasına yol açılması.
 
 Davalı işverenin muhtemel savunmaları da dosya kurulurken öngörülmelidir: arabuluculuğun yetkisiz büroda yapıldığı (ancak bu itiraz en geç ilk toplantıda ileri sürülmelidir), dava konusu kalemin arabuluculukta görüşülmediği, işe iade başvurusunun bir aylık süreden sonra yapıldığı ve anlaşma belgesindeki ibra ifadesinin dava konusu alacağı da kapsadığı. Son tutanak, başvuru formu ve anlaşma metni bu savunmalara karşı ilk delillerdir; dosyaya eksiksiz konulmalıdır.
+
+Kayseri'de iş hukukuna ilişkin diğer sayfalar: [Kayseri'de iş mahkemelerinde dava süreci](/yazilar/kayseri-is-mahkemelerinde-dava-sureci/); [Kayseri'de OSB işçilerinin sık karşılaştığı uyuşmazlıklar](/yazilar/kayseri-osb-iscilerinin-sik-karsilastigi-uyusmazliklar/); [Kayseri'de iş kazası sonrası izlenecek yol](/yazilar/kayseride-is-kazasi-sonrasi-izlenecek-yol/).

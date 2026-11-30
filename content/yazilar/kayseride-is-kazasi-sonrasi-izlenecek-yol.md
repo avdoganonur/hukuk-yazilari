@@ -144,3 +144,5 @@ Sık yapılan hatalar şunlardır: iş kazası tazminatıyla birlikte kıdem, ih
 - Zamanaşımı.
 
 İşçinin kendi kusurunun etkisi ve indirim sebepleri [tazminatta indirim sebepleri](/yazilar/tazminatta-indirim-sebepleri/) yazısında ele alınmıştır. Kanaatimizce bu savunmalara karşı en etkili hazırlık, kazadan hemen sonra oluşan resmî tutanakların ve işyerinin iş sağlığı ve güvenliği kayıtlarının dosyaya eksiksiz kazandırılmasıdır.
+
+Kayseri'de iş hukukuna ilişkin diğer sayfalar: [Kayseri'de iş mahkemelerinde dava süreci](/yazilar/kayseri-is-mahkemelerinde-dava-sureci/); [Kayseri'de işçilik alacaklarında arabuluculuk süreci](/yazilar/kayseride-iscilik-alacaklarinda-arabuluculuk-sureci/); [Kayseri'de OSB işçilerinin sık karşılaştığı uyuşmazlıklar](/yazilar/kayseri-osb-iscilerinin-sik-karsilastigi-uyusmazliklar/).
