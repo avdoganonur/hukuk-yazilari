@@ -856,3 +856,11 @@ h1, .imza-ad { font-family: var(--serif); }
   .ana-duzen .arac-vitrini { grid-column: 1; grid-row: 1; }
   .ana-duzen .ana-yazilar { grid-column: 1; grid-row: 2; }
 }
+
+/* Ana sayfa: iş hukuku odak bölümü */
+.is-odak { padding-block: 2.5rem 3rem; border-top: 1px solid var(--cizgi); }
+.is-odak-acik { max-width: 46rem; color: var(--ikincil, inherit); margin: 0 0 1.25rem; line-height: 1.6; }
+.is-odak-liste { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: .5rem 1.5rem; }
+.is-odak-liste a { display: block; padding: .6rem 0; border-bottom: 1px solid var(--cizgi); text-decoration: none; color: inherit; }
+.is-odak-liste a::after { content: " ↗"; color: var(--mor); }
+.is-odak-liste a:hover { color: var(--mor); }

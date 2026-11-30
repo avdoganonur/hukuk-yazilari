@@ -469,14 +469,29 @@ def ana_sayfa(yazilar: list[dict]) -> str:
   <div class="bolum-kunye"><p class="bolum-etiket">01 / HUKUK ALANLARI</p><div class="bolum-satir"><h2 id="konular-b" class="bolum-baslik">Hangi konuyu arıyorsunuz?</h2><p>İlgilendiğiniz alandan başlayın.</p></div></div>
   {konu_izgarasi(yazilar)}
 </nav>
+<section class="is-odak" aria-labelledby="is-odak-b">
+  <div class="bolum-kunye"><p class="bolum-etiket">İŞ HUKUKU · KAYSERİ</p><div class="bolum-satir"><h2 id="is-odak-b" class="bolum-baslik">İşçi hakları ve tazminat davaları</h2><a href="/konu/is-hukuku/">Tüm iş hukuku yazıları <span aria-hidden="true">↗</span></a></div></div>
+  <p class="is-odak-acik">İşçi avukatı ya da tazminat avukatı arayanların en sık sorduğu konular: kıdem tazminatı ve ihbar tazminatı, ödenmeyen ücret ve fazla mesai alacakları, işe iade davası, iş kazası tazminatı ve işçi davalarında zorunlu arabuluculuk. Aşağıdaki yazılar Kayseri'deki iş mahkemelerinde görülen işçi–işveren uyuşmazlıklarına ilişkin genel bilgilendirme amaçlıdır.</p>
+  <ul class="is-odak-liste">
+    <li><a href="/yazilar/kidem-tazminatina-hak-kazanma-sartlari/">Kıdem tazminatı şartları</a></li>
+    <li><a href="/yazilar/ihbar-suresi-ve-ihbar-tazminati/">İhbar tazminatı</a></li>
+    <li><a href="/yazilar/ise-iade-davasi-sartlar-ve-sureler/">İşe iade davası</a></li>
+    <li><a href="/yazilar/is-kazasinda-isverenin-sorumlulugu-ve-tazminat/">İş kazası tazminatı</a></li>
+    <li><a href="/yazilar/fazla-calisma-ucreti-nasil-hesaplanir/">Fazla mesai alacağı</a></li>
+    <li><a href="/yazilar/maasi-odenmeyen-iscinin-haklari/">Ödenmeyen ücret</a></li>
+    <li><a href="/yazilar/iscinin-hakli-nedenle-derhal-feshi/">İşçinin haklı feshi</a></li>
+    <li><a href="/yazilar/iscilik-alacaklarinda-zorunlu-arabuluculuk/">İşçi davalarında arabuluculuk</a></li>
+    <li><a href="/hesaplama-araclari/kidem-tazminati-hesaplama/">Kıdem tazminatı hesaplama</a></li>
+  </ul>
+</section>
 <section class="arac-vitrini" aria-labelledby="vitrin-b"><div><p class="bolum-etiket">PRATİK ARAÇLAR</p><h2 id="vitrin-b">Hesaplamalar, bir arada.</h2><p>İlgili açıklama ve kaynaklarıyla hukuki hesaplama araçları.</p></div><a href="/hesaplama-araclari/">Araçları inceleyin <span aria-hidden="true">↗</span></a></section>
 <section class="liste-bolum ana-yazilar" aria-labelledby="son-b">
   <div class="bolum-kunye"><p class="bolum-etiket">02 / YAYINLAR</p><div class="bolum-satir"><h2 id="son-b" class="bolum-baslik">Hukuk notları</h2><a href="/yazilar/">Tüm yazılar <span aria-hidden="true">↗</span></a></div></div>
   {liste(son)}
   {tum}
 </section></div>"""
-    return sayfa(baslik=f"{SITE['ad']} | Kayseri Avukat – {SITE['yazar']['buro']}", baslik_tam=True,
-                 aciklama=SITE["aciklama"], yol="/", icerik=icerik, jsonld=[site_jsonld(), buro_jsonld()])
+    return sayfa(baslik=f"{SITE['ad']} | Kayseri Avukat – İşçi ve Tazminat Davaları, İş Hukuku", baslik_tam=True,
+                 aciklama="Kayseri'de iş hukuku: kıdem ve ihbar tazminatı, işçi alacakları, işe iade, iş kazası tazminatı ve işçi davalarına ilişkin yazılar ve hesaplama araçları. Av. Onur Doğan, Kayseri Barosu.", yol="/", icerik=icerik, jsonld=[site_jsonld(), buro_jsonld()])
 
 
 def tum_yazilar(yazilar: list[dict]) -> str:
