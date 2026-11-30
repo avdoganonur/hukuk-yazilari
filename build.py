@@ -238,6 +238,9 @@ def sayfa(*, baslik: str, aciklama: str, yol: str, icerik: str, aktif: str = "",
     adres = "<br>".join(e(s) for s in y["adres"])
     eposta = (f'<br><a href="mailto:{e(y["eposta"])}">{e(y["eposta"])}</a>'
               if y.get("eposta") else "")
+    gc = SITE.get("goatcounter")
+    sayac = (f'<script data-goatcounter="https://{e(gc)}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
+             if gc else "")
     return f"""<!doctype html>
 <html lang="tr">
 <head>
@@ -265,6 +268,7 @@ def sayfa(*, baslik: str, aciklama: str, yol: str, icerik: str, aktif: str = "",
 <link rel="alternate" type="application/rss+xml" title="{e(SITE['ad'])} – yazılar" href="/rss.xml">
 <meta name="p:domain_verify" content="7e97c9488c334824dd46bf8a580bd31c">
 {ld}
+{sayac}
 </head>
 <body>
 <a class="atla" href="#icerik">İçeriğe geç</a>
