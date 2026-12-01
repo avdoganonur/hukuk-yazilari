@@ -37,3 +37,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - hukuk-davasinda-on-inceleme (29.11)
 - tapu-kaydinin-duzeltilmesi-davasi (30.11)
 - yabanci-unsurlu-bosanmada-uygulanacak-hukuk (30.11)
+- isveren-vekillerinin-is-guvencesi (01.12)
+- ucret-garanti-fonu (01.12)
+- tutuklanan-iscinin-is-sozlesmesinin-feshi (01.12)
+- iscilik-alacaklarinda-faiz (01.12)
+- basin-yoluyla-kisilik-hakki-ihlali-ve-tazminat (01.12)
