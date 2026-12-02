@@ -51,7 +51,7 @@ Kısa cevap şudur: 5510 sayılı Kanun m. 19'a göre meslekte kazanma gücü en
 
 Bu şartlardan üç sonuç çıkar:
 
-- Gelir için ayrıca belirli bir prim gün sayısı, sigortalılık süresi ya da yaş aranmaz. Belirleyici olan, olayın iş kazası veya meslek hastalığı olması ile oranın yüzde onu bulmasıdır.
+- Gelir için ayrıca belirli bir prim gün sayısı, sigortalılık süresi ya da yaş aranmaz; ancak m. 4/1-(b) kapsamındaki sigortalılarda gelir bağlanması, genel sağlık sigortası dahil prim borçlarının ödenmiş olmasına bağlıdır (m. 19). Belirleyici olan, olayın iş kazası veya meslek hastalığı olması ile oranın yüzde onu bulmasıdır.
 - Hastanenin düzenlediği sağlık kurulu raporundaki oran tek başına hak doğurmaz. Oranı belirleyen merci Kurum Sağlık Kuruludur; hastane raporu bu kararın dayanağıdır.
 - Yüzde onun altındaki kayıp için gelir bağlanmaz. Bu durum işverene karşı tazminat hakkını ortadan kaldırmaz; tazminat davasındaki maluliyet oranı ayrıca belirlenir.
 
@@ -73,7 +73,7 @@ Bakıma muhtaçlık, gelir oranını yüzde yetmişten yüzde yüze çıkardığ
 
 ## Kontrol muayenesi ve oranın değişmesi
 
-Bağlanan gelirin oranı kesin değildir. Kontrol muayenesi 5510 m. 94'te düzenlenir. Sürekli iş göremezlik geliri alan sigortalı, durumunun ağırlaştığını veya başkasının sürekli bakımına muhtaç hâle geldiğini ileri sürerek gelirinin yeniden düzenlenmesini isteyebilir. Kurum da bu kişileri kontrol muayenesine tabi tutabilir.
+Bağlanan gelirin oranı kesin değildir. Kontrol muayenesi 5510 m. 94'te düzenlenir. Sürekli iş göremezlik geliri alan sigortalı, malullük durumunda artma olduğunu veya başkasının sürekli bakımına muhtaç hâle geldiğini ileri sürerek gelirinin yeniden düzenlenmesini isteyebilir. Kurum da bu kişileri kontrol muayenesine tabi tutabilir.
 
 Kontrol muayenesinin sonuçları kanunda ayrıntılı olarak düzenlenmiştir:
 
@@ -104,7 +104,7 @@ Türk Borçlar Kanunu m. 55/1'e göre kısmen veya tamamen rücu edilemeyen sosy
 
 Kurumun işverene rücuu, m. 21/1 uyarınca sigortalının veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlıdır ve işverenin sorumluluğu belirlenirken kaçınılmazlık ilkesi dikkate alınır. Öğretide, işverenin ilk peşin sermaye değerinden kusur oranı kadar sorumlu olduğu aktarılmaktadır. Kanaatimizce m. 55/1 ile m. 21 birlikte okunduğunda, tazminattan indirilecek tutar Kurumun bu işverene rücu edebileceği kısımla sınırlı kalmalıdır. Kurumun rücu edemediği kısım, örneğin kaçınılmazlık veya sigortalının kendi kusuruna isabet eden pay, işverenin tazminat borcunu azaltmamalıdır. Rücu alacağının hesabı ve sınırları [SGK rücu davası](/yazilar/sgk-rucu-davasi-is-kazasi/) yazısında ayrıntılı olarak işlenmiştir.
 
-7589 sayılı Kanunun 18. maddesiyle TBK m. 55'e faiz rejimine ilişkin yeni hükümler eklenmiştir. Buna göre çalışma gücünün azalması veya yitirilmesinden doğan tazminatta, zarar görenin kazancının bilindiği döneme ilişkin kısma zarar doğuran olay tarihinden, bilinmeyen döneme ilişkin kısma ise karar tarihinden itibaren kanuni faiz işletilir. Aynı değişiklikle tahkikat başlamadan önce yapılan ödemelerin tazminattan oransal olarak mahsubu da düzenlenmiştir. Hükmün hangi olaylara uygulanacağı 7589 sayılı Kanunun geçiş hükmüne göre belirlendiğinden, olay tarihi talep sonucu kurulmadan önce kontrol edilmelidir.
+7589 sayılı Kanunun 18. maddesiyle TBK m. 55'e faiz rejimine ilişkin yeni hükümler eklenmiştir. Buna göre çalışma gücünün azalması veya yitirilmesinden doğan tazminatta, zarar görenin kazancının bilindiği döneme ilişkin kısma zarar doğuran olay tarihinden, bilinmeyen döneme ilişkin kısma ise karar tarihinden itibaren kanuni faiz işletilir. Aynı değişiklikle ifa amacıyla tahkikat başlayıncaya kadar yapılan ödemelerin, ödeme tarihine göre belirlenecek tazminattan oransal olarak mahsubu da düzenlenmiştir. Geçiş hükmüne göre bu değişiklik, yürürlük tarihi olan 31 Temmuz 2026'dan önce meydana gelen haksız fiillere uygulanmaz; bu olaylarda maddenin önceki hâli uygulanır. Bu nedenle olay tarihi talep sonucu kurulmadan önce kontrol edilmelidir.
 
 ## Usul
 
