@@ -42,3 +42,7 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - tutuklanan-iscinin-is-sozlesmesinin-feshi (01.12)
 - iscilik-alacaklarinda-faiz (01.12)
 - basin-yoluyla-kisilik-hakki-ihlali-ve-tazminat (01.12)
+- toplu-is-sozlesmesinden-yararlanma-ve-dayanisma-aidati (02.12)
+- surekli-is-goremezlik-geliri (02.12)
+- iscinin-kisisel-verileri-ve-ozluk-dosyasi (02.12)
+- isyerinde-cinsel-taciz-ve-iscinin-fesih-hakki (02.12)
