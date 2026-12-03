@@ -46,3 +46,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - surekli-is-goremezlik-geliri (02.12)
 - iscinin-kisisel-verileri-ve-ozluk-dosyasi (02.12)
 - isyerinde-cinsel-taciz-ve-iscinin-fesih-hakki (02.12)
+- calisma-belgesi-ve-hizmet-belgesi (03.12)
+- aciga-atilan-imzanin-kotuye-kullanilmasi-sucu (03.12)
+- yabanci-iscinin-calisma-izni-ve-haklari (03.12)
+- gunluk-calisma-suresi-ve-ara-dinlenmesi (03.12)
+- cocuk-ve-genc-isci-calistirma (03.12)
