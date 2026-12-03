@@ -50,7 +50,7 @@ dayanak:
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5"
 sss:
   - soru: "Günde on iki saat çalışılan işyerinde ara dinlenmesi olarak ne kadar süre düşülür?"
-    cevap: "Kanun yedi buçuk saati aşan işlerde en az bir saat öngörür. Öğretide ve yayımlanmış kararlarda aktarıldığına göre Yargıtay, on bir saati aşan çalışmalarda en az bir buçuk saat, on dört saat ve üzerindeki çalışmalarda iki saat ara dinlenmesi düşmektedir. Bu oranlar varsayımdır; işyerinde fiilen daha kısa ya da daha uzun dinlenme kullandırıldığı ispatlanırsa fiilî düzen esas alınır."
+    cevap: "Kanun yedi buçuk saati aşan işlerde en az bir saat öngörür. Öğretide ve yayımlanmış kararlarda aktarıldığına göre Yargıtay, on bir saati aşan çalışmalarda en az bir buçuk saat, on dört saat ve üzerindeki çalışmalarda iki saat ara dinlenmesi düşmektedir. Bu süreler varsayımdır; işyerinde fiilen daha kısa ya da daha uzun dinlenme kullandırıldığı ispatlanırsa fiilî düzen esas alınır."
   - soru: "Ara dinlenmesini işyerinde geçiren işçinin bu süresi çalışma süresine eklenir mi?"
     cevap: "Kendiliğinden eklenmez. İşçi ara dinlenmesinde serbesttir ve süreyi işyerinde geçirmesi, örneğin yemeğini işyerinde yemesi, dinlenmenin kullanılmadığını göstermez. Buna karşılık işçi bu sürede çalıştırılıyor ya da çıkacak iş için hazır bekletiliyorsa süre m. 66/1-(c) karşısında çalışma süresinden sayılır."
   - soru: "İşverenin sağladığı servis aracında geçen süre çalışma süresi midir?"
