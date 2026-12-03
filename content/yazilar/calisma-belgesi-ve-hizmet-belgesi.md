@@ -111,7 +111,7 @@ Tazminattan bağımsız olarak idari yaptırım da vardır. Çalışma ve Sosyal
 
 Sık yapılan hatalar şunlardır:
 
-- Belgenin işverenden yazılı olarak istenmemesi ve bu istemin delilinin saklanmaması; TBK m. 426 kapsamındaki taleplerde istem tarihi gecikmenin başlangıcını gösterir.
+- Belgenin işverenden yazılı olarak istenmemesi ve bu istemin delilinin saklanmaması; kanaatimizce TBK m. 426 kapsamındaki taleplerde istem tarihi gecikmenin başlangıcını gösterir.
 - Tazminat talebinde zararın soyut bırakılması; reddedilen iş başvurusu, teklif edilen ücret ve ret gerekçesi somut olarak gösterilmelidir.
 - Arabuluculuk başvurusunda belge talebi ile tazminat talebinin ayrı ayrı yazılmaması.
 - İşveren tarafında belgenin SGK kayıtlarıyla karşılaştırılmadan düzenlenmesi, işçinin istemi olmadan değerlendirme veya fesih sebebi eklenmesi ve teslimin belgelenmemesi.
