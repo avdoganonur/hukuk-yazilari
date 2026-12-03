@@ -21,7 +21,7 @@ dayanak:
   - ad: "4857 sayılı İş Kanunu m. 53"
     not: "On sekiz ve daha küçük yaştaki işçilerin yıllık izni yirmi günden az olamaz"
   - ad: "4857 sayılı İş Kanunu m. 39"
-    not: "Asgari ücretin Asgari Ücret Tespit Komisyonunca belirlenmesi"
+    not: "Asgari ücretin Bakanlıkça Asgari Ücret Tespit Komisyonu aracılığıyla belirlenmesi"
   - ad: "4857 sayılı İş Kanunu m. 104"
     not: "m. 71, 72 ve 73'e aykırılıkta idari para cezası"
   - ad: "6331 sayılı İş Sağlığı ve Güvenliği Kanunu m. 3"
@@ -32,6 +32,8 @@ dayanak:
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 27"
     not: "Emredici hükümlere aykırı sözleşmenin kesin hükümsüzlüğü"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
+  - ad: "6098 sayılı Türk Borçlar Kanunu m. 52"
+    not: "Zarar görenin kusuru nedeniyle tazminatta indirim"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 394"
     not: "Geçersizliği sonradan anlaşılan hizmet sözleşmesinin sonuçları"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 417"
@@ -59,11 +61,11 @@ sss:
   - soru: "On dört yaşındaki bir çocuk yaz tatilinde bir işyerinde çalıştırılabilir mi?"
     cevap: "On dört yaşını doldurmuş ve zorunlu ilköğretim çağını tamamlamış çocuk, gelişimine ve okula devamına engel olmayacak hafif işlerde çalıştırılabilir. Okulların kapalı olduğu dönemde çalışma süresi, örgün eğitime devam etmeyen çocuklar için öngörülen günde yedi ve haftada otuz beş saati aşamaz. Yapılacak işin Yönetmelik eklerinde çocuk işçiler için sayılan hafif işlerden olması ve işverenin veli veya vasiyle yazılı sözleşme yapması gerekir."
   - soru: "Velisinin izni olmadan çalışan çocuk ücretini ve diğer haklarını isteyebilir mi?"
-    cevap: "Ayırt etme gücüne sahip küçük, yasal temsilcisinin rızası olmadıkça kendi işlemleriyle borç altına girmez (TMK m. 16). Bununla birlikte TBK m. 394/3 uyarınca geçersizliği sonradan anlaşılan hizmet sözleşmesi, ilişki sona erinceye kadar geçerli bir sözleşmenin bütün hüküm ve sonuçlarını doğurur. Kanaatimizce işveren, rızanın bulunmamasını çalışılmış döneme ait ücreti ve diğer hakları ödememek için ileri süremez."
+    cevap: "Ayırt etme gücüne sahip küçük, yasal temsilcisinin rızası olmadıkça kendi işlemleriyle borç altına girmez (TMK m. 16). Bununla birlikte TBK m. 394/3 uyarınca geçersizliği sonradan anlaşılan hizmet sözleşmesi, hizmet ilişkisi ortadan kaldırılıncaya kadar geçerli bir sözleşmenin bütün hüküm ve sonuçlarını doğurur. Kanaatimizce işveren, rızanın bulunmamasını çalışılmış döneme ait ücreti ve diğer hakları ödememek için ileri süremez."
   - soru: "On yedi yaşındaki işçi bir restoranda gece vardiyasında çalıştırılabilir mi?"
     cevap: "Kanunun 73. maddesi yasağı sanayiye ait işlerle sınırlı tutar. Ancak Yönetmelik, on sekiz yaşını doldurmamışların çalıştırılamayacağı işler arasında 4857 m. 69/1'deki gece dönemine rastlayan işleri de sayar ve bu yasak sanayi işleriyle sınırlı değildir. Kanaatimizce restoran gibi hizmet işyerlerinde de on sekiz yaşından küçük işçinin gece döneminde çalıştırılması hukuka aykırıdır."
   - soru: "Çocuk veya genç işçiye yetişkinlere göre daha düşük asgari ücret ödenebilir mi?"
-    cevap: "Hayır. Asgari ücret 4857 m. 39 uyarınca Asgari Ücret Tespit Komisyonunca belirlenir. Çalışma ve Sosyal Güvenlik Bakanlığının resmî tablolarında belirtildiği üzere 2014 yılından itibaren asgari ücretteki on altı yaş ayrımı kaldırılmıştır; çocuk ve genç işçi de tüm işçiler için belirlenen asgari ücretin altında ücretle çalıştırılamaz."
+    cevap: "Hayır. Asgari ücret 4857 m. 39 uyarınca Bakanlıkça Asgari Ücret Tespit Komisyonu aracılığıyla belirlenir. Çalışma ve Sosyal Güvenlik Bakanlığının resmî tablolarında belirtildiği üzere 2014 yılından itibaren asgari ücretteki on altı yaş ayrımı kaldırılmıştır; çocuk ve genç işçi de tüm işçiler için belirlenen asgari ücretin altında ücretle çalıştırılamaz."
 ---
 Çocuk ve genç işçiye ilişkin uyuşmazlıklar genellikle iki noktada düğümlenir: çalıştırmanın kendisi hukuka aykırı mıdır ve aykırıysa bu durum çocuğun alacaklarını ve işverenin sorumluluğunu nasıl etkiler? Kısa cevap şudur: 4857 sayılı İş Kanunu m. 71 on beş yaşını doldurmamış çocukların çalıştırılmasını yasaklar, istisnaları ve süreleri dar çizer; yasağa aykırı sözleşme kesin hükümsüz olsa bile çalışılan dönem TBK m. 394/3 uyarınca geçerli bir sözleşme gibi hüküm doğurur. Dava ise kural olarak çocuğun yasal temsilcisi eliyle yürütülür.
 
@@ -77,7 +79,7 @@ Sanat, kültür ve reklam faaliyetlerine ilişkin istisnanın ayrıntısı Kanun
 
 Kavramlar Çocuk ve Genç İşçilerin Çalıştırılma Usul ve Esasları Hakkında Yönetmelikte (RG 6.4.2004, 25425) tanımlanmıştır. Çocuk işçi, on dört yaşını bitirmiş, on beş yaşını doldurmamış ve ilköğretimini tamamlamış kişidir. Genç işçi ise on beş yaşını tamamlamış, ancak on sekiz yaşını tamamlamamış kişidir. 6331 sayılı İş Sağlığı ve Güvenliği Kanunu m. 3 de genç çalışanı aynı aralıkla, on beş yaşını bitirmiş ancak on sekiz yaşını doldurmamış çalışan olarak tanımlar.
 
-Kanun hangi işin hangi yaş grubuna açık olduğunu tek tek saymaz. On sekiz yaşını doldurmamışların çalıştırılması yasak olan işler, genç işçilerin ve on altı yaşını doldurmuş genç işçilerin çalıştırılabileceği işler ile çocukların yapabileceği hafif işler, m. 71 uyarınca çıkarılan Yönetmeliğin eklerinde gösterilir. Bu nedenle somut dosyada ilk iş, çocuğun yaptığı işin ilgili ekte yer alıp almadığını tespit etmektir.
+Kanun hangi işin hangi yaş grubuna açık olduğunu tek tek saymaz. On sekiz yaşını doldurmamışların çalıştırılması yasak olan işler, genç işçilerin ve on altı yaşını doldurmuş genç işçilerin çalıştırılabileceği işler ile çocukların yapabileceği hafif işler, m. 71 uyarınca çıkarılan Yönetmelikte ve eklerinde gösterilir. Bu nedenle somut dosyada ilk iş, çocuğun yaptığı işin ilgili ekte yer alıp almadığını tespit etmektir.
 
 ## Çalışma süreleri, dinlenme ve okul dönemi
 
@@ -89,7 +91,7 @@ Kanunun 71. maddesi süreleri çocuğun eğitim durumuna göre ayırır:
 
 Yönetmelik bu sınırları dinlenme kurallarıyla tamamlar. Günlük çalışma, yirmi dört saatlik zaman diliminde kesintisiz on dört saatlik dinlenme gözetilerek düzenlenir. Ara dinlenmesi, iki saatten fazla ve dört saatten az süren işlerde otuz dakika, dört saatten yedi buçuk saate kadar süren işlerde ise çalışma süresinin ortasında bir saattir. Hafta tatili kesintisiz en az kırk saattir. On sekiz yaşından küçük işçiler ulusal bayram ve genel tatil günlerinde çalıştırılamaz.
 
-Uygulamada en sık karşılaşılan aykırılık, okul dönemindeki iki saatlik sınırın aşılmasıdır. Hafta sonu ve akşam saatlerinde düzenli çalıştırılan öğrenci işçi, çoğu zaman bu sınırın çok üzerinde çalışır. Kanaatimizce bu durumda yasal sınırı aşan sürenin karşılığı da ödenmelidir; işveren, süreyi aşan çalışmanın kendisi bakımından hukuka aykırı olduğunu ileri sürerek ücret borcundan kurtulamaz. Zamlı ücret talebinde [fazla çalışma ücretine ilişkin genel kurallar](/yazilar/fazla-calisma-ucreti-nasil-hesaplanir/) ayrıca değerlendirilmelidir.
+Okul dönemindeki iki saatlik sınır özellikle dikkat gerektirir. Hafta sonu ve akşam saatlerinde düzenli çalıştırılan öğrenci işçi, çoğu zaman bu sınırın çok üzerinde çalışır. Kanaatimizce bu durumda yasal sınırı aşan sürenin karşılığı da ödenmelidir; işveren, süreyi aşan çalışmanın kendisi bakımından hukuka aykırı olduğunu ileri sürerek ücret borcundan kurtulamaz. Zamlı ücret talebinde [fazla çalışma ücretine ilişkin genel kurallar](/yazilar/fazla-calisma-ucreti-nasil-hesaplanir/) ayrıca değerlendirilmelidir.
 
 ## Yasak işler: yer ve su altı, gece, ağır ve tehlikeli işler
 
@@ -97,7 +99,7 @@ Kanunun 72. maddesine göre maden ocakları ile kablo döşemesi ve kanalizasyon
 
 Gece çalışmasında Kanun ile Yönetmelik arasında kapsam farkı vardır. 73. maddenin birinci fıkrası, sanayiye ait işlerde on sekiz yaşını doldurmamış çocuk ve genç işçilerin gece çalıştırılmasını yasaklar. Yönetmelik ise on sekiz yaşını doldurmamışların çalıştırılamayacağı işler arasında, 4857 m. 69/1'de tanımlanan gece dönemine rastlayan işleri sayar. Çalışma ve Sosyal Güvenlik Bakanlığının çalışma süreleri rehberi de on sekiz yaşını doldurmamış çocuk ve genç işçilerin gece postalarında çalıştırılmasının yasak olduğunu belirtir. Kanaatimizce hizmet sektöründe de gece çalıştırma yasaktır ve m. 73'ün dar lafzına dayanan savunma sonuç doğurmaz.
 
-Yönetmelik, yaş grubuna göre izin verilen işlerde bile on sekiz yaşını doldurmamışların çalıştırılamayacağı işleri ayrıca sayar. Bunlar arasında parça başı veya prim usulüyle ücret ödenen işler, para taşıma ve tahsilat işleri ile çocuğun fiziksel ve psikolojik yeterliliğinin üzerindeki işler de yer alır. Parça başı ücret yasağı, ücret alacağı hesabında da önem taşır: kanaatimizce bu usulle ödeme yapılmış olması, işçinin gerçek çalışma süresine göre hesap yapılmasını engellemez.
+Yönetmelik, yaş grubuna göre izin verilen işlerde bile on sekiz yaşını doldurmamışların çalıştırılamayacağı işleri ayrıca sayar. Bunlar arasında parça başı veya prim usulüyle ücret ödenen işler, para taşıma ve tahsilat işleri ile işyeri hekimi raporuyla çocuğun fiziki ve psikolojik yeterliliğinin üzerinde olduğu belirlenen işler de yer alır. Parça başı ücret yasağı, ücret alacağı hesabında da önem taşır: kanaatimizce bu usulle ödeme yapılmış olması, işçinin gerçek çalışma süresine göre hesap yapılmasını engellemez.
 
 Ağır ve tehlikeli işlere ilişkin 4857 m. 85, 6331 sayılı Kanunun 37. maddesiyle yürürlükten kaldırılmıştır. Bugün sınırı, m. 71 uyarınca çıkarılan Yönetmeliğin ekleri ile 6331 sayılı Kanunun genel hükümleri çizer. 6331 m. 10/1-ç, risk değerlendirmesinde genç, yaşlı, engelli, gebe veya emziren çalışanlar gibi özel politika gerektiren grupların durumunun dikkate alınmasını ister. Dilekçede m. 85'e dayanmak ya da eski metne göre yazılmış kaynakları aynen aktarmak, kanaatimizce kolayca önlenebilecek bir hatadır.
 
@@ -115,11 +117,11 @@ Yazılı sözleşme şartının niteliği tartışmalıdır. TBB Dergisinde yay�
 
 Yıllık izinde Kanun yaşa bağlı bir taban öngörür. 4857 m. 53 uyarınca on sekiz ve daha küçük yaştaki işçilerle elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi yirmi günden az olamaz. Yönetmelik de izni en az yirmi gün olarak düzenler. İznin kesintisiz kullandırılması esastır, ancak çocuğun isteğiyle en fazla iki parçaya bölünebilir; okula devam edenlerin izni okul tatiline denk getirilir. Kıdeme bağlı süreler ve izin ücretinin hesabı [yıllık izin yazısında](/yazilar/yillik-izin-sureleri-ve-kullanimi/) ele alınmıştır.
 
-Ücret yönünden yaşa bağlı bir indirim yoktur. Asgari ücret 4857 m. 39 uyarınca Asgari Ücret Tespit Komisyonunca belirlenir. Bakanlığın resmî asgari ücret tablolarında 2014 yılından itibaren asgari ücretteki on altı yaş ayrımının kaldırıldığı açıkça belirtilmektedir. Çocuğun kazandığı ücret ise kendisine aittir: TMK m. 359 uyarınca çocuğun kişisel kazancının yönetimi ve ondan yararlanma hakkı çocuğa aittir; ayrıntı [çocuk mallarının yönetimi yazısındadır](/yazilar/cocuk-mallarinin-yonetimi/).
+Ücret yönünden yaşa bağlı bir indirim yoktur. Asgari ücret 4857 m. 39 uyarınca Bakanlıkça Asgari Ücret Tespit Komisyonu aracılığıyla belirlenir. Bakanlığın resmî asgari ücret tablolarında 2014 yılından itibaren asgari ücretteki on altı yaş ayrımının kaldırıldığı açıkça belirtilmektedir. Çocuğun kazandığı ücret ise kendisine aittir: TMK m. 359 uyarınca çocuğun kişisel kazancının yönetimi ve ondan yararlanma hakkı çocuğa aittir; ayrıntı [çocuk mallarının yönetimi yazısındadır](/yazilar/cocuk-mallarinin-yonetimi/).
 
 ## Yasağa aykırı çalıştırmada sözleşmenin ve alacakların durumu
 
-Yaş sınırına veya yasak işlere ilişkin kurallar emredicidir. TBK m. 27/1 uyarınca kanunun emredici hükümlerine aykırı sözleşmeler kesin olarak hükümsüzdür. Ancak hizmet sözleşmesinde bu sonucun geriye etkisi TBK m. 394/3 ile sınırlanmıştır: geçersizliği sonradan anlaşılan hizmet sözleşmesi, hizmet ilişkisi sona erinceye kadar geçerli bir hizmet sözleşmesinin bütün hüküm ve sonuçlarını doğurur.
+Yaş sınırına veya yasak işlere ilişkin kurallar emredicidir. TBK m. 27/1 uyarınca kanunun emredici hükümlerine aykırı sözleşmeler kesin olarak hükümsüzdür. Ancak hizmet sözleşmesinde bu sonucun geriye etkisi TBK m. 394/3 ile sınırlanmıştır: geçersizliği sonradan anlaşılan hizmet sözleşmesi, hizmet ilişkisi ortadan kaldırılıncaya kadar geçerli bir hizmet sözleşmesinin bütün hüküm ve sonuçlarını doğurur.
 
 Öğretide bu hükmün çocuk işçiye uygulanması şu sonuçlara bağlanmaktadır (Aykaç, TBB Dergisi 2016/116):
 
@@ -166,7 +168,7 @@ Sık yapılan hatalar şunlardır: davayı küçük adına velisi yerine doğrud
 İşverenin muhtemel savunmaları ve bunlara karşı dikkat edilecek noktalar:
 
 - Sözleşmenin geçersiz olduğu ve bu yüzden alacak doğmadığı: TBK m. 394/3 ve öğretideki geleceğe etkili geçersizlik görüşü karşı argümandır.
-- Çocuğun çırak, stajyer ya da aile yardımcısı olduğu: ilişkinin adına değil gerçek niteliğine bakılmalıdır; TBB Dergisindeki çalışmada mahkemelerin ilişkinin gerçek hukuki niteliğine baktığı ve çocukların sıklıkla örtülü işçi olarak çalıştığı belirtilmektedir.
+- Çocuğun çırak, stajyer ya da aile yardımcısı olduğu: ilişkinin adına değil gerçek niteliğine bakılmalıdır; TBB Dergisindeki çalışmada Yargıtayın çıraklık sözleşmesinde sözleşmenin adına değil gerçek hukuki niteliğine baktığı ve çırakların çoğu zaman çıraklık adı altında üretimde işçi olarak kullanıldığı belirtilmektedir.
 - Velinin çalışmaya rıza gösterdiği: veli rızası Kanundaki yaş, süre ve iş yasaklarını ortadan kaldırmaz; bu yasaklar emredicidir.
 - Kazada çocuğun kusurlu olduğu: çocuğun yaşı ve deneyimsizliği, yasak işte çalıştırılması ve eğitim verilmemesi karşısında indirimin sınırlı kalması gerektiği savunulmalıdır.
 
