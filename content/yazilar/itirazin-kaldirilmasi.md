@@ -59,7 +59,7 @@ Kredi ilişkilerinde 68/b belge kavramını genişletir. Cari hesap ve kredilerd
 
 Kanun bir istisna öngörür. Borçlu, murisinden kalan bir borç için yapılan takipte terekenin borca batık olduğunu ileri sürerse, bunu ispat için ilam getirmesine makul bir süre verilir. Bunun dışındaki iddia ve savunmalar kaldırma talebinde bekletici mesele yapılamaz.
 
-Borçlunun sunduğu belgedeki imzayı alacaklı inkâr ederse hâkim 68/a'daki usulle inceleme yapar. İmza alacaklıya ait çıkarsa talep reddedilir ve alacaklı belgedeki değer veya miktarın yüzde onu oranında para cezasına mahkûm edilir. Alacaklı genel mahkemede dava açarsa ceza dava sonuna kadar infaz edilmez; imzanın kendisine ait olmadığını ve alacağını ispat ederse ceza kalkar. Duruşmada bizzat bulunmayan alacaklının vekili imzayı inkâr ederse, mazeretsiz gelmeyen alacaklı borçlunun belgesindeki miktara ilişkin kaldırma talebinden vazgeçmiş sayılır.
+Borçlunun sunduğu belgedeki imzayı alacaklı inkâr ederse hâkim 68/a'daki usulle inceleme yapar. İmza alacaklıya ait çıkarsa talep reddedilir ve alacaklı belgedeki değer veya miktarın yüzde onu oranında para cezasına mahkûm edilir. Alacaklı genel mahkemede dava açarsa ceza dava sonuna kadar infaz edilmez; imzanın kendisine ait olmadığını ve alacağını ispat ederse ceza kalkar. Duruşmada bizzat bulunmayan alacaklının vekili imzayı inkâr ederse, vekil müvekkilini sonraki oturuma hazır etmekle yükümlüdür; mazeretsiz gelmeyen alacaklı borçlunun belgesindeki miktara ilişkin kaldırma talebinden vazgeçmiş sayılır.
 
 ## Geçici kaldırma ve borçtan kurtulma davası
 
@@ -91,9 +91,9 @@ Bu seçimlik ilişkiden kanaatimizce şu sonuçlar çıkar:
 
 ## Usul
 
-- Görev: Talep icra mahkemesine yapılır. Borçlu ödeme emrine yetki itirazında da bulunmuşsa, öğretide aktarıldığına göre Yargıtay uygulamasında yalnızca yetki itirazı varsa alacaklının yolunun icra mahkemesi olduğu kabul edilmektedir.
+- Görev: Talep icra mahkemesine yapılır. Borçlu ödeme emrine yetki itirazında da bulunmuşsa, öğretide aktarıldığına göre Yargıtay'ın bazı kararlarında yalnızca yetki itirazı varsa alacaklının yolunun icra mahkemesi olduğu kabul edilmektedir; aksi yönde karar da bulunmaktadır.
 - Niteliği ve yargılama usulü: İtirazın kaldırılması talebi bir dava değildir ve basit yargılama usulüne tabidir (m. 18/1). Kanaatimizce TTK m. 5/A'daki dava şartı arabuluculuk, itirazın iptali davalarını kapsadığı hâlde icra mahkemesindeki kaldırma talebi için aranmaz.
-- Süre: İtirazın alacaklıya tebliğinden itibaren altı ay (m. 68/1, m. 68/a/1). Süre geçirilirse yeniden ilamsız takip yapılamaz. Sürenin başlaması için itirazın alacaklıya tebliğinin şart olup olmadığı, alacaklının itirazı başka yoldan öğrenmesinin süreyi başlatıp başlatmayacağı öğretide tartışmalıdır; güvenli olan, ilk öğrenme tarihini esas almaktır.
+- Süre: İtirazın alacaklıya tebliğinden itibaren altı ay (m. 68/1, m. 68/a/1). Süre geçirilirse yeniden ilamsız takip yapılamaz. Kanun süreyi itirazın alacaklıya tebliğinden başlatır. Alacaklının itirazı başka yoldan öğrenmesinin süreyi başlatıp başlatmayacağı öğretide özellikle itirazın iptali davasının bir yıllık süresi bakımından tartışılmaktadır; kanaatimizce aynı tartışma altı aylık süre için de doğabileceğinden güvenli olan, ilk öğrenme tarihini esas almaktır.
 - Harç: Harcın türü ve tutarı başvuru tarihindeki Harçlar Kanunu tarifesine göre belirlenir; tutarlar her yıl yeniden belirlenir.
 - İspat: Kesin kaldırmada ispat aracı belgedir; borçlunun savunması da m. 68/1 nitelikteki bir belgeyle ispat edilmelidir. Geçici kaldırmada imzanın borçluya ait olduğunu ispat yükü alacaklıdadır; mahkeme karşılaştırma ve bilirkişi incelemesine başvurur.
 - Geçici haciz: Geçici kaldırma kararıyla, ödeme emrindeki süre geçmişse alacaklının talebiyle geçici haciz konur (m. 69/1).
