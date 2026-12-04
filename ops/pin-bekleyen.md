@@ -51,3 +51,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - yabanci-iscinin-calisma-izni-ve-haklari (03.12)
 - gunluk-calisma-suresi-ve-ara-dinlenmesi (03.12)
 - cocuk-ve-genc-isci-calistirma (03.12)
+- is-sagligi-ve-guvenligi-nedeniyle-calismaktan-kacinma-hakki (04.12)
+- egitim-giderinin-isciden-geri-istenmesi (04.12)
+- askerlik-ve-kanuni-odev-nedeniyle-is-sozlesmesinin-askiya-alinmasi (04.12)
+- itirazin-kaldirilmasi (04.12)
+- iscinin-isverene-verdigi-zarardan-sorumlulugu (04.12)
