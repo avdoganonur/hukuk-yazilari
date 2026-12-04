@@ -28,6 +28,8 @@ dayanak:
   - ad: "7036 sayılı İş Mahkemeleri Kanunu m. 3"
     not: "Dava şartı olarak arabuluculuk"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7036&MevzuatTur=1&MevzuatTertip=5"
+  - ad: "7036 sayılı İş Mahkemeleri Kanunu m. 2"
+    not: "İş mahkemesi kurulmayan yerlerde asliye hukuk mahkemesinin bakması"
   - ad: "7036 sayılı İş Mahkemeleri Kanunu m. 5"
     not: "İş mahkemelerinin görevi"
   - ad: "7036 sayılı İş Mahkemeleri Kanunu m. 6"
@@ -50,9 +52,9 @@ Kısa cevap şudur: muvazzaf askerlik dışındaki bu hâllerde sözleşme ayrı
 
 m. 31'in birinci fıkrası, muvazzaf askerlik ödevi dışında manevra veya herhangi bir sebeple silah altına alınan ya da herhangi bir kanundan doğan çalışma ödevi dolayısıyla işinden ayrılan işçiyi düzenler. Madde başlığı da "Askerlik ve kanundan doğan çalışma"dır. Kapsamın iki ayağı vardır: askerî nitelikte geçici çağrılar ve kaynağını kanundan alan, işçinin iradesine bırakılmamış çalışma ödevleri. Muvazzaf askerlik ilk üç fıkranın kapsamı dışında bırakılmıştır; dördüncü fıkradaki işe alınma yükümlülüğü ise "herhangi bir askeri ve kanuni ödev" ifadesiyle muvazzaf askerliği de içine alır.
 
-Muvazzaf askerlik bakımından öğretide aktarıldığına göre Yargıtay, "taraflarca kararlaştırılmadığı sürece muvazzaf askerlikte geçen sürede iş sözleşmesinin askıda olduğundan söz edilemez" görüşündedir (Maraşlı Dinç, MÜHFD 2021/2, s. 325). Bu nedenle muvazzaf askerliğe giden işçinin sözleşmesi için m. 31'deki bekleme süresi tartışması yapılmaz; ayrılma, kıdem tazminatı ve dönüşte işe alınma kurallarıyla çözülür.
+Muvazzaf askerlik bakımından öğretide aktarıldığına göre Yargıtay, "taraflarca kararlaştırılmadığı sürece muvazzaf askerlikte geçen sürede iş sözleşmesinin askıda olduğundan söz edilemez" görüşündedir (Maraşlı Dinç, Maltepe Üniversitesi Hukuk Fakültesi Dergisi 2021/2, s. 325-326). Bu nedenle muvazzaf askerliğe giden işçinin sözleşmesi için m. 31'deki bekleme süresi tartışması yapılmaz; ayrılma, kıdem tazminatı ve dönüşte işe alınma kurallarıyla çözülür.
 
-"Kanundan doğan çalışma ödevi" kavramının sınırı kanunda tanımlanmamıştır. Öğretide incelenen bir Yargıtay kararına konu olayda, tabip ve uzman tabiplerin devlet hizmeti yükümlülüğü nedeniyle sözleşmenin sona ermesi tartışılmış; Yargıtay bu ayrılışın kıdem tazminatı doğurmadığını kabul etmiş, yazar ise m. 31'in bu tür yükümlülüklere uygulanmayacağı gerekçesiyle sonucun savunulabileceğini belirtmiştir (Nazlı, İMÜHFD C. 4 S. 1, 2017, s. 125, 130-131, 138). Kanaatimizce bir ödevin m. 31 kapsamına girip girmediği, kaynağının kanun olup olmadığına, işçiyi geçici olarak işinden alıkoyup alıkoymadığına ve işçinin iradesine bağlı bulunup bulunmadığına göre somut olayda ayrıca değerlendirilmelidir.
+"Kanundan doğan çalışma ödevi" kavramının sınırı kanunda tanımlanmamıştır. Öğretide incelenen bir Yargıtay kararına konu olayda, tabip ve uzman tabiplerin devlet hizmeti yükümlülüğü nedeniyle sözleşmenin sona ermesi tartışılmış; Yargıtay bu ayrılışın kıdem tazminatı doğurmadığını kabul etmiş, yazar ise kararın gerekçesine katılmamış, sonucun ancak bu yükümlülüğün m. 31 kapsamına girmediği kabul edilirse savunulabileceğini belirtmiştir (Nazlı, İstanbul Medipol Üniversitesi Hukuk Fakültesi Dergisi C. 4 S. 1, 2017, s. 124-125, 138-139). Kanaatimizce bir ödevin m. 31 kapsamına girip girmediği, kaynağının kanun olup olmadığına, işçiyi geçici olarak işinden alıkoyup alıkoymadığına ve işçinin iradesine bağlı bulunup bulunmadığına göre somut olayda ayrıca değerlendirilmelidir.
 
 Madde iki durumda hiç uygulanmaz:
 
@@ -77,7 +79,7 @@ Kanunun kurduğu yapı şöyle özetlenebilir:
 
 Gerçek veriye dayanmayan bir örnekle: yedi yıllık kıdemi olan işçi manevraya çağrılırsa, birinci yıldan sonraki altı yıl için on iki gün eklenir; bekleme süresi iki ay on iki gündür. Yirmi beş yıllık kıdemde eklenecek gün sayısı kırk sekiz olur, ancak iki ay ile birlikte toplam doksan günü aştığından süre doksan günle sınırlanır. Kanaatimizce "fazla her yıl" ifadesi tam yılları kasteder; yıl kesirleri için gün eklenmez.
 
-Üçüncü fıkraya göre sözleşmenin feshedilmiş sayılabilmesi için beklenilmesi gereken süre içinde işçinin ücreti işlemez; özel kanunların bu husustaki hükümleri saklıdır. Aynı fıkra, bekleme süresi içinde sözleşme taraflardan biri tarafından başka bir kanuni sebeple feshedilmişse, fesih için kanunun gösterdiği sürenin bekleme süresinin bitiminden sonra işlemeye başlayacağını öngörür. Uygulamada bu, ödevdeki işçiye bekleme süresinde verilen bildirimli fesihte ihbar süresinin ancak bekleme süresi dolunca başlaması demektir.
+Üçüncü fıkraya göre sözleşmenin feshedilmiş sayılabilmesi için beklenilmesi gereken süre içinde işçinin ücreti işlemez; özel kanunların bu husustaki hükümleri saklıdır. Aynı fıkra, bekleme süresi içinde sözleşme taraflardan biri tarafından başka bir kanuni sebeple feshedilmişse, fesih için kanunun gösterdiği sürenin bekleme süresinin bitiminden sonra işlemeye başlayacağını öngörür. Kanaatimizce bu, ödevdeki işçiye bekleme süresinde verilen bildirimli fesihte ihbar süresinin ancak bekleme süresi dolunca başlaması demektir.
 
 Bekleme süresinde sözleşme askıdadır (Nazlı, s. 135). Askı, iş görme ve ücret ödeme borçlarını durdurur, sözleşmeyi sona erdirmez. Yıllık izin bakımından ise kanun ayrı bir kural koyar: işçinin muvazzaf askerlik hizmeti dışında manevra veya herhangi bir kanundan dolayı ödevlendirilmesi sırasında işine gidemediği günler, yıllık izin hakkının hesabında çalışılmış gibi sayılır; bu sürenin yılda 90 günden fazlası sayılmaz (m. 55/c). İzin hesabının ayrıntısı [yıllık izin yazısındadır](/yazilar/yillik-izin-sureleri-ve-kullanimi/).
 
@@ -101,7 +103,7 @@ işe almaya mecburdur. Bu yükümlülüğe aykırı davranan işveren, işe alı
 
 Yükümlülüğün üç şartı vardır: işçinin bir askerî veya kanuni ödev nedeniyle ayrılmış olması, ödevin sona ermesinden başlayarak iki ay içinde işe girme isteğini bildirmesi ve işverenin bu isteği kanundaki sıraya uymadan karşılıksız bırakması. Hüküm kıdem şartı aramaz; muvazzaf askerlik nedeniyle ayrılıp kıdem tazminatını almış işçi de bu yükümlülükten yararlanır. Dönüşte yeniden işe başlayan işçinin kıdeminin hesabı ve aynı süre için mükerrer tazminat yasağı [kıdem tazminatına hak kazanma yazısında](/yazilar/kidem-tazminatina-hak-kazanma-sartlari/) açıklanmıştır.
 
-Öğretide aktarıldığına göre Yargıtay, işverenin işçiyi işe başlatmasını taraflar arasında yeni bir iş ilişkisinin kurulması olarak görmekte ve işçinin işe başlatılmaması hâlinde işe iade davası açılamayacağını, yaptırımın üç aylık ücret ödenmesinden ibaret olduğunu kabul etmektedir (Maraşlı Dinç, s. 325). Bu nedenle m. 31/son, iş güvencesinden bağımsız ve kendine özgü bir tazminat yaptırımıdır; işçinin 4857 m. 18 kapsamında olup olmaması bu tazminat bakımından önem taşımaz.
+Öğretide aktarıldığına göre Yargıtay, işverenin işçiyi işe başlatmasını taraflar arasında yeni bir iş ilişkisinin kurulması olarak görmekte ve işçinin işe başlatılmaması hâlinde işe iade davası açılamayacağını, yaptırımın üç aylık ücret ödenmesinden ibaret olduğunu kabul etmektedir (Maraşlı Dinç, s. 326). Kanaatimizce bu nedenle m. 31/son, iş güvencesinden bağımsız ve kendine özgü bir tazminat yaptırımıdır; işçinin 4857 m. 18 kapsamında olup olmaması bu tazminat bakımından önem taşımaz.
 
 Kanaatimizce "o andaki şartlarla" ifadesi, işverenin işçiyi ayrılıştaki ücret ve unvanla değil, işe alma tarihinde o iş için geçerli koşullarla almasını yeterli kılar. Kanun tazminata esas ücreti ayrıca belirlememiştir. Kanaatimizce işe alınma "o andaki şartlarla" yapılacağından tazminatın hesabında, işçinin işe alınması gereken tarihte eski veya benzeri işte alacağı ücret esas alınmalıdır; bu tespit bilirkişi incelemesi gerektirebilir.
 
@@ -109,13 +111,13 @@ Kanaatimizce "o andaki şartlarla" ifadesi, işverenin işçiyi ayrılıştaki �
 
 Bir yıldan az kıdemli işçi: İkinci fıkra bekleme süresinden yararlanmayı en az bir yıllık çalışmaya bağladığı için bu işçi bakımından sözleşmenin iki ay ayakta kalacağına dair özel bir koruma yoktur. Kanaatimizce bu durumda işverenin yapacağı fesih genel hükümlere göre değerlendirilmeli, iş güvencesi kapsamındaki işçi bakımından ayrıca geçerli neden denetimine tabi tutulmalıdır. Ödev sonrası işe alınma yükümlülüğü ise kıdem şartı aramadığından bu işçi için de geçerlidir.
 
-İki aylık sürenin başlangıcı: Kanun süreyi "ödevin sona ermesinden başlayarak" işletir. Askerî çağrılarda kanaatimizce bu, terhis veya ödevden ayrılış tarihidir. İki aylık süre, işçinin işe girme isteğini işverene ulaştırması için öngörülmüş bir hak düşürücü süredir; süre geçtikten sonra yapılan başvuru üzerine işveren yükümlülük altına girmez.
+İki aylık sürenin başlangıcı: Kanun süreyi "ödevin sona ermesinden başlayarak" işletir. Askerî çağrılarda kanaatimizce bu, terhis veya ödevden ayrılış tarihidir. İki aylık süre, işçinin işe girme isteğini işverene ulaştırması için öngörülmüştür; kanaatimizce hak düşürücü nitelikte olduğundan, süre geçtikten sonra yapılan başvuru üzerine işveren bu yükümlülük altına girmez.
 
 Boş yer ve tercih: Eski iş veya benzeri için boş yer bulunup bulunmadığı, ödev sonrası işe alınma uyuşmazlıklarının çekirdeğidir. Kanaatimizce işçinin başvurusundan sonra aynı veya benzer işe başka birinin alınması, işçinin tercih edilmesi gerektiğine güçlü bir karinedir. İşçinin "benzer" işi reddetmesi hâlinde yükümlülüğün yerine getirilmiş sayılıp sayılmayacağı, teklif edilen işin niteliğine ve şartlarına göre somut olayda değerlendirilir.
 
 ## Usul
 
-Görevli ve yetkili mahkeme: Uyuşmazlık iş ilişkisinden doğduğundan iş mahkemesi görevlidir; iş mahkemesi bulunmayan yerde asliye hukuk mahkemesi bu sıfatla bakar (7036 m. 5). Davalının dava tarihindeki yerleşim yeri mahkemesi ile işin veya işlemin yapıldığı yer mahkemesi yetkilidir (7036 m. 6).
+Görevli ve yetkili mahkeme: Uyuşmazlık iş ilişkisinden doğduğundan iş mahkemesi görevlidir; iş mahkemesi bulunmayan yerde asliye hukuk mahkemesi bu sıfatla bakar (7036 m. 5, m. 2/3). Davalının dava tarihindeki yerleşim yeri mahkemesi ile işin veya işlemin yapıldığı yer mahkemesi yetkilidir (7036 m. 6).
 
 Dava şartı: Kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi alacağı ve tazminatı ile açılan davalarda arabulucuya başvurulmuş olması dava şartıdır (7036 m. 3). m. 31/son tazminatı kanundan doğan bir işçi tazminatı olduğundan, kanaatimizce dava açılmadan önce arabulucuya başvurulmalıdır. Kıdem tazminatı ve bekleme süresine ilişkin alacaklar da aynı başvuruda birlikte ileri sürülebilir. Süreç [işçilik alacaklarında zorunlu arabuluculuk yazısında](/yazilar/iscilik-alacaklarinda-zorunlu-arabuluculuk/) anlatılmıştır.
 
