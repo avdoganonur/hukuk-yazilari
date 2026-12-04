@@ -53,7 +53,7 @@ sss:
 
 Kaçınma hakkı, işverenin genel yükümlülüğünün karşı yüzüdür. 6331 m. 4/1 uyarınca işveren çalışanların işle ilgili sağlık ve güvenliğini sağlamakla yükümlüdür. Dışarıdan hizmet alınması işverenin sorumluluğunu kaldırmaz, çalışanların yükümlülükleri de onun sorumluluğunu etkilemez (m. 4/2-3). İşveren iş sağlığı ve güvenliği tedbirlerinin maliyetini çalışanlara yansıtamaz (m. 4/4).
 
-Çalışan da pasif değildir. m. 19/2-(c) uyarınca çalışan, işyerindeki makine, cihaz, araç, gereç, tesis ve binalarda ciddi ve yakın bir tehlike ile karşılaştığında ve koruma tedbirlerinde bir eksiklik gördüğünde işverene veya çalışan temsilcisine derhal haber vermekle yükümlüdür. Bu bildirim yükü, kaçınma hakkının usulüne doğrudan bağlanır: tehlikeyi bildirmeyen çalışanın sonradan kaçınmaya veya fesihe dayanması ispat bakımından zayıf kalır.
+Çalışan da pasif değildir. m. 19/2-(c) uyarınca çalışan, işyerindeki makine, cihaz, araç, gereç, tesis ve binalarda ciddi ve yakın bir tehlike ile karşılaştığında ve koruma tedbirlerinde bir eksiklik gördüğünde işverene veya çalışan temsilcisine derhal haber vermekle yükümlüdür. Bu bildirim yükü, kaçınma hakkının usulüne doğrudan bağlanır: tehlikeyi bildirmeyen çalışanın sonradan kaçınmaya veya feshe dayanması ispat bakımından zayıf kalır.
 
 Kanun "ciddi ve yakın tehlike" kavramını m. 3'teki tanımlar arasında saymamıştır. Öğretide ciddi tehlike, iş kazasına veya beden ve ruh sağlığının bozulmasına yol açabilecek tehlike; yakın tehlike ise henüz gerçekleşmemiş ama kısa süre içinde gerçekleşebilecek tehlike olarak açıklanmaktadır (Aksoy, TAAD 2020/42). Kanaatimizce soyut ve genel bir risk ya da işin olağan tehlikesi bu eşiği karşılamaz; somut bir eksiklik ile yakın bir zarar ihtimali birlikte aranmalıdır.
 
@@ -74,11 +74,11 @@ Kurul veya işveren tehlikenin bulunmadığına ya da tedbirlerin yeterli olduğ
 
 ## Kaçınma döneminde ücret ve diğer haklar
 
-m. 13/2 son cümlesi açıktır: çalışanların çalışmaktan kaçındığı dönemdeki ücreti ile kanunlardan ve iş sözleşmesinden doğan diğer hakları saklıdır. İşçi iş görme edimini sunmadığı hâlde ücrete hak kazanır; bunun nedeni, edimin işverenin tedbir almaması yüzünden kabul edilebilir biçimde ifa edilememesidir.
+m. 13/2 son cümlesi açıktır: çalışanların çalışmaktan kaçındığı dönemdeki ücreti ile kanunlardan ve iş sözleşmesinden doğan diğer hakları saklıdır. İşçi iş görme edimini sunmadığı hâlde ücrete hak kazanır; bunun nedeni, kanaatimizce, edimin işverenin tedbir almaması yüzünden kabul edilebilir biçimde ifa edilememesidir.
 
 Öğretide bu ücretten TBK m. 408 anlamında işçinin tasarruf ettiği giderlerin indirilmemesi gerektiği ve kaçınma süresinin çalışma süresinden sayılacağı savunulmaktadır (Kaplan, BÜHFD 2023). Kanaatimizce "diğer haklar" ifadesi, kaçınma döneminin kıdem ve yıllık izin hesabında hizmet süresinden sayılmasını da kapsar. Aynı öğretide, kaçınma süresi için ödenecek ücretin hesabına çeşitli ödemelerin de dahil edildiği Yargıtay kararları aktarılmaktadır.
 
-Toplu sözleşme veya toplu iş sözleşmesi ile çalışan kamu personeli, bu maddeye göre çalışmadığı dönemde fiilen çalışmış sayılır (m. 13/4 son cümle). Bu hüküm, kamu kesiminde kaçınma döneminin bordroya devamsızlık olarak yansıtılmasını engeller.
+Toplu sözleşme veya toplu iş sözleşmesi ile çalışan kamu personeli, bu maddeye göre çalışmadığı dönemde fiilen çalışmış sayılır (m. 13/4 son cümle). Kanaatimizce bu hüküm, kamu kesiminde kaçınma döneminin bordroya devamsızlık olarak yansıtılmasını engeller.
 
 Kaçınma hakkı, ücretin ödenmemesi nedeniyle çalışmaktan kaçınmadan ayrıdır. Ödenmeyen ücret nedeniyle iş görme borcundan kaçınma 4857 m. 34'te düzenlenmiştir ve [maaşı ödenmeyen işçinin hakları yazısında](/yazilar/maasi-odenmeyen-iscinin-haklari/) ele alınmıştır.
 
@@ -86,7 +86,7 @@ Kaçınma hakkı, ücretin ödenmemesi nedeniyle çalışmaktan kaçınmadan ayr
 
 m. 13/3'e göre çalışanlar ciddi ve yakın tehlikenin önlenemez olduğu durumlarda birinci fıkradaki usule uymak zorunda olmaksızın işyerini veya tehlikeli bölgeyi terk ederek belirlenen güvenli yere gider. Çalışanların bu hareketlerinden dolayı hakları kısıtlanamaz.
 
-Bu fıkra bir istisnadır ve iki noktada dar yorumlanmalıdır. İlki, tehlikenin "önlenemez" olmasıdır: başvuru yapılıp karar beklenirse zarar gerçekleşecek ölçüde ani ve ağır bir durum aranır. Yangın, gaz kaçağı, göçük veya yapısal hasar tipik örneklerdir. İkincisi, fıkra işçiye işi süresiz bırakma yetkisi vermez; işçi tehlikeli bölgeden güvenli yere gider. Kanaatimizce tehlike geçtikten sonra işçinin işe dönmemesi artık m. 13/3 kapsamında değil, m. 13/1-2 usulü veya fesih çerçevesinde değerlendirilir.
+Bu fıkra bir istisnadır ve kanaatimizce iki noktada dar yorumlanmalıdır. İlki, tehlikenin "önlenemez" olmasıdır: başvuru yapılıp karar beklenirse zarar gerçekleşecek ölçüde ani ve ağır bir durum aranır. Yangın, gaz kaçağı, göçük veya yapısal hasar tipik örneklerdir. İkincisi, fıkra işçiye işi süresiz bırakma yetkisi vermez; işçi tehlikeli bölgeden güvenli yere gider. Kanaatimizce tehlike geçtikten sonra işçinin işe dönmemesi artık m. 13/3 kapsamında değil, m. 13/1-2 usulü veya fesih çerçevesinde değerlendirilir.
 
 İşyerini terk eden çalışan, terk sebebini ve saatini en kısa sürede işverene veya çalışan temsilcisine bildirmelidir. Bu, m. 19/2-(c)'deki derhal haber verme yükümlülüğünün de gereğidir.
 
