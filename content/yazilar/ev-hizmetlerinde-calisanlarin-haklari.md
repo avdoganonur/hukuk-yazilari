@@ -17,6 +17,8 @@ dayanak:
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 398 ve 402"
     not: "Fazla çalışma borcu; fazla çalışma ücretinin en az yüzde elli fazlasıyla ödenmesi veya serbest zaman"
+  - ad: "6098 sayılı Türk Borçlar Kanunu m. 409 ve 417"
+    not: "Kusursuz kısa süreli çalışamamada hakkaniyete uygun ücret; işçinin kişiliğinin korunması"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 418"
     not: "Ev düzeni içinde çalışmada gıda, barınak, bakım ve tedavi borcu"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 421 ve 422"
@@ -25,10 +27,10 @@ dayanak:
     not: "Fesih bildirim süreleri, fesih hakkının kötüye kullanılması, haklı sebep olmadan derhal fesih"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 435–437 ve 439"
     not: "Haklı sebeple derhal fesih, ödeme güçsüzlüğü, sonuçları; işçinin haksız olarak işi bırakması"
-  - ad: "6098 sayılı Türk Borçlar Kanunu m. 440"
-    not: "İşçinin ölümüyle sözleşmenin sona ermesi ve yakınlara ödeme"
-  - ad: "6098 sayılı Türk Borçlar Kanunu m. 147 ve 153"
-    not: "Ücret gibi dönemsel edimlerde beş yıllık zamanaşımı; ev hizmetlilerinin alacaklarında zamanaşımının durması"
+  - ad: "6098 sayılı Türk Borçlar Kanunu m. 440 ve 441"
+    not: "İşçinin ölümüyle sözleşmenin sona ermesi ve yakınlara ödeme; işverenin ölümü"
+  - ad: "6098 sayılı Türk Borçlar Kanunu m. 146, 147 ve 153"
+    not: "On yıllık genel süre; ücret gibi dönemsel edimlerde beş yıllık zamanaşımı; ev hizmetlilerinin alacaklarında zamanaşımının durması"
   - ad: "1475 sayılı İş Kanunu m. 14"
     not: "Kıdem tazminatı; 'Bu Kanuna tabi işçiler' ifadesi"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
@@ -96,9 +98,9 @@ Belirsiz süreli sözleşme, bildirimin karşı tarafa ulaşmasından itibaren h
 
 Taraflar haklı sebeple sözleşmeyi derhal feshedebilir; dürüstlük kurallarına göre ilişkinin sürdürülmesinin beklenemeyeceği her durum haklı sebep sayılır ve fesheden taraf sebebi yazılı bildirmek zorundadır (m. 435). İşverenin ödeme güçsüzlüğüne düşmesi ve işçinin haklarının makul sürede güvenceye bağlanmaması da işçiye derhal fesih hakkı verir (m. 436). Haklı sebep bir tarafın sözleşmeye uymamasından doğmuşsa o taraf zararın tamamını giderir (m. 437/1).
 
-Sözleşme işçinin ölümüyle kendiliğinden sona erer. İşveren, işçinin sağ kalan eşine ve ergin olmayan çocuklarına, bunlar yoksa bakmakla yükümlü olduğu kişilere bir aylık, hizmet ilişkisi beş yıldan uzun sürmüşse iki aylık ücret tutarında ödeme yapar (m. 440). Ayrıntılar [ölüm yazısındadır](/yazilar/hizmet-sozlesmesinde-isci-ve-isverenin-olumu/). Bakımı üstlenilen kişinin, yani işverenin ölümü ise sözleşmeyi kural olarak sona erdirmez; sözleşme ağırlıklı olarak işverenin kişiliği gözetilerek kurulmuşsa ölümle sona erebilir. Yaşlı bakımında bu ikinci ihtimal sık gündeme gelir.
+Sözleşme işçinin ölümüyle kendiliğinden sona erer. İşveren, işçinin sağ kalan eşine ve ergin olmayan çocuklarına, bunlar yoksa bakmakla yükümlü olduğu kişilere bir aylık, hizmet ilişkisi beş yıldan uzun sürmüşse iki aylık ücret tutarında ödeme yapar (m. 440). Ayrıntılar [ölüm yazısındadır](/yazilar/hizmet-sozlesmesinde-isci-ve-isverenin-olumu/). İşverenin ölümünde ise yerini mirasçıları alır; ancak sözleşme ağırlıklı olarak işverenin kişiliği gözetilerek kurulmuşsa ölümle kendiliğinden sona erer (m. 441). Bakılan kişinin aynı zamanda işveren olduğu yaşlı bakımında bu ikinci ihtimal kanaatimizce sık gündeme gelir.
 
-Kıdem tazminatı en tartışmalı noktadır. 1475 sayılı Kanunun yürürlükte kalan 14. maddesi "Bu Kanuna tabi işçilerin" sözleşmelerinin belirli hâllerde sona ermesine kıdem tazminatı bağlar. TBB yayını olan kıdem tazminatı kitabında ev hizmetlerinin 1475 m. 5 ile Kanunun kapsamı dışında bırakıldığı ve ev hizmetlisinin kıdem tazminatı isteyemeyeceği, Yargıtay kararına dayanılarak belirtilmektedir. TBB Dergisinde yayımlanan bir çalışma ile Sosyal Güvence Dergisindeki bir çalışma da aynı sonuca varmaktadır. Buna karşılık Sicil dergisindeki çalışmada 4857 m. 4/1-(e)'nin nispi emredici olduğu, tarafların İş Kanununun uygulanmasını sözleşmeyle kararlaştırabileceği savunulmakta ve böyle bir sözleşme hükmüne dayanılarak kıdem tazminatına hükmedildiği aktarılan bir karara yer verilmektedir. Kanaatimizce kanuni kıdem tazminatı yoktur; talep ancak sözleşmede açık bir kayıt varsa sözleşmesel alacak olarak savunulabilir ve bu yönüyle tartışmalıdır.
+Kıdem tazminatı en tartışmalı noktadır. 1475 sayılı Kanunun yürürlükte kalan 14. maddesi "Bu Kanuna tabi işçilerin" sözleşmelerinin belirli hâllerde sona ermesine kıdem tazminatı bağlar. TBB yayını olan kıdem tazminatı kitabında ev hizmetlerinin İş Kanununun kapsamı dışında bırakıldığı ve ev hizmetlisinin kıdem tazminatı isteyemeyeceği, Yargıtay kararına dayanılarak belirtilmektedir. TBB Dergisinde yayımlanan bir çalışma ile Sosyal Güvence Dergisindeki bir çalışma da aynı sonuca varmaktadır. Buna karşılık Sicil dergisindeki çalışmada 4857 m. 4/1-(e)'nin nispi emredici olduğu, tarafların İş Kanununun uygulanmasını sözleşmeyle kararlaştırabileceği savunulmakta ve böyle bir sözleşme hükmüne dayanılarak kıdem tazminatına hükmedildiği aktarılan bir karara yer verilmektedir. Kanaatimizce kanuni kıdem tazminatı yoktur; talep ancak sözleşmede açık bir kayıt varsa sözleşmesel alacak olarak savunulabilir ve bu yönüyle tartışmalıdır.
 
 ## Sigortalılık: 5510 ek m. 9
 
@@ -107,7 +109,7 @@ Kıdem tazminatı en tartışmalı noktadır. 1475 sayılı Kanunun yürürlükt
 - Ay içinde 10 gün ve daha fazla çalışanlar: Bunlar hakkında 4/1-a kapsamındaki hükümler uygulanır. 4/1-a sigortalısı, hizmet akdiyle bir veya birden fazla işveren tarafından çalıştırılan kişidir (5510 m. 4). Bildirim en geç çalışmanın geçtiği ayın sonuna kadar yapılır.
 - Ay içinde 10 günden az çalışanlar: Çalıştırma süresiyle orantılı olarak iş kazası ve meslek hastalığı sigortası primi ödenir. Bu kişiler hakkında hastalık sigortası hükümleri uygulanmaz ve onları çalıştıranlar Kanunun uygulanmasında işveren sayılmaz. İş kazası yardımlarından yararlanmak için tescilin olaydan belirli bir süre önce yapılmış olması gibi ek şartlar aranır.
 
-Ev hizmetlisi aynı ay içinde birden fazla eve gidiyorsa her çalıştıran için ayrı değerlendirme yapılır. Bu yüzden toplamda bir ayın tamamını çalışan gündelikçi, her evde 10 günün altında kaldığı için 4/1-a sigortalısı olmayabilir. Sigortasız çalıştırma ya da eksik gün bildirimi hâlinde başvurulacak yol ve beş yıllık hak düşürücü süre [hizmet tespit yazısında](/yazilar/sigortasiz-calistirilan-iscinin-haklari-hizmet-tespit/) anlatılmıştır. Kanaatimizce 10 gün eşiğinin aşıldığı ileri sürülen dosyalarda tespit talebi, gün sayısının hesaplanma biçimini de kapsayacak şekilde kurulmalıdır.
+SGK'nın ek m. 9 tebliği, sigortalının aynı ay içinde birden fazla gerçek kişinin yanında çalışabileceğini kabul eder ve gün sayısını aynı sigortalıyı çalıştıran kişi bazında ele alır. Kanaatimizce bu nedenle toplamda ayın büyük bölümünü çalışan gündelikçi, her evde 10 günün altında kalıyorsa 4/1-a sigortalısı sayılmayabilir. Sigortasız çalıştırma ya da eksik gün bildirimi hâlinde başvurulacak yol ve beş yıllık hak düşürücü süre [hizmet tespit yazısında](/yazilar/sigortasiz-calistirilan-iscinin-haklari-hizmet-tespit/) anlatılmıştır. Kanaatimizce 10 gün eşiğinin aşıldığı ileri sürülen dosyalarda tespit talebi, gün sayısının hesaplanma biçimini de kapsayacak şekilde kurulmalıdır.
 
 ## Usul
 
@@ -115,7 +117,7 @@ Ev hizmetlisi aynı ay içinde birden fazla eve gidiyorsa her çalıştıran iç
 - Yetki: Dava, davalının dava tarihindeki yerleşim yeri mahkemesinde veya işin yapıldığı yer mahkemesinde açılabilir; bu hükme aykırı yetki sözleşmeleri geçersizdir (7036 m. 6). Ev hizmetinde iki yer çoğu zaman örtüşür.
 - Arabuluculuk: 7036 m. 3/1'e göre kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda arabulucuya başvurulmuş olması dava şartıdır. Madde gerekçesinde alacağın 4857'den veya diğer kanunlardan kaynaklanabileceği ifade edilmiştir. Kanaatimizce TBK'ya dayanan ev hizmetlisi alacakları da bu kapsamdadır ve dava açmadan önce arabulucuya başvurulmalıdır. Başvuru, karşı tarafın yerleşim yerindeki veya işin yapıldığı yerdeki arabuluculuk bürosuna yapılır (m. 3/5). Son tutanak eklenmemişse mahkeme bir haftalık kesin süre verir; arabulucuya hiç başvurulmamışsa dava usulden reddedilir (m. 3/2).
 - İlk toplantı: Geçerli mazereti olmadan ilk toplantıya katılmayan taraf, davada haklı çıksa bile karşı tarafın ödemekle yükümlü olduğu yargılama giderlerinin yarısından sorumlu tutulur ve kendi lehine vekâlet ücretinin yarısına hükmedilir (m. 3/12).
-- Zamanaşımı: Ücret gibi dönemsel edimler beş yıllık zamanaşımına tabidir (TBK m. 147/1). Hizmet ilişkisi süresince ev hizmetlilerinin onları çalıştıranlardan olan alacakları için zamanaşımı başlamaz, başlamışsa durur (TBK m. 153/4). Arabulucuya başvurudan son tutanağa kadar zamanaşımı işlemez (7036 m. 3/17). 4857 ek m. 3'teki beş yıllık süre İş Kanununa tabi işçiler için öngörüldüğünden, kanaatimizce ev hizmetlisinin m. 438 tazminatı ve m. 440 ödemesi gibi dönemsel olmayan alacaklarında TBK m. 146'daki on yıllık genel süre uygulanır.
+- Zamanaşımı: Ücret gibi dönemsel edimler beş yıllık zamanaşımına tabidir (TBK m. 147/1). Hizmet ilişkisi süresince ev hizmetlilerinin onları çalıştıranlardan olan alacakları için zamanaşımı başlamaz, başlamışsa durur (TBK m. 153/4). Arabulucuya başvurudan son tutanağa kadar zamanaşımı işlemez (7036 m. 3/17). Kanaatimizce 4857 ek m. 3 İş Kanunu kapsamındaki ilişkiler için konulduğundan ev hizmetlisine uygulanmaz; m. 438 tazminatı ve m. 440 ödemesi gibi dönemsel olmayan alacaklarda TBK m. 146'daki on yıllık genel süre esas alınmalıdır.
 - Hak düşürücü süre: İşçi haklı neden olmaksızın işe başlamaz veya aniden işi bırakırsa işveren aylık ücretin dörtte biri tutarında tazminat isteyebilir; bu hakkı takasla sona ermemişse otuz gün içinde dava veya takip yoluyla kullanmazsa hakkı düşer (TBK m. 439).
 - Harç: Alacak ve tazminat talepleri için harcın türü ve tutarı dava tarihinde yürürlükte olan Harçlar Kanunu tarifesine göre belirlenir; tutarlar her yıl yeniden belirlenir.
 - İspat: Ev hizmetinde yazılı sözleşme ve bordro çoğu zaman yoktur. Çalışma süresi, ücret, yatılı olup olmadığı ve izin kullanımı genellikle tanık, mesaj kayıtları, banka hareketleri ve SGK kayıtlarıyla ispat edilir. Elden ödenen ücretin ispatı [gerçek ücret yazısında](/yazilar/gercek-ucretin-ispati-ve-elden-odenen-ucret/) ele alınmıştır.
