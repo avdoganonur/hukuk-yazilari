@@ -56,3 +56,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - askerlik-ve-kanuni-odev-nedeniyle-is-sozlesmesinin-askiya-alinmasi (04.12)
 - itirazin-kaldirilmasi (04.12)
 - iscinin-isverene-verdigi-zarardan-sorumlulugu (04.12)
+- ikale-sozlesmesi-ile-is-sozlesmesinin-sona-ermesi (05.12)
+- gazetecinin-basin-is-kanunundan-dogan-haklari (05.12)
+- velayetin-kaldirilmasi (05.12)
+- ev-hizmetlerinde-calisanlarin-haklari (05.12)
+- mevsimlik-iscinin-haklari (05.12)
