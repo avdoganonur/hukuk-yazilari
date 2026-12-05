@@ -48,7 +48,7 @@ dayanak:
     not: "Yetkili mahkeme"
 sss:
   - soru: "Ev hizmetlisinin kıdem tazminatı talebi hangi hâlde dinlenebilir?"
-    cevap: "Kanuni kıdem tazminatı 1475 m. 14'e dayanır ve madde yalnız o Kanuna tabi işçileri kapsar; öğretide aktarılan kararlarda ev hizmetlisinin bu tazminatı isteyemeyeceği kabul edilmiştir. Talep ancak sözleşmede kıdem tazminatı ya da İş Kanunu hükümlerinin uygulanması açıkça kararlaştırılmışsa sözleşmesel bir alacak olarak tartışılabilir; bu görüş öğretide savunulmakla birlikte yerleşik bir uygulamaya dayandırılamaz. İşin ağırlığı ev hizmeti dışında kalıyorsa ilişki zaten İş Kanunu kapsamında değerlendirilebilir."
+    cevap: "Kanuni kıdem tazminatı 1475 m. 14'e dayanır ve madde yalnız o Kanuna tabi işçileri kapsar; öğretide aktarılan kararlarda ev hizmetlisinin bu tazminatı isteyemeyeceği kabul edilmiştir. Talep ancak sözleşmede kıdem tazminatı ya da İş Kanunu hükümlerinin uygulanması açıkça kararlaştırılmışsa sözleşmesel bir alacak olarak tartışılabilir; bu görüş öğretide savunulmakla birlikte kanaatimizce yerleşik bir uygulamaya dayandırılamaz. İşin ağırlığı ev hizmeti dışında kalıyorsa ilişki zaten İş Kanunu kapsamında değerlendirilebilir."
   - soru: "İhbar tazminatı yerine ne istenmelidir?"
     cevap: "Belirsiz süreli sözleşmede bildirim süreleri TBK m. 432'den gelir: bir yıla kadar iki hafta, bir yıldan beş yıla kadar dört hafta, beş yıldan fazla altı hafta. İşveren haklı sebep olmadan derhal feshederse TBK m. 438/1 uyarınca bildirim süresine karşılık gelen ücret tutarında tazminat istenir. Talep sonucunda 4857 m. 17'ye değil bu maddelere dayanılmalıdır."
   - soru: "Ayda 10 günden az çalışan bakıcı hizmet tespit davası açabilir mi?"
@@ -68,7 +68,7 @@ Sicil dergisinde yayımlanan bir çalışmada baskın görüşün ev hizmetini e
 
 Karma çalışmalarda ölçüt işin ağırlığıdır. Aynı çalışmalarda, evde hem ev işi hem bekçilik yapan işçinin ağırlıklı işi bekçilik olduğu için İş Kanunu kapsamında sayıldığı, hasta bakımının ağır bastığı ilişkilerde İş Kanununun, ev işinin ağır bastığı ilişkilerde Borçlar Kanununun uygulandığı aktarılmaktadır. Kanaatimizce dosyada ilk yapılacak iş, işçinin gün içindeki zamanını hangi işlere ayırdığını tanık ve yazışmalarla ortaya koymaktır.
 
-Kavram karışıklığına da dikkat edilmelidir. TBK m. 461 vd.'deki "evde hizmet sözleşmesi", işçinin kendi evinde işveren için ürün hazırladığı ayrı bir sözleşme türüdür ve [evde hizmet sözleşmesi yazısında](/yazilar/evde-hizmet-sozlesmesinde-urun-ve-ucret/) işlenmiştir. İşverenin evinde temizlik ya da bakım yapan kişi ise genel hizmet sözleşmesiyle çalışır.
+Kavram karışıklığına da dikkat edilmelidir. TBK m. 461 vd.'deki "evde hizmet sözleşmesi", işçinin işverence verilen işi kendi evinde veya belirlediği başka bir yerde ücret karşılığında gördüğü ayrı bir sözleşme türüdür ve [evde hizmet sözleşmesi yazısında](/yazilar/evde-hizmet-sozlesmesinde-urun-ve-ucret/) işlenmiştir. İşverenin evinde temizlik ya da bakım yapan kişi ise genel hizmet sözleşmesiyle çalışır.
 
 ## TBK'ya göre temel haklar
 
@@ -113,7 +113,7 @@ SGK'nın ek m. 9 tebliği, sigortalının aynı ay içinde birden fazla gerçek 
 
 ## Usul
 
-- Görevli mahkeme: 7036 m. 5/1-(a) iş mahkemelerinin görev alanına, 4857'ye tabi işçilerin yanında, TBK'nın İkinci Kısmının Altıncı Bölümünde düzenlenen hizmet sözleşmelerine tabi işçileri de almıştır. Ev hizmetlisi ile onu çalıştıran arasındaki iş ilişkisinden doğan uyuşmazlıklar bu nedenle iş mahkemesinde görülür. Sosyal Güvence Dergisindeki çalışmada önceki dönemde Yargıtay'ın aşçı, temizlikçi ve şoför gibi ev hizmetlerine ilişkin uyuşmazlıklarda genel mahkemeleri görevli saydığı aktarılmaktadır; 7036 gerekçesinde TBK hizmet sözleşmelerinden doğan uyuşmazlıkların iş mahkemelerinin görev alanına yeni eklendiği belirtilmiştir.
+- Görevli mahkeme: 7036 m. 5/1-(a) iş mahkemelerinin görev alanına, 4857'ye tabi işçilerin yanında, TBK'nın İkinci Kısmının Altıncı Bölümünde düzenlenen hizmet sözleşmelerine tabi işçileri de almıştır. Ev hizmetlisi ile onu çalıştıran arasındaki iş ilişkisinden doğan uyuşmazlıklar bu nedenle iş mahkemesinde görülür. Sosyal Güvence Dergisindeki çalışmada önceki dönemde Yargıtay'ın aşçı, temizlikçi ve şoför gibi ev hizmetlerine ilişkin uyuşmazlıklarda genel mahkemeleri görevli saydığı aktarılmaktadır; 7036 m. 5 gerekçesinde iş mahkemelerinin görev alanının genişletilerek TBK hizmet sözleşmelerinden doğan uyuşmazlıkları da kapsayacak hâle getirildiği belirtilmiştir.
 - Yetki: Dava, davalının dava tarihindeki yerleşim yeri mahkemesinde veya işin yapıldığı yer mahkemesinde açılabilir; bu hükme aykırı yetki sözleşmeleri geçersizdir (7036 m. 6). Ev hizmetinde iki yer çoğu zaman örtüşür.
 - Arabuluculuk: 7036 m. 3/1'e göre kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda arabulucuya başvurulmuş olması dava şartıdır. Madde gerekçesinde alacağın 4857'den veya diğer kanunlardan kaynaklanabileceği ifade edilmiştir. Kanaatimizce TBK'ya dayanan ev hizmetlisi alacakları da bu kapsamdadır ve dava açmadan önce arabulucuya başvurulmalıdır. Başvuru, karşı tarafın yerleşim yerindeki veya işin yapıldığı yerdeki arabuluculuk bürosuna yapılır (m. 3/5). Son tutanak eklenmemişse mahkeme bir haftalık kesin süre verir; arabulucuya hiç başvurulmamışsa dava usulden reddedilir (m. 3/2).
 - İlk toplantı: Geçerli mazereti olmadan ilk toplantıya katılmayan taraf, davada haklı çıksa bile karşı tarafın ödemekle yükümlü olduğu yargılama giderlerinin yarısından sorumlu tutulur ve kendi lehine vekâlet ücretinin yarısına hükmedilir (m. 3/12).
@@ -128,7 +128,7 @@ Talep sonucu TBK maddelerine göre kurulmalıdır. Ev hizmetlisi vekilinin "kıd
 
 Ön sorun olarak ev hizmeti niteliği dilekçede açıkça tartışılmalıdır. İşçi lehine sonuç, işin ağırlığının ev hizmeti dışında kaldığının gösterilmesine bağlı olabilir. Ağırlıklı olarak hasta bakımı, bahçe ve tesis bekçiliği ya da çalıştıranın işletmesine ilişkin işler yapıldıysa 4857'nin uygulanması istenmeli, bu talep terditli kurulup TBK'ya dayanan kalemler fer'i olarak eklenmelidir.
 
-Sık yapılan hatalar şunlardır:
+Kanaatimizce sık yapılan hatalar şunlardır:
 
 - Gündelikçinin birden fazla evde çalıştığı dosyada bütün çalıştıranlara karşı tek bir ilişki varmış gibi talepte bulunmak.
 - Yatılı çalışmada gıda ve barınağı ücretin parçası olarak hesaba katmamak ya da m. 418/2 bakım borcunu sosyal sigorta yardımının bulunduğu dönemde ileri sürmek.
