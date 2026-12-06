@@ -1,6 +1,6 @@
 ---
 baslik: "Eksik Gün Bildirimi ve Eksik Prim Ödenmesinde İşçinin Hakları"
-aciklama: "5510 m. 82, 86 ve 102 ile Sosyal Sigorta İşlemleri Yönetmeliği: eksik gün nedenleri ve belgeleri, düşük kazanç bildirimi, SGK denetimi, hizmet tespiti ve haklı fesih."
+aciklama: "5510 m. 82, 86, 102 ve SSİY: eksik gün nedenleri ve belgeleri, düşük kazanç bildirimi, SGK denetimi, hizmet tespiti ve haklı fesih."
 kisaca:
   - "Eksik gün yalnızca yönetmelikte sayılan nedenlere ve ilgili ayda düzenlenmiş belgelere dayanabilir; belgeler işverende saklanır."
   - "Kayda dayanmayan SGK denetim tespitinde geriye yalnız bir yıl dikkate alınır; kalan dönem için hizmet tespiti davası gerekir."
@@ -13,6 +13,8 @@ dayanak:
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
   - ad: "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu m. 82"
     not: "Prime esas kazancın alt ve üst sınırı; ücretsiz çalışanlar ve alt sınırın altındaki kazançlar"
+  - ad: "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu m. 92"
+    not: "Sigortalılığın zorunlu oluşu; sigorta hak ve yükümlülüklerini azaltan sözleşme hükümlerinin geçersizliği"
   - ad: "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu m. 102"
     not: "Belgelerin süresinde ve usulüne uygun verilmemesi ile eksik bildirimin denetim veya mahkeme kararıyla anlaşılmasında idari para cezası"
   - ad: "4857 sayılı İş Kanunu m. 24"
@@ -28,6 +30,8 @@ dayanak:
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7036&MevzuatTur=1&MevzuatTertip=5"
   - ad: "7036 sayılı İş Mahkemeleri Kanunu m. 4"
     not: "Sosyal güvenlik uyuşmazlıklarında Kuruma başvuru; hizmet tespitinde istisna ve davanın Kuruma ihbarı"
+  - ad: "7036 sayılı İş Mahkemeleri Kanunu m. 6"
+    not: "İş mahkemesinde yetki"
 sss:
   - soru: "İşçinin imzaladığı ücretsiz izin belgesi, eksik gün bildirimine itirazı kesin olarak engeller mi?"
     cevap: "Kanaatimizce hayır. Belge, eksik günün yönetmelikte sayılan bir nedene dayandığını gösteren ve işveren lehine güçlü bir delildir. Ancak hizmet tespiti davasında prime esas kazanç ve çalışma her türlü delille ispatlanabildiğinden, o günlerde fiilen çalışıldığını gösteren giriş-çıkış kayıtları, iş yazışmaları, banka ödemeleri ve tanıklarla belgenin gerçeği yansıtmadığı ileri sürülebilir. Belgenin ilgili ayda düzenlenip düzenlenmediği de ayrıca sorgulanmalıdır."
@@ -50,7 +54,7 @@ Eksik gün dördüncü fıkrada düzenlenmiştir. Ay içinde bazı iş günlerin
 
 Beşinci fıkraya göre bu belgeler istendiği hâlde verilmez, geçerli sayılmaz ya da süresinde ve eksiksiz verilmezse aylık prim ve hizmet belgesi Kurumca re'sen düzenlenir ve primler tahsil edilir. Pratik sonucu şudur: eksik gün beyanı, işverenin tek taraflı bir bildirimi olarak kalmaz; Kurum denetiminde belgeyle desteklenemezse eksik günler tam güne tamamlanır.
 
-Kayda dayanmayan tespitlerde ise önemli bir sınır vardır. Kurumun denetim ve kontrolle görevli memurlarınca işyerinde kayıt ve belgelere dayanmaksızın yapılan fiilî tespitlerde, bildirilmeyen veya eksik bildirilen hizmet ve kazançların en fazla tespit tarihinden geriye doğru bir yıllık kısmı dikkate alınır (m. 86, ek sekizinci fıkra).
+Kayda dayanmayan tespitlerde ise önemli bir sınır vardır. Kurumun denetim ve kontrolle görevli memurlarınca işyerinde kayıt ve belgelere dayanmaksızın yapılan fiilî tespitlerde, bildirilmeyen veya eksik bildirilen hizmet ve kazançların en fazla tespit tarihinden geriye doğru bir yıllık kısmı dikkate alınır (m. 86/8).
 
 ## Eksik gün nedenleri ve belgeleri
 
@@ -103,7 +107,7 @@ Sosyal güvenlik yönünde eksik gün, prim ödeme gün sayısını; düşük ka
 ## Usul
 
 - Hizmet tespiti davası: Görevli mahkeme iş mahkemesidir. Hizmet sözleşmesiyle çalışılan sürelerin tespiti talepleri, sosyal güvenlik uyuşmazlıklarında aranan Kuruma ön başvuru şartının dışındadır; dava işverene karşı açılır ve Kuruma re'sen ihbar edilir. Kurum davalı işveren yanında katılabilir, kanun yoluna başvurabilir ve kesinleşen kararı uygular (7036 m. 4). Arabuluculuk dava şartı değildir.
-- Süre: Hizmet tespitinde hizmetlerin geçtiği yılın sonundan başlayan beş yıllık hak düşürücü süre her yıl için ayrı hesaplanır (m. 86/9). Mahkeme bu süreyi kendiliğinden gözetir.
+- Süre: Hizmet tespitinde hizmetlerin geçtiği yılın sonundan başlayan beş yıllık hak düşürücü süre her yıl için ayrı hesaplanır (m. 86/9). Süre hak düşürücü olduğundan mahkemece kendiliğinden gözetilir.
 - Alacak davası: Kıdem tazminatı, ücret farkı ve diğer işçilik alacakları için arabulucuya başvurmak dava şartıdır; başvurudan son tutanağa kadar zamanaşımı durur (7036 m. 3). Ayrıntı [zorunlu arabuluculuk yazısında](/yazilar/iscilik-alacaklarinda-zorunlu-arabuluculuk/), zamanaşımı ise [işçilik alacaklarında zamanaşımı yazısında](/yazilar/iscilik-alacaklarinda-zamanasimi/) yer alır.
 - Yetki: Dava, davalının dava tarihindeki yerleşim yeri mahkemesinde veya işin ya da işlemin yapıldığı yer mahkemesinde açılabilir (7036 m. 6).
 - Harç: Harcın türü ve tutarı dava tarihindeki Harçlar Kanunu tarifesine göre belirlenir; tutarlar her yıl yeniden belirlenir.
@@ -126,4 +130,4 @@ Sık yapılan hatalar şunlardır:
 
 İşverenin muhtemel savunmaları; eksik günlerin işçinin talebiyle verilen ücretsiz izinden veya devamsızlıktan kaynaklandığı ve imzalı belgelerin bulunduğu, işçinin kısmi süreli çalıştığı, ücretin bordrodaki tutardan ibaret olduğu, işçinin uzun süre itiraz etmeden çalışarak bildirimi kabul ettiği ve m. 26'daki sürenin geçtiğidir. Son iki savunmaya karşı kanaatimizce sigortalılığın zorunlu olduğu ve hak ve yükümlülükleri azaltan anlaşmaların geçersiz olduğu (5510 m. 92) hatırlatılmalı, süre bakımından ise son eksik bildirimin tarihi esas alınmalıdır.
 
-Gerçek bir dosyaya dayanmayan bir örnekte, ayın tamamında çalışan bir işçi iki yıl boyunca her ay yirmi gün bildirilmiş ve eksik günler "ücretsiz izin" olarak gösterilmiş olsun. İşveren izin belgelerini işçiye fesihten sonra toplu olarak imzalatmışsa, belgeler ilgili ayda düzenlenmemiş olur. Kanaatimizce işçi bu dönem için hem hizmet tespiti davası açabilir hem de son eksik bildirimi öğrendiği tarihten itibaren altı iş günü içinde haklı nedenle fesih yaparak kıdem tazminatını talep edebilir.
+Gerçek bir dosyaya dayanmayan bir örnekte, ayın tamamında çalışan bir işçi iki yıl boyunca her ay yirmi gün bildirilmiş ve eksik günler "ücretsiz izin" olarak gösterilmiş olsun. İzin belgelerinin ay ay değil, SGK denetimi gündeme geldikten sonra iki yılı kapsayacak biçimde toplu olarak imzalatıldığı anlaşılırsa, belgeler ilgili ayda düzenlenmemiş olur. Kanaatimizce işçi bu dönem için hem hizmet tespiti davası açabilir hem de son eksik bildirimi öğrendiği tarihten itibaren altı iş günü içinde haklı nedenle fesih yaparak kıdem tazminatını talep edebilir.
