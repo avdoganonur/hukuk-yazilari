@@ -48,11 +48,11 @@ sss:
   - soru: "Greve katılmayan ve işverence çalıştırılmayan işçi grev süresine ait ücretini isteyebilir mi?"
     cevap: "Hayır. 6356 m. 67/1 greve katılmayıp grev nedeniyle çalıştırılamayan işçinin sözleşmesini de askıda sayar; m. 67/3 askıdaki işçilere bu dönem için ücret ve sosyal yardım ödenmesini yasaklar. İşveren yalnızca grevin başlamasından önce işlemiş ücret ve eklerini olağan ödeme gününde ödemekle yükümlüdür. Öğretide, çalıştırma seçiminde işverenin eşit davranma borcuyla bağlı olduğu da vurgulanmaktadır."
   - soru: "Sendika üyesi olmayan işçi kanuni greve katılabilir mi?"
-    cevap: "Kanunda açık hüküm yoktur. m. 64/1 greve katılma serbestisini işçiler bakımından genel olarak düzenler ve öğretide grev kararı alınan işyerindeki sendikalı ve sendikasız işçilerin greve katılabileceği kabul edilmektedir. Katılan işçinin sözleşmesi m. 67/1 uyarınca askıya girer ve m. 66/2'deki fesih yasağından yararlanır."
+    cevap: "Kanunda açık hüküm yoktur. m. 64/1 greve katılma serbestisini işçiler bakımından genel olarak düzenler ve öğretide grev kararı alınan işyerindeki sendikalı ve sendikasız işçilerin greve katılabileceği kabul edilmektedir. Kanaatimizce katılan işçinin sözleşmesi m. 67/1 uyarınca askıya girer ve m. 66/2'deki fesih yasağından yararlanır."
   - soru: "Kanun dışı grev nedeniyle yapılacak fesihten önce tespit davası açılması gerekir mi?"
     cevap: "Kanun böyle bir ön şart öngörmez. m. 71 uyarınca tespit davası taraflardan her birince her zaman açılabilir ve karar taraflarla sendika üyelerini bağlar. Kanaatimizce tespit kararı yoksa, feshe karşı açılan davada mahkeme grevin kanun dışı olup olmadığını kendisi inceleyecektir; işveren bakımından tespit kararı, ispatı kolaylaştıran güçlü bir dayanaktır."
   - soru: "Grev süresince işçinin işverence sağlanan lojmandan çıkarılması istenebilir mi?"
-    cevap: "Hayır. m. 69 uyarınca işveren kanuni grev veya lokavt süresince işçilerin kendisince sağlanan konutlardan çıkmalarını isteyemez ve su, gaz, aydınlatma, ısıtma hizmetlerini kesemez. Buna karşılık bu süre için onarım, su, gaz, aydınlatma ve ısıtma giderleri ile rayiç kirayı talep edebilir."
+    cevap: "Hayır. m. 69 uyarınca işveren kanuni grev veya lokavt süresince işçilerin kendisince sağlanan konutlardan çıkmalarını isteyemez ve su, gaz, aydınlatma, ısıtma hizmetlerini kısıntıya uğratamaz. Buna karşılık bu süre için onarım, su, gaz, aydınlatma ve ısıtma giderleri ile rayiç kirayı talep edebilir."
 ---
 Grev ve lokavt toplu iş hukukunun kurumlarıdır, ama uyuşmazlık çoğunlukla bireysel iş sözleşmesi düzleminde doğar: grev süresine ait ücret, kıdem süresinin hesabı, greve katılmayan işçinin durumu, grev sırasında başka yerde çalışan işçinin feshi ya da kanun dışı ilan edilen bir eyleme katılanların çıkarılması. Kısa cevap şudur: kanuni grev ve lokavtta iş sözleşmesi sona ermez, 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu m. 67 uyarınca askıda kalır. Kanun dışı grevde ise sözleşme korunmaz; m. 70 işverene haklı nedenle fesih imkânı tanır.
 
@@ -83,7 +83,7 @@ Son cümle uygulamada sık karşılaşılan bir sorunu çözer. Grevi sona erdir
 
 Yıllık izin bakımından öğretide, 4857 sayılı İş Kanunu m. 55'te çalışılmış gibi sayılan hâller arasında grev süresine yer verilmediği, bu nedenle kanuni grevde geçen sürenin yıllık izne hak kazanmak için aranan bir yıllık sürenin hesabında dikkate alınmayacağı belirtilmektedir. Askı süresince işçiler, m. 66/3 uyarınca 5510 sayılı Kanunun ilgili hükümlerine göre sigorta yardımlarından yararlanır.
 
-Konut ayrı bir maddede, m. 69'da düzenlenmiştir. İşveren kanuni grev veya lokavt süresince greve katılan veya lokavta uğrayan işçilerin oturdukları ve kendisi tarafından sağlanmış konutlardan çıkmalarını isteyemez. Bu konutlarda oturan işçilerden grev ve lokavt süresi için konutların onarımı, su, gaz, aydınlatma ve ısıtma giderleri ile rayiç kirayı talep edebilir. Su, gaz, aydınlatma ve ısıtma hizmetlerini kesemez; ancak grev veya lokavt dolayısıyla bu hizmetlerde kesinti olmuşsa bunların devamı işçilerce istenemez.
+Konut ayrı bir maddede, m. 69'da düzenlenmiştir. İşveren kanuni grev veya lokavt süresince greve katılan veya lokavta uğrayan işçilerin oturdukları ve kendisi tarafından sağlanmış konutlardan çıkmalarını isteyemez. Bu konutlarda oturan işçilerden grev ve lokavt süresi için konutların onarımı, su, gaz, aydınlatma ve ısıtma giderleri ile rayiç kirayı talep edebilir. Konutların su, gaz, aydınlatma ve ısıtma hizmetlerini kanuni grev ve lokavt süresince kısıntıya uğratamaz; ancak bu hizmetlerden kanuni grev ve lokavt yüzünden kısıntıya uğramış olanların devamı işçilerce istenemez.
 
 ## Grev sırasında işverenin ve işçinin yükümlülükleri
 
@@ -102,7 +102,7 @@ Aynı amaç 4857 sayılı Kanunda da korunmuştur: geçici işçi çalıştıran
 Uygulamada doğan uyuşmazlıklar şu başlıklarda toplanır:
 
 - Çalıştırılmayan işçinin ücreti: m. 67/1 bu işçiyi de askı kapsamına aldığından, grev süresine ait ücret istenemez. Öğretide, çalıştırma tercihinin keyfî kullanılamayacağı ve işverenin eşit davranma borcuyla sınırlı olduğu vurgulanmaktadır. Kanaatimizce aynı durumdaki işçilerden sendika üyeliği gözetilerek seçim yapılması m. 25 anlamında sendikal ayrımcılık tartışmasını açar.
-- Grevcinin işini yapan işçi: greve katılmayan işçiye grevcinin işinin yaptırılması m. 68/2'ye aykırıdır. Bu işçi, kendi işi dışındaki talimatı yerine getirmekle yükümlü değildir.
+- Grevcinin işini yapan işçi: greve katılmayan işçiye grevcinin işinin yaptırılması m. 68/2'ye aykırıdır. Kanaatimizce bu işçi, kendi işi dışındaki talimatı yerine getirmekle yükümlü değildir.
 - Sonradan katılma: öğretide, grev başladığında çalışmaya devam eden işçinin sonradan greve katılmasının kanunun öngördüğü usul ve süreler karşısında mümkün olmadığı savunulmakta, dönüşümlü grevin kabul edilmediği belirtilmektedir. Bu görüş, sonradan işi bırakan işçinin hukuki durumunu tartışmalı kılar; somut olayda eylemin m. 58/3 anlamında kanun dışı sayılıp sayılmayacağı ayrıca değerlendirilmelidir.
 
 Sendika üyesi olmayan işçiler bakımından kanunda açık hüküm yoktur. Öğretide, grev kararı alınan işyerinde çalışan sendikalı ve sendikasız tüm işçilerin kanuni greve katılabileceği kabul edilmektedir. Kanaatimizce m. 64/1 ve m. 67/1 lafzen "işçi" kavramını kullandığından, greve katılan sendikasız işçinin sözleşmesi de askıya girer ve m. 66/2'deki fesih güvencesinden yararlanır. Grev sonunda imzalanan toplu iş sözleşmesinden yararlanması ise üyelik veya dayanışma aidatı şartlarına bağlıdır; bu konu ilgili yazıda işlenmiştir.
@@ -127,7 +127,7 @@ Kanaatimizce erteleme kararının yayımıyla grevin uygulanması durduğundan a
 
 Bu alanda Anayasa Mahkemesi kararları belirleyici olmuştur:
 
-- 7071 sayılı Kanunla m. 63/1'e eklenen "büyükşehir belediyelerinin şehir içi toplu taşıma hizmetlerini, bankacılık hizmetlerinde ekonomik veya finansal istikrarı" ibaresi, Anayasa'nın 13. ve 54. maddelerine aykırı bulunarak iptal edilmiştir (AYM, E.2018/90, K.2019/85, 14.11.2019, RG 13.2.2020, 31038).
+- 678 sayılı KHK ile m. 63/1'e eklenen ve 7071 sayılı Kanunla aynen kabul edilen "büyükşehir belediyelerinin şehir içi toplu taşıma hizmetlerini," ve "bankacılık hizmetlerinde ekonomik veya finansal istikrarı" ibareleri, Anayasa'nın 13. ve 54. maddelerine aykırı bulunarak iptal edilmiştir (AYM, E.2018/90, K.2019/85, 14.11.2019, RG 13.2.2020, 31038).
 - Daha önce m. 62/1'deki "bankacılık hizmetlerinde" ve "şehir içi toplu taşıma hizmetlerinde" grev yasağı ibareleri de iptal edilmiştir (AYM, E.2013/1, K.2014/161, 22.10.2014).
 - Bireysel başvuruda Anayasa Mahkemesi, cam sektöründeki grevin genel sağlık ve millî güvenlik gerekçesiyle ertelenmesi üzerine, müdahalenin zorunlu bir toplumsal ihtiyaca dayandığının ilgili ve yeterli gerekçeyle gösterilmediğini belirterek Anayasa m. 51'deki sendika hakkının ihlal edildiğine karar vermiştir (AYM Genel Kurul, Kristal-İş Sendikası, B. No: 2014/12166, 2.7.2015, RG 12.8.2015, 29443).
 
@@ -135,13 +135,13 @@ Kristal-İş kararında Mahkeme grev ve toplu pazarlık hakkını sendika hakkı
 
 ## Usul
 
-- Görev ve yetki: 6356'nın uygulanmasından doğan uyuşmazlıklar iş davalarına bakmakla görevli mahkemelerde görülür (m. 79/1). Grev, ücret, fesih ve kıdem uyuşmazlıklarında iş mahkemesi görevlidir.
+- Görev ve yetki: 6356'nın uygulanmasından doğan uyuşmazlıklar iş davalarına bakmakla görevli ve yetkili mahkemelerde görülür; ancak grev ve lokavtı düzenleyen on birinci bölüm dahil yedinci ila on birinci bölümlerin uygulanmasından doğan uyuşmazlıklarda görevli makamın bulunduğu yer mahkemesi yetkilidir (m. 79/1). Grev, ücret, fesih ve kıdem uyuşmazlıklarında iş mahkemesi görevlidir.
 - Tespit davası: Taraflardan her biri, karar verilmiş veya uygulanmakta olan grev ya da lokavtın kanuna aykırı olup olmadığının tespitini her zaman isteyebilir. Mahkeme bir ay içinde karar verir; istinaf hâlinde bölge adliye mahkemesi bir ay içinde kesin olarak karar verir. Karar taraflarla sendika üyelerini bağlar ve ceza davalarında kesin delil teşkil eder (m. 71/1). Bu kararlara karşı temyiz yolu kapalıdır (7036 m. 8). Hâkim tedbir olarak grev veya lokavtın durdurulmasına karar verebilir (m. 71/2).
 - Dava şartı arabuluculuk: Kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade taleplerinde arabulucuya başvurulmuş olması dava şartıdır (7036 m. 3/1). Grev dönemine ilişkin ücret farkı, kıdem tazminatı ve m. 70/3 kapsamındaki alacaklar bu kapsamdadır. Kanaatimizce m. 71'deki tespit davası bir alacak veya tazminat talebi içermediğinden arabuluculuğa tabi değildir.
 - Süreler: Kanun dışı grev veya m. 68/3 gerekçesiyle yapılan feshe karşı işe iade talebinde, fesih bildiriminin tebliğinden itibaren bir ay içinde arabulucuya başvurulur (4857 m. 20/1). Sendikal tazminat ve işe iade sürelerinin ayrıntısı ilgili yazılardadır.
 - Harç: Alacak davalarında nispi, tespit davasında maktu harç söz konusudur; tutarlar her yıl yeniden belirlenir.
 - İspat: Haklı fesih sebebi olarak kanun dışı grevi ve işçinin bu eyleme katılımını işveren ispatlar. Tutanaklar, işyeri kamera kayıtları, görevli makam yazışmaları, grev kararı ve bildirim belgeleri ile m. 71 kapsamındaki tespit kararı başlıca delillerdir.
-- Kanun yolu: Ücret, kıdem ve fesih davalarında genel istinaf ve temyiz kuralları uygulanır; bir aylık karar süresi ve bölge adliye mahkemesinin kesin kararı yalnızca m. 71 tespit davasına özgüdür.
+- Kanun yolu: Ücret ve kıdem alacağı davalarında genel istinaf ve temyiz kuralları uygulanır; işe iade davasında ise bölge adliye mahkemesi kesin olarak karar verir, temyiz yolu kapalıdır (4857 m. 20/3; 7036 m. 8). İlk derece ve bölge adliye mahkemesi için öngörülen bir aylık karar süreleri ise yalnızca m. 71 tespit davasına özgüdür.
 
 ## Dilekçede ve dosyada dikkat edilecekler
 
