@@ -61,10 +61,10 @@ Kayda dayanmayan tespitlerde ise önemli bir sınır vardır. Kurumun denetim ve
 Sosyal Sigorta İşlemleri Yönetmeliği m. 102'nin on üçüncü fıkrası, 18.08.2021 tarihli ve 31572 sayılı Resmî Gazete'de yayımlanan değişiklikle yeniden düzenlenmiştir. Fıkra, eksik günün hangi belgeyle ispat edileceğini nedenlere göre sayar:
 
 - İstirahat: yetkili sağlık kuruluşu veya işyeri hekiminden alınan istirahat raporu.
-- Ücretsiz veya aylıksız izin: izni gösteren belge.
+- Ücretsiz veya aylıksız izin: işçi ve işverence imzalanmış izin belgesi.
 - Disiplin cezası: disiplin cezasına ilişkin belge.
 - Gözaltı ve tutukluluk: buna ilişkin belgeler.
-- Kısmi süreli çalışma: yazılı iş sözleşmesi.
+- Kısmi süreli çalışma: işçi ve işverence imzalanmış yazılı iş sözleşmesi.
 - Puantaj: sigortalının imzalı puantaj kayıtları.
 - Grev, lokavt, genel hayatı etkileyen olaylar veya doğal afet nedeniyle faaliyetin durması: resmî makam yazısı.
 - İşe devamsızlık: devamsızlığa ilişkin belgeler.
@@ -102,7 +102,7 @@ Haklı nedenle fesheden işçi, en az bir yıllık kıdemi varsa kıdem tazminat
 
 m. 26 uyarınca derhal fesih hakkı, karşı tarafın davranışının öğrenildiği günden itibaren altı iş günü ve her hâlde fiilin gerçekleşmesinden itibaren bir yıl geçtikten sonra kullanılamaz. Eksik bildirim her ay yeniden yapılan bir aykırılıktır. Kanaatimizce süre, işçinin son eksik bildirimi öğrendiği tarihten itibaren hesaplanmalı ve fesih bildiriminde son eksik bildirimin yapıldığı ay açıkça gösterilmelidir. Sürenin uygulanışı [işçinin haklı nedenle derhal feshi yazısında](/yazilar/iscinin-hakli-nedenle-derhal-feshi/) ayrıntılı ele alınmıştır.
 
-Sosyal güvenlik yönünde eksik gün, prim ödeme gün sayısını; düşük kazanç ise ileride bağlanacak aylığın ve kısa vadeli ödeneklerin hesabında esas alınan kazancı azaltır. Eksik günler işsizlik ödeneği gibi gün sayısına bağlı hakların koşullarını da etkileyebilir; bu koşullar [işsizlik ödeneği yazısında](/yazilar/issizlik-odenegi-sartlari/) işlenmiştir. Hizmet tespiti davasında verilen karar kesinleştiğinde Kurum bu kararı uygulamakla yükümlü olduğundan (7036 m. 4), kayıtların düzeltilmesinin kesin yolu mahkeme kararıdır.
+Sosyal güvenlik yönünde eksik gün, prim ödeme gün sayısını; düşük kazanç ise ileride bağlanacak aylığın ve kısa vadeli ödeneklerin hesabında esas alınan kazancı azaltır. Eksik günler işsizlik ödeneği gibi gün sayısına bağlı hakların koşullarını da etkileyebilir; bu koşullar [işsizlik ödeneği yazısında](/yazilar/issizlik-odenegi-sartlari/) işlenmiştir. Hizmet tespiti davasında verilen karar kesinleştiğinde Kurum bu kararı uygulamakla yükümlü olduğundan (7036 m. 4), kanaatimizce kayıtların düzeltilmesinin en güvenli yolu mahkeme kararıdır.
 
 ## Usul
 
