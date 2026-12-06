@@ -61,3 +61,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - velayetin-kaldirilmasi (05.12)
 - ev-hizmetlerinde-calisanlarin-haklari (05.12)
 - mevsimlik-iscinin-haklari (05.12)
+- olaganustu-kazandirici-zamanasimi (06.12)
+- ucret-hesap-pusulasi-ve-bankadan-odeme (06.12)
+- eksik-gun-bildirimi-ve-eksik-prim (06.12)
+- mazeret-izinleri-ve-ucretli-izin-halleri (06.12)
+- grev-ve-lokavtin-is-sozlesmesine-etkisi (06.12)
