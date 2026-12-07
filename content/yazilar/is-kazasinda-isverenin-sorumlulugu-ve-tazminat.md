@@ -32,7 +32,7 @@ dayanak:
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 74"
     not: "Hukuk hâkiminin ceza kararıyla bağlı olmaması"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 75"
-    not: "Bedensel zararın sonuçları belirsizse kararın değiştirilmesi hakkının saklı tutulması"
+    not: "Bedensel zararın kapsamı belirlenemiyorsa tazminat hükmünü değiştirme yetkisinin saklı tutulması"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 146"
     not: "Genel on yıllık zamanaşımı"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 72"
@@ -69,7 +69,7 @@ sss:
   - soru: "İş kazası tazminatına 4857 sayılı Kanunun ek 3. maddesindeki beş yıllık zamanaşımı uygulanır mı?"
     cevap: "Hayır. Ek m. 3 kıdem, ihbar, yıllık izin ücreti ve kötüniyet tazminatı gibi sayılan alacaklara ilişkindir. İşverenin iş kazasından sorumluluğu TBK m. 417/3 uyarınca sözleşmeye aykırılık hükümlerine tabi olduğundan TBK m. 146'daki on yıllık genel süre gündeme gelir; talep haksız fiile dayandırılırsa m. 72 uygulanır. Sürenin başlangıcı, özellikle maluliyetin kesinleşmesi bakımından, somut olayda ayrıca değerlendirilmelidir."
 ---
-İş kazası geçiren işçinin SGK'dan aldığı geçici iş göremezlik ödeneği ve sürekli iş göremezlik geliri, uğradığı zararın her zaman tamamını karşılamaz. Kalan maddi zarar ile manevi zarar, işverene karşı açılacak tazminat davasının konusudur; işçinin ölümü hâlinde aynı talepler destekten yoksun kalan yakınlara ve mirasçılara geçer. Bu dosyalarda üç ilişki iç içe işler: işverenin TBK m. 417'den doğan koruma borcu, SGK'nın 5510 m. 21'e dayanan rücu hakkı ve tazminat hesabında SGK ödemelerinin mahsubu.
+İş kazası geçiren işçinin SGK'dan aldığı geçici iş göremezlik ödeneği ve sürekli iş göremezlik geliri, uğradığı zararın her zaman tamamını karşılamaz. Kalan maddi zarar ile manevi zarar, işverene karşı açılacak tazminat davasının konusudur; işçinin ölümü hâlinde ise destekten yoksun kalan yakınlar kendi kayıplarını, mirasçılar da mirasa geçen talepleri ileri sürer. Bu dosyalarda üç ilişki iç içe işler: işverenin TBK m. 417'den doğan koruma borcu, SGK'nın 5510 m. 21'e dayanan rücu hakkı ve tazminat hesabında SGK ödemelerinin mahsubu.
 
 Kısa cevap şudur: İşverenin sorumluluğu TBK m. 417/3 uyarınca sözleşmeye aykırılık hükümlerine tabidir; işveren kusursuzluğunu ispat etmedikçe sorumludur (m. 112). Zarar kalemleri m. 114 yoluyla haksız fiil hükümlerinden (m. 53–56) alınır. Dava, arabulucuya gidilmeden iş mahkemesinde açılır (7036 m. 3). 31 Temmuz 2026'dan sonra meydana gelen kazalarda ise çalışma gücü kaybı ve destekten yoksun kalma tazminatlarının faizi ve tahkikattan önce yapılan ödemelerin mahsubu, 7589 sayılı Kanunla TBK m. 55'e eklenen yeni fıkralara göre belirlenir.
 
@@ -107,7 +107,7 @@ Kaza ölümle sonuçlanmışsa TBK m. 53 uygulanır: cenaze giderleri, ölüm he
 
 Manevi tazminat TBK m. 56'da düzenlenir. Bedensel bütünlüğü zedelenen işçiye olayın özelliklerine göre uygun bir miktar para manevi tazminat olarak ödenebilir; ağır bedensel zarar veya ölüm hâlinde zarar görenin veya ölenin yakınları da manevi tazminat isteyebilir. Kalemlerin genel çerçevesi [bedensel zararda maddi ve manevi tazminat](/yazilar/bedensel-zararda-maddi-ve-manevi-tazminat/) ve [manevi tazminat](/yazilar/manevi-tazminat-nedir/) yazılarında ele alınmıştır.
 
-Bedensel zararın sonuçları karar tarihinde yeterli kesinlikle belirlenemiyorsa hâkim, TBK m. 75 uyarınca kararın verildiği tarihten başlayarak iki yıl içinde kararın değiştirilmesi hakkını saklı tutabilir. Maluliyet oranının SGK tarafından kontrol muayenesine bağlandığı dosyalarda bu hükmün talep edilmesi kanaatimizce önemli bir güvencedir.
+Bedensel zararın sonuçları karar tarihinde yeterli kesinlikle belirlenemiyorsa hâkim, TBK m. 75 uyarınca kararın kesinleşmesinden başlayarak iki yıl içinde tazminat hükmünü değiştirme yetkisini saklı tutabilir. Maluliyet oranının SGK tarafından kontrol muayenesine bağlandığı dosyalarda bu hükmün talep edilmesi kanaatimizce önemli bir güvencedir.
 
 ## SGK ödemelerinin mahsubu ve 7589 sayılı Kanunla TBK m. 55'teki değişiklik
 
@@ -134,7 +134,7 @@ Kanuni faizin belirlenme yöntemi de aynı Kanunla 3095 sayılı Kanunun 1. madd
 ## Usul
 
 - Görev: İşçi ile işveren arasındaki iş ilişkisinden doğan uyuşmazlık olarak dava iş mahkemesinde görülür (7036 m. 5). İş mahkemesi kurulmamış yerlerde asliye hukuk mahkemesi bu davalara İş Mahkemeleri Kanunundaki usule göre bakar (m. 2).
-- Yetki: Genel kural davalının dava tarihindeki yerleşim yeri ile işin yapıldığı yer mahkemesidir. İş kazasından doğan tazminat davalarında ayrıca kazanın veya zararın meydana geldiği yer ile zarar gören işçinin yerleşim yeri mahkemesi de yetkilidir; maddeye aykırı yetki sözleşmeleri geçersizdir (7036 m. 6).
+- Yetki: Genel kural davalının dava tarihindeki yerleşim yeri ile işin veya işlemin yapıldığı yer mahkemesidir. İş kazasından doğan tazminat davalarında ayrıca kazanın veya zararın meydana geldiği yer ile zarar gören işçinin yerleşim yeri mahkemesi de yetkilidir; maddeye aykırı yetki sözleşmeleri geçersizdir (7036 m. 6).
 - Arabuluculuk: İş kazası veya meslek hastalığından kaynaklanan maddi ve manevi tazminat davaları ile bunlarla ilgili tespit, itiraz ve rücu davalarında arabulucuya başvurmak dava şartı değildir (7036 m. 3). Aynı dilekçeye kıdem, ihbar veya ücret gibi işçilik alacakları eklenirse bu alacaklar bakımından şart aranır; bu kısımda ilk toplantıya katılmayan tarafın yargılama giderleri ve vekâlet ücreti yönünden m. 3/12'deki yaptırımı da gözetilmelidir.
 - Zamanaşımı: Sorumluluk sözleşmesel nitelikte olduğundan TBK m. 146'daki on yıllık süre uygulanır; 4857 ek m. 3'teki beş yıllık süre iş kazası tazminatını kapsamaz. Talep haksız fiile dayandırılırsa m. 72'deki iki ve on yıllık süreler ile ceza zamanaşımının daha uzun olması kuralı gündeme gelir. Kanaatimizce sürenin başlangıcında maluliyetin kesinleştiği tarih tartışılmalıdır; kesilme ve durma için [zamanaşımının kesilmesi ve durması](/yazilar/zamanasiminin-kesilmesi-ve-durmasi/) yazısına bakılabilir.
 - Talebin miktarı: HMK m. 107 7589 sayılı Kanunla yürürlükten kaldırılmıştır; önceden açılmış davalarda geçiş hükmü uyarınca uygulanmaya devam eder. Yeni davalarda kısmi dava açılır ve HMK m. 109/4 uyarınca talep bir defaya mahsus tahkikat sonuna kadar artırılabilir; zamanaşımı artırılan kısım için de dava tarihinde kesilmiş sayılır. [Islah](/yazilar/hukuk-davasinda-islah/) imkânı ayrıca mevcuttur.
@@ -159,4 +159,4 @@ Sık yapılan hatalar şunlardır:
 
 ## Kayseri'de uygulama
 
-Kayseri il merkezinde iş kazası tazminat davaları iş mahkemelerinde görülür; iş mahkemesi kurulmamış ilçelerde, ilçe il merkezindeki iş mahkemelerinin yargı çevresinde kalmıyorsa, asliye hukuk mahkemesi davaya iş mahkemesi sıfatıyla bakar. Dava doğrudan açılabildiğinden Kayseri Adliyesindeki arabuluculuk bürosuna başvuru yalnızca aynı uyuşmazlıkta işçilik alacakları da istenecekse gerekir. Kazanın Kayseri'de meydana gelmesi veya işçinin Kayseri'de oturması, işverenin merkezi başka ilde olsa bile 7036 m. 6 uyarınca Kayseri'de dava açılmasına imkân verir. İstinaf incelemesi Kayseri Bölge Adliye Mahkemesinde yapılır. Mahkemelerin yargı çevresi ve dairelerin iş bölümü değişebildiğinden ayrıntılar [Kayseri iş mahkemelerinde dava süreci](/yazilar/kayseri-is-mahkemelerinde-dava-sureci/) yazısında, kazadan sonra izlenecek adımlar ise [Kayseri'de iş kazası sonrasında izlenecek yol](/yazilar/kayseride-is-kazasi-sonrasi-izlenecek-yol/) yazısında toplanmıştır.
+Kayseri il merkezinde iş kazası tazminat davaları iş mahkemelerinde görülür; iş mahkemesi kurulmamış ilçelerde, ilçe il merkezindeki iş mahkemelerinin yargı çevresinde kalmıyorsa, asliye hukuk mahkemesi davaya iş mahkemesi sıfatıyla bakar. Dava doğrudan açılabildiğinden arabuluculuk bürosuna başvuru yalnızca aynı uyuşmazlıkta işçilik alacakları da istenecekse gerekir. Kazanın Kayseri'de meydana gelmesi veya işçinin Kayseri'de oturması, işverenin merkezi başka ilde olsa bile 7036 m. 6 uyarınca Kayseri'de dava açılmasına imkân verir. İstinaf incelemesi Kayseri Bölge Adliye Mahkemesinde yapılır. Mahkemelerin yargı çevresi ve dairelerin iş bölümü değişebildiğinden ayrıntılar [Kayseri iş mahkemelerinde dava süreci](/yazilar/kayseri-is-mahkemelerinde-dava-sureci/) yazısında, kazadan sonra izlenecek adımlar ise [Kayseri'de iş kazası sonrasında izlenecek yol](/yazilar/kayseride-is-kazasi-sonrasi-izlenecek-yol/) yazısında toplanmıştır.
