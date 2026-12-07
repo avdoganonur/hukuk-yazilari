@@ -29,8 +29,12 @@ dayanak:
     not: "Asgari ücretin tanımı: normal bir çalışma günü karşılığı ödenen ücret"
   - ad: "Asgari Ücret Yönetmeliği m. 6"
     not: "Günlük belirleme esası; aylık, haftalık, saat başına, parça başına veya iş tutarına göre ödemede ayarlama"
+  - ad: "Asgari Ücret Yönetmeliği m. 7"
+    not: "En geç iki yılda bir belirleme; gözetilecek unsurlar"
   - ad: "Asgari Ücret Yönetmeliği m. 8"
     not: "Komisyonun toplanma ve karar yeter sayısı; kararın kesinliği ve gerekçe zorunluluğu"
+  - ad: "Asgari Ücret Yönetmeliği m. 11"
+    not: "Resmî Gazetede yayım ve yürürlük"
   - ad: "Asgari Ücret Yönetmeliği m. 12"
     not: "İşverenin sorumluluğu: belirlenen ücretten düşük ücret ödenemez, sosyal yardımlar nedeniyle indirim yapılamaz"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 401"
@@ -68,7 +72,7 @@ Bu yazı asgari ücretin hukuki rejimine ve altında yapılan ödemenin sonuçla
 
 ## Asgari ücretin dayanağı ve belirlenmesi
 
-4857 sayılı Kanun m. 39'a göre Bakanlık, iş sözleşmesi ile çalışan ve bu Kanunun kapsamında olan veya olmayan her türlü işçinin ekonomik ve sosyal durumlarının düzenlenmesi için ücretlerin asgari sınırlarının Asgari Ücret Tespit Komisyonu aracılığıyla en geç iki yılda bir belirlenmesini sağlar. Uygulamada belirleme son yıllarda daha sık yapılmaktadır; Kanun yalnız üst sınırı koyar. Komisyon kararları kesindir ve Resmî Gazetede yayımlanarak yürürlüğe girer. Komisyonun çalışma usulü ve tespit esasları Asgari Ücret Yönetmeliğinde düzenlenmiştir.
+4857 sayılı Kanun m. 39'a göre Bakanlık, iş sözleşmesi ile çalışan ve bu Kanunun kapsamında olan veya olmayan her türlü işçinin ekonomik ve sosyal durumlarının düzenlenmesi için ücretlerin asgari sınırlarının Asgari Ücret Tespit Komisyonu aracılığıyla en geç iki yılda bir belirlenmesini sağlar. Kanun burada belirleme için azami aralığı gösterir; daha sık belirleme yapılmasına engel yoktur. Komisyon kararları kesindir ve Resmî Gazetede yayımlanarak yürürlüğe girer. Komisyonun çalışma usulü ve tespit esasları Asgari Ücret Yönetmeliğinde düzenlenmiştir.
 
 Yönetmelik m. 8'e göre Komisyon en az on üyenin katılımıyla toplanır ve oy çokluğuyla karar verir; oyların eşitliği hâlinde Başkanın bulunduğu taraf çoğunluğu sağlamış sayılır. Ücret kararı kesindir, ancak toplanan bilgi ve belgelere göre hazırlanacak bir gerekçeye dayandırılması zorunludur. Komisyon belirleme yaparken ülkenin sosyal ve ekonomik durumunu, ücretliler geçinme indekslerini, fiilen ödenen ücretlerin genel durumunu ve geçim şartlarını gözetir (m. 7). Belirlenen ücretler Resmî Gazetede yayımlanır ve kararda başka bir tarih gösterilmemişse yayım tarihinde yürürlüğe girir (m. 11).
 
@@ -82,7 +86,7 @@ Yönetmelik m. 4/d asgari ücreti, işçilere normal bir çalışma günü karş
 
 Ücrete dahil olmayan ödemeler bakımından Yönetmelik m. 12 açık bir sınır koyar: işçilere sağlanan sosyal yardımlar sebebiyle asgari ücretten herhangi bir indirim yapılamaz. Öğretide ücret eklerinin ve sosyal yardımların nakden ödenmiş olsalar bile asgari ücretin karşılanıp karşılanmadığı değerlendirmesinde dikkate alınmadığı belirtilmektedir. Kanaatimizce yemek, yol, yakacak gibi yardımlar ile süreklilik taşımayan prim ve ikramiyeler, asgari ücretin altındaki temel ücreti tamamlayan ödeme olarak kabul edilemez. İşverenin "toplamda asgari ücreti geçiyoruz" savunması bu nedenle her kalemin niteliği ayrı ayrı incelenmeden kabul edilmemelidir.
 
-Net ve brüt ayrımı da sık tartışılır. Bakanlık her belirlemede brüt ve net asgari ücret tutarlarını ayrı ayrı açıklar. Net tutar, brüt ücretten işçi payına düşen sigorta ve işsizlik sigortası primleri ile vergi kesintileri düşüldükten sonra kalan tutardır. Kanaatimizce karşılaştırma brüt ücret üzerinden yapılmalıdır. Sözleşmede net ücret kararlaştırılmışsa bilirkişiden netin brüte dönüştürülmesi ve brüt karşılığın o ayki brüt asgari ücretle karşılaştırılması istenmelidir.
+Net ve brüt ayrımı da sık tartışılır. Bakanlık duyurularında brüt ve net asgari ücret tutarları ayrı ayrı gösterilmektedir. Net tutar, brüt ücretten işçi payına düşen sigorta ve işsizlik sigortası primleri ile vergi kesintileri düşüldükten sonra kalan tutardır. Kanaatimizce karşılaştırma brüt ücret üzerinden yapılmalıdır. Sözleşmede net ücret kararlaştırılmışsa bilirkişiden netin brüte dönüştürülmesi ve brüt karşılığın o ayki brüt asgari ücretle karşılaştırılması istenmelidir.
 
 ## Parça başı ve kısmi süreli çalışmada asgari ücret
 
