@@ -13,3 +13,4 @@ Search Console: URL önekli mülk https://avukatonurdogan.com/ (alan adı mülk�
 1. GoatCounter (son 7 gün en çok okunanlar) ve Search Console (gösterim alan sayfalar/sorgular) verisini al; buraya tarihli kısa satır ekle.
 2. En çok gösterim/okuma alan 2–3 yazıyı güncelle ve derinleştir (usul, güncel değişiklik, SSS, Kayseri usul notu, iç bağlantılar), `guncelleme:` tarihini ekle, ayrı denetçiden geçir, yayınla.
 3. Onur'a kısa haftalık rapor: ziyaretçi, en çok okunanlar, gösterim/tıklama, dizindeki sayfa sayısı, güncellenen yazılar.
+- 2026-12-07: GoatCounter/Search Console verisi alınamadı (tarayıcı köprüsü yok). Nitelik turu: kidem-tazminatina-hak-kazanma-sartlari, ise-iade-davasi-sartlar-ve-sureler, is-kazasinda-isverenin-sorumlulugu-ve-tazminat derinleştirildi (guncelleme 2026-12-07).

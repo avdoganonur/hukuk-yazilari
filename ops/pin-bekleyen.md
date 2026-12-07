@@ -66,3 +66,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - eksik-gun-bildirimi-ve-eksik-prim (06.12)
 - mazeret-izinleri-ve-ucretli-izin-halleri (06.12)
 - grev-ve-lokavtin-is-sozlesmesine-etkisi (06.12)
+- isyerinde-alkol-ve-uyusturucu-nedeniyle-fesih (07.12)
+- kidem-tazminati-tavani (07.12)
+- asgari-ucret-ve-asgari-ucretin-altinda-odeme (07.12)
+- emeklinin-yeniden-calismasi-ve-kidem-tazminati (07.12)
+- genel-islem-kosullarinin-denetimi (07.12)
