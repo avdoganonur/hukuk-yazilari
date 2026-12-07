@@ -93,7 +93,7 @@ Bir aylık sürenin hak düşürücü nitelikte olduğu ve mahkemece kendiliğin
 
 İlk toplantıya katılmamanın sonucu 7531 sayılı Kanunla değişmiştir (RG 14.11.2024). m. 3/12'nin güncel metnine göre geçerli mazereti olmadan ilk toplantıya katılmadığı için faaliyeti sona eren taraf, sonradan açılan davada kısmen veya tamamen haklı çıksa bile karşı tarafın ödemekle yükümlü olduğu yargılama giderlerinin yarısından sorumlu tutulur. Ayrıca bu katılmayan taraf lehine Avukatlık Asgari Ücret Tarifesine göre belirlenen vekâlet ücretinin yarısına hükmedilir. İki taraf da katılmazsa yargılama giderleri kendi üzerlerinde bırakılır.
 
-Ücret bakımından m. 3/13 ve 3/14 ayrım yapar. Anlaşma hâlinde ücret aksi kararlaştırılmadıkça taraflarca eşit karşılanır; işe iade görüşmelerinde ücretin hesabında işe başlatmama tazminatı ile boşta geçen süre ücretinin toplamı esas alınır. Anlaşma sağlanamazsa ilk iki saatlik ücret Adalet Bakanlığı bütçesinden ödenir, aşan kısım aksi kararlaştırılmadıkça taraflarca eşit karşılanır ve bu ödemeler yargılama giderinden sayılır.
+Ücret bakımından m. 3/13 ve 3/14 ayrım yapar. Anlaşma hâlinde ücret aksi kararlaştırılmadıkça taraflarca eşit karşılanır. Anlaşma sağlanamazsa ilk iki saatlik ücret Adalet Bakanlığı bütçesinden ödenir, aşan kısım aksi kararlaştırılmadıkça taraflarca eşit karşılanır ve bu ödemeler yargılama giderinden sayılır.
 
 Arabuluculukta işe başlatma konusunda anlaşılırsa m. 21 uyarınca işe başlatma tarihi, boşta geçen süre için ödenecek ücret ve diğer hakların parasal miktarı ile işe başlatılmama hâlinde ödenecek tazminatın parasal miktarı belirlenmelidir. Bunlar belirlenmezse anlaşma sağlanamamış sayılır ve iki haftalık dava süresi işlemeye başlar.
 
@@ -103,7 +103,7 @@ Arabuluculukta işe başlatma konusunda anlaşılırsa m. 21 uyarınca işe baş
 
 Kararın gerekçesinde, işçinin asıl işveren-alt işveren ilişkisinden her zaman haberdar olmayabileceği, kuralın işçiye bu ilişkiyi araştırma yükü getirdiği ve orantılılık ilkesine aykırı olduğu belirtilmektedir. Gerekçede yanlış tarafa yöneltilen davada HMK'daki taraf değişikliği imkânına da değinildiği aktarılmaktadır.
 
-İptal, asıl işvereni arabuluculuğa ve davaya dahil etme ihtiyacını ortadan kaldırmaz. Kanaatimizce alt işveren işçisi, ilişkinin varlığını biliyor ya da muvazaa iddiasında bulunacaksa başvuruyu baştan iki işverene karşı yapmalıdır. Muvazaa iddiasının sonucu işçinin baştan asıl işverenin işçisi sayılmasıdır; bu durumda işçi sayısı ve kıdem de asıl işveren yönünden değerlendirilir. Alt işveren işçisinin hakları [alt işveren yazısında](/yazilar/alt-isveren-iscisinin-haklari/) ayrıca işlenmiştir.
+İptal, asıl işvereni arabuluculuğa ve davaya dahil etme ihtiyacını ortadan kaldırmaz. Kanaatimizce alt işveren işçisi, ilişkinin varlığını biliyor ya da muvazaa iddiasında bulunacaksa başvuruyu baştan iki işverene karşı yapmalıdır. Alt işveren işçisinin hakları [alt işveren yazısında](/yazilar/alt-isveren-iscisinin-haklari/) ayrıca işlenmiştir.
 
 ## Feshin geçersizliğinin sonuçları
 
@@ -120,7 +120,7 @@ m. 21'in son fıkrası, tazminat ve boşta geçen süreye ilişkin hükümlerin 
 - Yargılama usulü: Basit yargılama usulü uygulanır (7036 m. 7/1); dava ivedilikle sonuçlandırılır (4857 m. 20/3).
 - Harç ve vekâlet ücreti: Feshin geçersizliği talebi tespit niteliğinde görüldüğünden vekâlet ücreti Avukatlık Asgari Ücret Tarifesine göre maktu olarak takdir edilir; Çalışma ve Toplum dergisinde yayımlanan bir Yargıtay kararında da bu kabul edilmiştir. Kanaatimizce aynı nitelik gereği harç da maktudur; tutarlar her yıl yeniden belirlendiğinden burada yazılmamıştır.
 - İspat: Geçerli sebebi işveren, farklı bir fesih sebebini ileri süren işçi kendi iddiasını ispat eder (4857 m. 20/2).
-- Geçici hukuki koruma: Kanun dava sırasında işe başlatmaya yönelik özel bir tedbir öngörmez; m. 21'in sonuçları kesinleşmiş karara bağlanmıştır.
+- Geçici hukuki koruma: Kanaatimizce kanun dava sırasında işe başlatmaya yönelik özel bir tedbir öngörmez; m. 21'in sonuçları kesinleşmiş karara bağlanmıştır.
 - Kanun yolu: Kanun yolu süresi kararın tebliğinden işler (7036 m. 7). İstinaf incelemesinde bölge adliye mahkemesi kesin olarak karar verir (4857 m. 20/3); fesih bildirimine itiraz davalarında verilen kararlar temyiz edilemez (7036 m. 8). İstinaf süresi ve dilekçe ayrıntısı [istinaf ve temyiz süreleri yazısındadır](/yazilar/hukuk-davalarinda-istinaf-ve-temyiz-sureleri/).
 
 ## Dilekçede ve dosyada dikkat edilecekler
@@ -139,7 +139,7 @@ Sık yapılan hatalar şunlardır:
 
 İşverenin muhtemel savunmaları da öngörülmelidir: işyerinde otuzdan az işçi bulunduğu, işçinin altı aylık kıdemi olmadığı, sözleşmenin belirli süreli olduğu, işçinin işveren vekili olduğu, sözleşmenin ikale ya da istifa ile sona erdiği ve arabuluculuk başvurusunun süresinden sonra yapıldığı. İstifa veya ikale savunmasında iradenin sakatlığını işçi ispat eder; ikalenin değerlendirilmesi [ikale yazısında](/yazilar/ikale-sozlesmesi-ile-is-sozlesmesinin-sona-ermesi/), imzalı ibranamenin geçerliliği [ibraname yazısında](/yazilar/ibraname-gecerlilik-sartlari/) ele alınmıştır.
 
-Gerçek bir dosyaya dayanmayan bir örnek: fesih bildirimi işçiye 3 Mart'ta tebliğ edilmiş olsun. Bir aylık süre 3 Nisan'da dolar. İşçi 28 Mart'ta başvurmuş, son tutanak 17 Nisan'da düzenlenmişse dava en geç 1 Mayıs'ta açılmalıdır. Kanaatimizce sürenin son gününe resmî tatil denk gelme ihtimali de hesaba katılarak dava son güne bırakılmamalıdır.
+Gerçek bir dosyaya dayanmayan bir örnek: fesih bildirimi işçiye 3 Mart'ta tebliğ edilmiş olsun. Bir aylık süre 3 Nisan'da dolar. İşçi 28 Mart'ta başvurmuş, son tutanak 15 Nisan'da düzenlenmişse dava en geç 29 Nisan'da açılmalıdır. Kanaatimizce sürenin son gününe resmî tatil denk gelme ihtimali de hesaba katılarak dava son güne bırakılmamalıdır.
 
 ## Kayseri'de uygulama
 
