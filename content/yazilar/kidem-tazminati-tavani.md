@@ -90,7 +90,7 @@ Tavan hükmü kısa süre önce doğrudan norm denetiminden geçmiştir. Ankara 
 
 Çoğunluk, tavanın sözleşme özgürlüğü ile toplu iş sözleşmesi hakkına bir sınırlama getirdiğini kabul etmiş, ancak sınırlamayı kanuni dayanağı olan, kıdem tazminatının sosyal amacı karşısında kanun koyucunun geniş takdir alanında kalan ve ölçülü bir düzenleme olarak değerlendirmiştir. Karşıoyda ise kuralın meşru amaca dayanmadığı, özel sektör işçisiyle üst düzey kamu görevlisi arasında bağ kurulamayacağı ve tavanın zaman içinde asgari ücrete oranla belirgin biçimde gerilediği ileri sürülmüştür.
 
-Aynı mahkemenin aynı fıkraya ilişkin önceki başvurusu ise esasa girilmeden, başvuru evrakındaki eksiklikler nedeniyle reddedilmişti (AYM, E.2025/65, K.2025/51). Bu iki karar birlikte değerlendirildiğinde, tavanın Anayasaya aykırılığı itirazı artık yeni bir gerekçe ileri sürülmedikçe dosyada etkili bir savunma aracı değildir. Anayasa Mahkemesinin ret kararından sonra on yıl geçmedikçe aynı kural hakkında yeniden itiraz yoluna başvurulamayacağı da (Anayasa m. 152/4) hesaba katılmalıdır.
+Aynı mahkemenin aynı fıkraya ilişkin önceki başvurusu ise esasa girilmeden, başvuru evrakındaki eksiklikler nedeniyle reddedilmişti (AYM, E.2025/65, K.2025/51). Bu iki karar birlikte değerlendirildiğinde, tavanın Anayasaya aykırılığı itirazı artık yeni bir gerekçe ileri sürülmedikçe dosyada etkili bir savunma aracı değildir. Anayasa Mahkemesinin işin esasına girerek verdiği ret kararının Resmî Gazetede yayımlanmasından sonra on yıl geçmedikçe aynı kanun hükmünün Anayasaya aykırılığı iddiasıyla tekrar başvuruda bulunulamayacağı da (Anayasa m. 152, son fıkra) hesaba katılmalıdır.
 
 ## Sözleşmeyle tavanın aşılması ve kamu işçileri: öğretideki tartışma
 
