@@ -97,7 +97,7 @@ Zarar görenin kusuru TBK m. 52/1 uyarınca indirim sebebidir; zarar gören zara
 
 Kaçınılmazlık, yani alınabilecek bütün önlemlere rağmen önlenemeyecek olay kavramı, 5510 m. 21/1'de SGK rücuu bakımından açıkça düzenlenmiştir: işverenin sorumluluğunun tespitinde kaçınılmazlık ilkesi dikkate alınır. Kanaatimizce bilirkişi raporunda kaçınılmazlık payının ayrıca gösterilmesi, hem tazminat davasında kusur dağılımı hem de SGK ödemelerinin mahsubu bakımından gereklidir.
 
-Kazaya işverenle birlikte başka kişiler de sebep olmuşsa, örneğin üçüncü kişinin aracıyla işyeri dışında meydana gelen bir kazada, TBK m. 61 uyarınca sorumlular zarar görene karşı müteselsilen sorumludur. Asıl işveren ve alt işveren ilişkisinde asıl işverenin de davalı gösterilmesi, kanaatimizce iki işverenin de işyerindeki iş sağlığı ve güvenliği organizasyonundaki rolü üzerinden değerlendirilmelidir; ayrıntı [alt işveren işçisinin hakları](/yazilar/alt-isveren-iscinin-haklari/) yazısındadır.
+Kazaya işverenle birlikte başka kişiler de sebep olmuşsa, örneğin üçüncü kişinin aracıyla işyeri dışında meydana gelen bir kazada, TBK m. 61 uyarınca sorumlular zarar görene karşı müteselsilen sorumludur. Asıl işveren ve alt işveren ilişkisinde asıl işverenin de davalı gösterilmesi, kanaatimizce iki işverenin de işyerindeki iş sağlığı ve güvenliği organizasyonundaki rolü üzerinden değerlendirilmelidir; ayrıntı [alt işveren işçisinin hakları](/yazilar/alt-isveren-iscisinin-haklari/) yazısındadır.
 
 ## Maddi ve manevi tazminat kalemleri
 
