@@ -94,7 +94,7 @@ Bu yolun niteliği tartışmalıdır. Öğretide itirazın, mirasçılar arasın
 | Amaç | Mirasçılık sıfatının ve payların doğru tespiti | Tereke veya tereke malının davacıya verilmesi |
 | Dayanak | TMK m. 598/3 | TMK m. 637–639 |
 | Süre | Kanunda süre yok | TMK m. 639'daki zamanaşımı süreleri |
-| Yetki | HMK m. 11/3: mirasçıların oturduğu yer de yetkili | HMK m. 11/1: son yerleşim yeri kesin yetkili |
+| Yetki | HMK m. 11/3: mirasçıların oturduğu yer de yetkili | HMK m. 11/1-a: son yerleşim yeri kesin yetkili; belirli tereke malı için m. 11/2'deki yer de yetkili |
 | Davalı | Belgede mirasçı görünen herkes | Malı elinde bulunduran kişi |
 
 Kanaatimizce belge iptali, malın geri alınmasını kendiliğinden sağlamaz. Malı başka bir mirasçı ya da üçüncü kişi elinde tutuyorsa, istihkak davası ayrıca açılmalı ve TMK m. 639'daki süreler iptal davasının süresizliğine güvenilerek kaçırılmamalıdır. Sıfat tartışması istihkak davası içinde de çözülebildiğinden, yalnız mal talebinin önemli olduğu dosyalarda doğrudan istihkak davasına gitmek değerlendirilmelidir.
