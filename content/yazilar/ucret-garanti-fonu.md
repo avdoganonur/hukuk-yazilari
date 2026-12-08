@@ -6,6 +6,7 @@ kisaca:
   - "İşçinin ödeme güçlüğünden önceki son bir yıl içinde aynı işyerinde çalışmış olması ve İşçi Alacak Belgesiyle şahsen başvurması gerekir."
   - "Fondan karşılanmayan ücret, kıdem ve ihbar alacakları işverenden ya da iflas masasından ayrıca istenir."
 tarih: 2026-12-01
+guncelleme: 2026-12-08
 alan: is-hukuku
 dayanak:
   - ad: "4447 sayılı İşsizlik Sigortası Kanunu m. ek 1"
@@ -130,4 +131,4 @@ Fon dosyasında sık yapılan hatalar şunlardır:
 
 İşveren veya iflas idaresi tarafında beklenecek savunmalar da öngörülebilir: ücretin elden ödendiği, alacak belgesindeki tutarın prime esas kazançla örtüşmediği, işçinin ödeme güçlüğünden önceki bir yıl içinde o işyerinde çalışmadığı, talep edilen dönemin fondan zaten karşılandığı ve masaya bildirilen alacağın iflasın açılmasından önceki bir yıl dışında tahakkuk ettiği için imtiyazsız olduğu. Her biri için cevap belgeyle verilmelidir: hizmet dökümü, banka kayıtları, Kurumun ödeme yazısı ve alacakların tahakkuk tarihlerini gösteren hesap tablosu.
 
-Gerçek bir dosyaya dayanmayan bir örnekte, işveren hakkında iflas kararı verilmiş, işçinin son beş aylık ücreti ödenmemiş olsun. İşçi, iflas idaresince onaylanan İşçi Alacak Belgesiyle Kuruma başvurarak iflas tarihinden önceki son üç aylık temel ücretini, kazanç üst sınırı içinde kalan kısmıyla fondan alabilir. Kalan iki aylık ücret, varsa sınırı aşan kısım ile iflas nedeniyle sona eren iş ilişkisinden doğan kıdem ve ihbar tazminatı masaya bildirilir. İflasın açılmasından önceki bir yıl içinde tahakkuk etmiş olmaları şartıyla bu alacaklar birinci sırada yer alır; fondan alınan üç aylık tutar ise masaya bildirilen alacaktan düşülür.
+Gerçek bir dosyaya dayanmayan bir örnekte, işveren hakkında iflas kararı verilmiş, işçinin son beş aylık ücreti ödenmemiş olsun. İşçi, iflas idaresince onaylanan İşçi Alacak Belgesiyle Kuruma başvurarak iflas tarihinden önceki son üç aylık temel ücretini, kazanç üst sınırı içinde kalan kısmıyla fondan alabilir. Kalan iki aylık ücret, varsa sınırı aşan kısım ile iflas nedeniyle sona eren iş ilişkisinden doğan kıdem ve ihbar tazminatı masaya bildirilir. Ücret alacakları iflasın açılmasından önceki bir yıl içinde tahakkuk etmiş olmaları şartıyla, iflas nedeniyle sona eren iş ilişkisinden doğan kıdem ve ihbar tazminatı ise bu süre şartı aranmaksızın birinci sırada yer alır; fondan alınan üç aylık tutar ise masaya bildirilen alacaktan düşülür.

@@ -38,7 +38,7 @@ dayanak:
   - ad: "4857 sayılı İş Kanunu m. 24"
     not: "İşçinin haklı nedenle derhal feshi; ücretin ödenmemesi ve zorlayıcı sebepler"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 436"
-    not: "İşverenin ödeme güçsüzlüğüne düşmesi; güvence istenmesi ve derhal fesih"
+    not: "İşverenin ödeme güçsüzlüğüne düşmesi; hakların uygun sürede güvenceye bağlanmaması hâlinde derhal fesih"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
 sss:
   - soru: "İflastan önce açılmış işçilik alacağı davası ticaret mahkemesine mi gönderilir?"
@@ -50,7 +50,7 @@ sss:
   - soru: "Alt işveren iflas ettiğinde asıl işverene karşı açılan dava da durur mu?"
     cevap: "Kanaatimizce hayır. m. 194 yalnız müflisin davacı veya davalı olduğu hukuk davalarını durdurur. Asıl işverene karşı 4857 m. 2/6'daki birlikte sorumluluğa dayanan talep, o işyeriyle ilgili alacaklar için iş mahkemesinde ayrıca yürütülebilir; aynı alacağın masadan ve asıl işverenden mükerrer tahsil edilmemesi için ödemeler dosyalara bildirilmelidir."
 ---
-İşveren iflas ettiğinde ya da konkordato mühleti aldığında işçi vekilinin önüne aynı anda birkaç soru gelir: alacak hangi sırada ödenecek, iş mahkemesindeki dava ne olacak, masaya ne zaman ve nasıl bildirilecek, iş sözleşmesi devam ediyor mu, asıl işverene gidilebilir mi. Kısa cevap şudur. İflasın açılmasından önceki bir yıl içinde tahakkuk etmiş işçi alacakları ile iflas nedeniyle sona eren iş ilişkisinden doğan kıdem ve ihbar tazminatları 2004 sayılı İcra ve İflas Kanunu (İİK) m. 206 uyarınca birinci sıradadır. Derdest dava m. 194 uyarınca durur ve iflas idaresine karşı devam eder. Konkordatoda bu alacaklar takip yasağının, oylamanın ve konkordatonun bağlayıcılığının dışında kalır.
+İşveren iflas ettiğinde ya da konkordato mühleti aldığında işçi vekilinin önüne aynı anda birkaç soru gelir: alacak hangi sırada ödenecek, iş mahkemesindeki dava ne olacak, masaya ne zaman ve nasıl bildirilecek, iş sözleşmesi devam ediyor mu, asıl işverene gidilebilir mi. Kısa cevap şudur. İflasın açılmasından önceki bir yıl içinde tahakkuk etmiş işçi alacakları ile iflas nedeniyle sona eren iş ilişkisinden doğan kıdem ve ihbar tazminatları 2004 sayılı İcra ve İflas Kanunu (İİK) m. 206 uyarınca birinci sıradadır. Derdest dava m. 194 uyarınca durur ve iflas idaresine karşı devam eder. Konkordatoda bu alacaklar için mühlet içinde haciz yoluyla takip yapılabilir; bu alacaklar oylamada çoğunluk hesabının ve konkordatonun bağlayıcılığının dışında kalır.
 
 Ücret Garanti Fonunun kapsamı ve başvuru usulü [Ücret Garanti Fonu yazısında](/yazilar/ucret-garanti-fonu/), konkordatonun genel işleyişi [konkordato yazısında](/yazilar/konkordato/) ele alınmıştır. Bu yazı işçi alacağının iflas ve konkordato içindeki akıbetine odaklanır.
 
@@ -63,7 +63,7 @@ m. 206 önce rehinli alacakları düzenler: rehinli alacaklılar rehinli malın 
 
 İkinci grupta bir yıllık sınır yoktur; sınır yalnız birinci grup içindir. Birinci grup ise "iş ilişkisine dayanan" alacak ifadesiyle geniş tutulmuştur. Kanaatimizce ücret, fazla çalışma, hafta tatili ve genel tatil ücreti bu ifadeye girer. Öğretide yıllık ücretli izin alacağının da birinci sıradaki imtiyazdan yararlanması gerektiği ayrıca savunulmaktadır. Bir yıl içinde tahakkuk etmemiş işçi alacakları ise imtiyazsızdır; öğretide bunların dördüncü sıraya kaydedileceği belirtilmektedir.
 
-Bir yıllık sürenin hesabında m. 206'nın son fıkrası uygulamada sık atlanır. Bu fıkraya göre birinci ve ikinci sıradaki alacaklar için öngörülen sürelerin hesabında iflastan önce mühlet dahil geçirilen konkordato süresi ve alacak hakkında açılmış davanın devam ettiği süre hesaba katılmaz. Yani işçi alacağı için dava açılmışsa, davanın devam ettiği süre düşülerek geriye gidilir. Dört yıl süren bir iş davasının konusu olan ücret alacağı, bu kural sayesinde iflastan beş yıl önce tahakkuk etmiş olsa bile birinci sırada kalabilir.
+Bir yıllık sürenin hesabında m. 206'nın son fıkrası uygulamada sık atlanır. Bu fıkraya göre birinci ve ikinci sıradaki alacaklar için öngörülen sürelerin hesabında, fıkrada sayılan diğer süreler yanında, iflastan önce mühlet dahil geçirilen konkordato süresi ve alacak hakkında açılmış davanın devam ettiği süre hesaba katılmaz. Yani işçi alacağı için dava açılmışsa, davanın devam ettiği süre düşülerek geriye gidilir. Dört yıl süren bir iş davasının konusu olan ücret alacağı, bu kural sayesinde iflastan beş yıl önce tahakkuk etmiş olsa bile birinci sırada kalabilir.
 
 Tahakkuk tarihi kanaatimizce her alacak kalemi için ayrı belirlenmelidir. Ücret, ödeme gününde; kıdem ve ihbar tazminatı ise kural olarak sözleşmenin sona erdiği tarihte muaccel olur. Bu nedenle masaya bildirimde alacakların tek bir toplam olarak değil, dönem ve kalem bazında gösterilmesi, hangi kısmın bir yıl içinde kaldığını tartışmasız hâle getirir.
 
@@ -108,7 +108,7 @@ Birinci sıradaki işçi alacağı konkordatonun dört aşamasında da ayrık tu
 
 Bir yıl dışında kalan işçi alacakları ise imtiyazsızdır. Kanaatimizce bunlar takip yasağına tabidir, oylamaya katılır ve projede öngörülen indirim ve vadeyle bağlıdır. m. 294, tasdik edilen proje aksine hüküm içermedikçe kesin mühlet tarihinden itibaren rehinle temin edilmemiş her türlü alacağa faiz işlemesinin duracağını da öngörür; lafız birinci sıradaki alacaklar için ayrık bir hüküm içermediğinden faiz hesabı yapılırken bu hüküm göz önünde tutulmalıdır.
 
-m. 294 takip yasağı öngörür; dava açılmasını yasaklayan bir hüküm içermez. Kanaatimizce işçi mühlet içinde de alacağının tespiti ve tahsili için iş mahkemesinde dava açabilir. Alacağı komiser tarafından itiraza uğrayan alacaklının tasdik kararının ilanından itibaren bir ay içinde dava açabileceği ise m. 308/b'de ayrıca düzenlenmiştir.
+m. 294 takip yasağı öngörür; dava açılmasını yasaklayan bir hüküm içermez. Kanaatimizce işçi mühlet içinde de alacağının tespiti ve tahsili için iş mahkemesinde dava açabilir. Alacağı itiraza uğrayan alacaklının tasdik kararının ilanından itibaren bir ay içinde dava açabileceği ise m. 308/b'de ayrıca düzenlenmiştir.
 
 ## İş sözleşmesinin akıbeti ve işçinin haklı fesih hakkı
 
@@ -120,7 +120,7 @@ Konkordatoda m. 296, borçlunun konkordato talebinin işletmenin devamı için �
 
 - 4857 m. 24/II-(e): Ücretin kanun hükümleri veya sözleşme şartlarına uygun olarak hesap edilmemesi veya ödenmemesi. Ödeme güçlüğüne düşen işverende en sık dayanılan sebep budur; ayrıntısı [haklı nedenle derhal fesih yazısında](/yazilar/iscinin-hakli-nedenle-derhal-feshi/) ve [ödenmeyen ücret yazısında](/yazilar/maasi-odenmeyen-iscinin-haklari/) işlenmiştir.
 - 4857 m. 24/III: İşyerinde bir haftadan fazla süreyle işin durmasını gerektiren zorlayıcı sebepler.
-- 6098 sayılı Türk Borçlar Kanunu m. 436: İşverenin ödeme güçsüzlüğüne düşmesi hâlinde işçi, sözleşmeden doğan haklarının korunması için uygun bir süre içinde güvence verilmesini isteyebilir; güvence verilmezse sözleşmeyi derhal feshedebilir.
+- 6098 sayılı Türk Borçlar Kanunu m. 436: İşverenin ödeme güçsüzlüğüne düşmesi hâlinde, işçinin sözleşmeden doğan hakları uygun bir süre içinde işveren tarafından güvenceye bağlanmazsa işçi sözleşmeyi derhal feshedebilir. Kanaatimizce bu süre, işverene yöneltilecek yazılı bir güvence talebiyle işletilmelidir.
 
 TBK m. 436 ücret henüz ödenmemiş olmasa da işletilebilir. Kanaatimizce bu hüküm, İş Kanununda karşılığı bulunmadığından 4857 kapsamındaki işçiler için de uygulanabilir ve ücretleri düzenli ödenen ancak işverenin konkordato veya iflas sürecine girdiği durumda işçiye kontrollü bir çıkış yolu sağlar. Güvence talebinin ve verilen sürenin yazılı ve tarihli olması, sonradan feshin haklılığını ispat bakımından belirleyicidir.
 
@@ -141,7 +141,7 @@ Bu yolun avantajı açıktır. m. 194 yalnız müflisin taraf olduğu davaları 
 - Harç: Öğretide aktarıldığına göre kayıt kabul davasında harcın maktu mu nispi mi olacağı tartışmalıdır; aktarılan Yargıtay uygulaması maktu harç yönündedir. Tutar dava tarihindeki tarifeye göre belirlenir.
 - İspat: Alacağın varlığını ve m. 206'daki sırayı ispat yükü kayıt isteyen işçidedir. Bordrolar, SGK hizmet dökümü, banka kayıtları ve fesih belgesi tahakkuk tarihlerini göstermek için dosyaya konulmalıdır.
 - Takip: Konkordato mühleti içinde birinci sıradaki işçi alacağı için yalnız haciz yoluyla takip yapılabilir (m. 294); iflas açıldıktan sonra ise alacak masaya bildirim yoluyla takip edilir.
-- Kanun yolu: Kayıt kabul davasında verilen karara karşı istinaf yolu açıktır; süre, karar tarihinde yürürlükteki hükme göre ayrıca kontrol edilmelidir.
+- Kanun yolu: Kayıt kabul davasında verilen karara karşı istinaf yoluna başvurulabilir; parasal sınır ve süre, karar tarihinde yürürlükteki hükümlere göre ayrıca kontrol edilmelidir.
 
 ## Dilekçede ve dosyada dikkat edilecekler
 
