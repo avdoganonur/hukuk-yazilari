@@ -39,7 +39,7 @@ Yazı, işçi ile işveren arasındaki ilişkiye odaklanır. İşçinin emeklili
 
 ## Kapsam, yaş sınırı ve katkı payı
 
-Ek m. 2, 6740 sayılı Kanunla eklenmiş ve 1.1.2017'de yürürlüğe girmiştir. Birinci fıkraya göre kırk beş yaşını doldurmamış Türk vatandaşı çalışanlar ile 5901 sayılı Türk Vatandaşlığı Kanunu m. 28 kapsamındakiler, 5510 sayılı Kanunun 4/1-(a) veya (c) bendi kapsamında çalışmaya başladıklarında ya da 506 sayılı Kanunun geçici 20. maddesindeki sandıklara iştirakçi olduklarında, işverenin düzenlediği bir emeklilik sözleşmesiyle emeklilik planına dahil edilir. 7351 sayılı Kanunla (2022) kırk beş yaş ve üzerindeki çalışanların talep ederek sisteme katılabilmesi kabul edilmiş, işverenin yalnızca otomatik katılım için uygun görülen şirketlerin planlarını kullanabileceği hükme bağlanmıştır.
+Ek m. 2, 6740 sayılı Kanunla eklenmiş ve 1.1.2017'de yürürlüğe girmiştir. Birinci fıkraya göre kırk beş yaşını doldurmamış Türk vatandaşı çalışanlar ile 5901 sayılı Türk Vatandaşlığı Kanunu m. 28 kapsamındakiler, 5510 sayılı Kanunun 4/1-(a) veya (c) bendi kapsamında çalışmaya başladıklarında ya da 506 sayılı Kanunun geçici 20. maddesindeki sandıklara iştirakçi olduklarında, işverenin düzenlediği bir emeklilik sözleşmesiyle emeklilik planına dahil edilir. 7351 sayılı Kanunla (2022) kırk beş yaşını doldurmuş çalışanların talep etmeleri hâlinde plana dahil edilebilmesi kabul edilmiştir. İşveren, çalışanını ancak otomatik katılım için Kurumca uygun görülen şirketlerden birinin sunacağı emeklilik planına dahil edebilir.
 
 Uygulama ayrıntıları, 2017/9721 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Çalışanların İşverenleri Aracılığıyla Otomatik Olarak Emeklilik Planına Dahil Edilmesine İlişkin Usul ve Esaslar Hakkında Yönetmelikte (RG 02.01.2017, 29936) yer alır. Uygulamada bu metin zaman zaman farklı adlarla anılsa da resmî adı budur. Yönetmelik m. 6 özel sektör işverenlerini çalışan sayısına göre kademeli olarak kapsama almış, son kademe olan beş ila dokuz çalışanlı işverenler için 1.1.2019'u en geç tarih olarak belirlemiştir. Çalışan sayısı bütün işyerlerindeki çalışanlar toplanarak bulunur; kapsama girdikten sonra sayının düşmesi yükümlülüğü ortadan kaldırmaz. Kırk beş yaş, dahil olma yükümlülüğünün doğduğu takvim yılının ilk günü esas alınarak hesaplanır ve iş mevzuatına göre çalışan on sekiz yaşından küçükler de kapsama girer (m. 8/A).
 
@@ -55,7 +55,7 @@ Katkı payı, 5510 m. 80'e göre belirlenen prime esas kazancın yüzde üçüd�
 - Hatalı tahsilatı önleyecek tedbirleri almak; kendi hatasından doğan kayıpları karşılamak (BES Yönetmeliği m. 22/F).
 - Şirket seçimi karşılığında komisyon dahil hiçbir mali menfaat talep etmemek ve kabul etmemek (BES Yönetmeliği m. 22/C).
 
-Sorumluluğun dayanağı ek m. 2/2'dir. Katkı payını zamanında aktarmayan ya da geç aktaran işveren, çalışanın birikiminde oluşan parasal kayıptan sorumludur. Hüküm kusur aramaz; kanaatimizce yalnızca işverenin dışındaki bir sistem arızasından doğan gecikme bu sorumluluğun dışında kalır. BES Yönetmeliği m. 22/F de Hazine veya bordro sisteminden kaynaklanan kesintilerde işverenin sorumlu olmayacağını belirtir.
+Sorumluluğun dayanağı ek m. 2/2'dir. Katkı payını zamanında aktarmayan ya da geç aktaran işveren, çalışanın birikiminde oluşan parasal kayıptan sorumludur. Hüküm kusur aramaz; kanaatimizce yalnızca işverenin dışındaki bir sistem arızasından doğan gecikme bu sorumluluğun dışında kalır. BES Yönetmeliği m. 22/F de bilişim sistemlerinin geçici olarak çalışmaması nedeniyle katkı payının zamanında aktarılamadığı hâllerde, belirli koşullarla işverene sorumluluk yüklenemeyeceğini öngörür.
 
 Kesilip aktarılmayan ya da geç aktarılan katkı paylarının takibini ve tahsilini Emeklilik Gözetim Merkezi yürütür; tahsil edilen tutar çalışanın hesabına aktarılır (BES Yönetmeliği m. 22/Ç). Bu takip işçinin kendi talep hakkını ortadan kaldırmaz, ama dosyada mükerrer tahsil savunmasının kaynağı olabilir. Çalışanın katkı payları ayrıca İcra ve İflas Kanunu uyarınca imtiyazlı işçi alacağı sayılır (ek m. 2).
 
@@ -73,9 +73,9 @@ Ek m. 2 kapsamında ödenen katkı paylarına ek m. 1'deki esaslara göre devlet
 
 Son yıllardaki değişiklikler şunlardır:
 
-- 7566 sayılı Kanunun 19. maddesiyle (4.12.2025) ek m. 1 değiştirilmiş ve Cumhurbaşkanına devlet katkısı oranını yüzde ellisine kadar artırma, sıfıra kadar indirme yetkisi tanınmıştır.
+- 7566 sayılı Kanunun 19. maddesiyle (kabul 4.12.2025, RG 19.12.2025, 33112) ek m. 1 değiştirilmiş ve Cumhurbaşkanına devlet katkısı oranını yüzde ellisine kadar artırma, sıfıra kadar indirme yetkisi tanınmıştır.
 - 10811 sayılı Cumhurbaşkanı Kararıyla (RG 07.01.2026, 33130) devlet katkısı oranı 1.1.2026'dan itibaren yüzde otuzdan yüzde yirmiye indirilmiş, otomatik katılımda caymayan çalışana verilen ilave devlet katkısı tutarı da düşürülmüştür.
-- Tamamlayıcı emeklilik sistemi (TES), otomatik katılımın işveren katkılı ikinci basamak bir sisteme dönüştürülmesi olarak orta vadeli programlarda yer almış, Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumunca bir model hazırlandığı açıklanmıştır. Bu yazının tarihi itibarıyla kanunlaşmış bir düzenleme bulunmamaktadır.
+- Otomatik katılımın işveren katkılı tamamlayıcı emeklilik sistemine (TES) dönüştürülmesi bir süredir gündemdedir; ancak bu yazının tarihi itibarıyla kanunlaşmış bir düzenleme bulunmamaktadır.
 
 Devlet katkısı işverenin borcu değildir. Kanaatimizce katkı payının geç aktarılması yüzünden devlet katkısında bir kayıp doğmuşsa, bu da ek m. 2/2'deki parasal kaybın içinde değerlendirilmeli ve hesaplamaya bilirkişi aracılığıyla katılmalıdır. Otomatik katılımın anayasaya uygunluğu da tartışılmıştır: Anayasa Mahkemesi E. 2016/179, K. 2017/176, 28.12.2017 tarihli kararla (RG 08.02.2018, 30326) ek m. 2'nin bazı cümlelerine yönelik iptal talebini reddetmiş, bir kısmı için de sonradan yapılan değişiklik nedeniyle karar verilmesine yer olmadığına hükmetmiştir.
 

@@ -7,6 +7,7 @@ kisaca:
   - "Belgenin geçersizliği her zaman ileri sürülebilir; eksik ya da yanlış mirasçı gösterilmişse iptali istenebilir."
   - "Belgeyi kullanarak tereke işlerine karışan mirasçı artık mirası reddedemez."
 tarih: 2026-10-17
+guncelleme: 2026-12-08
 alan: miras-hukuku
 dayanak:
   - ad: "4721 sayılı Türk Medeni Kanunu m. 598"
@@ -82,7 +83,7 @@ Hatalar çoğu zaman ölüm tarihlerinin sırasından kaynaklanır. Mirasbıraka
 
 Noterin verdiği belgeye karşı menfaati zedelenenler sulh hukuk mahkemesine itiraz edebilir. Mahkeme, itiraz üzerine verdiği kararın bir örneğini ilgili notere ve Türkiye Noterler Birliğine bildirir (Noterlik Kanunu m. 71/C).
 
-Belgenin verilmiş olması, ölüme bağlı bir tasarrufun, örneğin bir vasiyetnamenin iptali için dava açma hakkını da ortadan kaldırmaz (m. 598/3).
+Belgenin verilmiş olması, ölüme bağlı bir tasarrufun, örneğin bir vasiyetnamenin iptali için dava açma hakkını da ortadan kaldırmaz (m. 598/4).
 
 ## Belgeyi kullanırken dikkat edilecekler
 
