@@ -71,3 +71,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - asgari-ucret-ve-asgari-ucretin-altinda-odeme (07.12)
 - emeklinin-yeniden-calismasi-ve-kidem-tazminati (07.12)
 - genel-islem-kosullarinin-denetimi (07.12)
+- yol-yemek-ve-servis-yardimlari (08.12)
+- bes-otomatik-katilim-ve-isverenin-yukumlulukleri (08.12)
+- iflas-ve-konkordatoda-isci-alacaklari (08.12)
+- iscinin-sir-saklama-yukumlulugu-ve-gizlilik-sozlesmesi (08.12)
+- mirascilik-belgesinin-iptali-davasi (08.12)
