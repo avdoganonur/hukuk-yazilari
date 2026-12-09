@@ -76,3 +76,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - iflas-ve-konkordatoda-isci-alacaklari (08.12)
 - iscinin-sir-saklama-yukumlulugu-ve-gizlilik-sozlesmesi (08.12)
 - mirascilik-belgesinin-iptali-davasi (08.12)
+- isveren-lojmani-ve-is-sozlesmesinin-sona-ermesi (09.12)
+- ozel-okul-ogretmeninin-haklari (09.12)
+- elektrik-kesintisi-ve-gerilim-dalgalanmasi-nedeniyle-zararin-tazmini (09.12)
+- iscinin-sosyal-medya-paylasimi-nedeniyle-fesih (09.12)
+- is-kazasinda-kusur-raporu-ve-bilirkisi-incelemesi (09.12)
