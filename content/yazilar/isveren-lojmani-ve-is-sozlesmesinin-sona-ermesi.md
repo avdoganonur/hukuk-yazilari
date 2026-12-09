@@ -4,7 +4,7 @@ aciklama: "İşçiye tahsis edilen konutun hukuki niteliği, TBK m. 443 geri ver
 kisaca:
   - "İş sözleşmesine bağlı tahsis edilen lojman, sözleşme sona erince TBK m. 443 uyarınca geri verilmesi gereken şeylerdendir."
   - "Bağımsız bir kira sözleşmesiyle verilen konutta ise konut kirasının koruyucu hükümleri uygulanır; iş ilişkisinin bitmesi tek başına tahliye sebebi değildir."
-  - "Görevli mahkeme tartışmalıdır; iş sözleşmesine dayanan tahsiste iş mahkemesi, ayrı kira ilişkisinde sulh hukuk mahkemesi görevli sayılır."
+  - "Görevli mahkeme tartışmalıdır; öğretide savunulan bir görüşe göre iş sözleşmesine dayanan tahsiste iş mahkemesi, ayrı kira ilişkisinde sulh hukuk mahkemesi görevlidir."
 tarih: 2026-12-09
 alan: is-hukuku
 dayanak:
@@ -60,7 +60,7 @@ sss:
   - soru: "İşveren, sözleşme bittikten sonra lojmanın kilidini değiştirerek işçiyi çıkarabilir mi?"
     cevap: "Hayır. Tahliye borcunun varlığı, işverene konutu kendi eliyle boşaltma yetkisi vermez; işçinin fiilî hâkimiyetine kendiliğinden son verilmesi zilyetliğin korunması davalarına konu olabilir. Doğru yol yazılı ihtar, gerekirse tahliye davası ve ilamın icrasıdır."
   - soru: "Lojmanın değeri kıdem tazminatı hesabına girer mi?"
-    cevap: "1475 m. 14, kıdem tazminatı hesabında ücrete ek olarak sağlanan para ve para ile ölçülebilen, sözleşme ve kanundan doğan menfaatlerin de göz önünde tutulmasını ister. İş sözleşmesine bağlı olarak ücretsiz veya düşük bedelle verilen konutun kullanım değeri bu kapsamda değerlendirilebilir. Ayrı kira sözleşmesiyle emsal bedel ödenerek kullanılan konutta ise işçiye sağlanmış bir menfaat bulunmaz."
+    cevap: "1475 m. 14, kıdem tazminatı hesabında ücrete ek olarak sağlanan para ve para ile ölçülebilen, sözleşme ve kanundan doğan menfaatlerin de göz önünde tutulmasını ister. İş sözleşmesine bağlı olarak ücretsiz veya düşük bedelle verilen konutun kullanım değeri bu kapsamda değerlendirilebilir. Ayrı kira sözleşmesiyle emsal bedel ödenerek kullanılan konutta ise kanaatimizce işçiye sağlanmış bir menfaat bulunmaz."
 ---
 İşverenin işçiye konut sağlaması özellikle maden, enerji, tarım işletmeleri, site ve okul gibi işyerlerinde, şantiyelerde ve kapıcılık, bekçilik, ev hizmetleri gibi işlerde yaygındır. Uyuşmazlık çoğunlukla iş sözleşmesi sona erdikten sonra doğar. İşveren konutun boşaltılmasını, işçi ise önce alacaklarının ödenmesini ister. Kısa cevap şudur: iş sözleşmesine bağlı olarak verilen konut, 6098 sayılı Türk Borçlar Kanunu (TBK) m. 443 uyarınca sözleşme sona erince geri verilmesi gereken şeylerdendir. Konut ayrı ve bağımsız bir kira sözleşmesiyle verilmişse tablo değişir; bu durumda konut kirasının koruyucu hükümleri devreye girer.
 
@@ -87,7 +87,7 @@ Bedelin ücretten kesilmesi kendiliğinden kira ilişkisi kurmaz. Buna karşıl�
 
 Ayrı kira sözleşmesiyle, emsal bedel ödenerek kullanılan konutta ise işçiye sağlanmış bir menfaat yoktur; bu durumda konutun tazminat hesabına katılması kanaatimizce savunulamaz. Giydirilmiş ücretin nasıl bulunacağı, hangi kalemlerin süreklilik ölçütüyle hesaba katılacağı ve tavan kuralı [kıdem tazminatına esas ücret yazısında](/yazilar/kidem-tazminati-hangi-ucret-uzerinden-hesaplanir/) ayrıntılı ele alınmıştır.
 
-Konut, sözleşme devam ederken iş sözleşmesinin bir unsuru olduğundan işverenin onu tek taraflı geri alması da bir hukuki sorundur. 4857 sayılı İş Kanunu m. 22 uyarınca çalışma koşullarında esaslı değişiklik işçiye yazılı bildirilir ve işçi altı iş günü içinde yazılı olarak kabul etmezse işçiyi bağlamaz. Bu sürecin ayrıntısı [esaslı değişiklik yazısındadır](/yazilar/calisma-kosullarinda-esasli-degisiklik/). Kanuni grev ve lokavt sırasında ise 6356 sayılı Kanun m. 69 özel bir kural koyar: işveren, işverence sağlanan konutlarda oturan grevci veya lokavta uğrayan işçilerden konutu boşaltmalarını isteyemez; bu süre için onarım, su, gaz, aydınlatma, ısıtma giderleri ile rayiç kirayı isteyebilir.
+Konut, sözleşme devam ederken iş sözleşmesinin bir unsuru olduğundan işverenin onu tek taraflı geri alması da bir hukuki sorundur. 4857 sayılı İş Kanunu m. 22 uyarınca çalışma koşullarında esaslı değişiklik işçiye yazılı bildirilir ve işçi altı iş günü içinde yazılı olarak kabul etmezse işçiyi bağlamaz. Bu sürecin ayrıntısı [esaslı değişiklik yazısındadır](/yazilar/calisma-kosullarinda-esasli-degisiklik/). Kanuni grev ve lokavt sırasında ise 6356 sayılı Kanun m. 69 özel bir kural koyar: işveren, kanuni grev veya lokavt süresince greve katılan veya lokavta uğrayan işçilerin oturdukları ve kendisi tarafından sağlanmış konutlardan çıkmalarını isteyemez; bu süre için konutların onarımı, su, gaz, aydınlatma ve ısıtma giderleri ile rayiç kirayı talep edebilir.
 
 ## İş sözleşmesi sona erince geri verme borcu
 
@@ -103,11 +103,11 @@ Ayrı kira sözleşmesi kurulmuşsa durum farklıdır. Belirli süreli konut kir
 
 ## Görevli mahkeme ve tahliye yolu
 
-Görev konusu tartışmalıdır. 7036 sayılı İş Mahkemeleri Kanunu m. 5/1-a, iş mahkemelerini işçi ile işveren veya işveren vekili arasında iş ilişkisi nedeniyle sözleşmeden veya kanundan doğan her türlü hukuk uyuşmazlığında görevli kılar. 6100 sayılı Hukuk Muhakemeleri Kanunu (HMK) m. 4/1-a ise, ilamsız tahliyeye ilişkin hükümler ayrık olmak üzere, kira ilişkisinden kaynaklanan bütün davaları sulh hukuk mahkemesine verir.
+Görev konusu tartışmalıdır. 7036 sayılı İş Mahkemeleri Kanunu m. 5/1-a, iş mahkemelerini 4857 sayılı Kanuna veya TBK'daki hizmet sözleşmelerine tabi işçiler ile işveren veya işveren vekilleri arasında, iş ilişkisi nedeniyle sözleşmeden veya kanundan doğan her türlü hukuk uyuşmazlığında görevli kılar. 6100 sayılı Hukuk Muhakemeleri Kanunu (HMK) m. 4/1-a ise, ilamsız tahliyeye ilişkin hükümler ayrık olmak üzere, kira ilişkisinden kaynaklanan bütün davaları sulh hukuk mahkemesine verir.
 
 Öğretide savunulan bir görüşe göre belirleyici olan, konutun hangi ilişkiye dayanılarak verildiğidir. Taraflar arasında iş ilişkisinin yanında ayrı bir kira ilişkisi varsa ve uyuşmazlık kira sözleşmesinden doğuyorsa iş mahkemesi görevli değildir. Konut iş ilişkisinin gereği olarak, iş sözleşmesine dayanılarak tahsis edilmişse iş mahkemesi görevlidir.
 
-Mutlay ve Işık (AÜHFD 2019) bu görüşü savunmakta ve işçinin iş sözleşmesiyle tanınan hakka dayalı olarak tahsis edilen lojmana müdahalenin önlenmesi istemli davasını iş mahkemesinde görülecek sayan bir Hukuk Genel Kurulu kararını aktarmaktadır. Aynı çalışmada, bu tür davalarda sulh hukuk mahkemesinin görevli olması gerektiği yönündeki karşı görüşe de yer verilmektedir.
+Mutlay ve Işık (AÜHFD 2019) bu görüşü savunmakta ve iş akdine dayanılarak işçiye tahsis edilen lojmana ilişkin el atmanın önlenmesi davasını iş mahkemesinde görülecek sayan bir Hukuk Genel Kurulu kararını aktarmaktadır. Aynı çalışmada, bu tür davalarda sulh hukuk mahkemesinin görevli olması gerektiği yönündeki karşı görüşe de yer verilmektedir.
 
 Kanaatimizce iş sözleşmesine dayanan tahsiste tahliye talebi TBK m. 443'teki geri verme borcunun ifasına yöneliktir. Bu nedenle 7036 m. 5/1-a kapsamında iş mahkemesinde görülmelidir. Ayrı bir kira sözleşmesinin bulunduğu hâllerde ise sulh hukuk mahkemesi görevlidir. Sınırda kalan dosyalarda nitelendirme mahkemeye aittir ve görevsizlik riski her iki yolda da vardır.
 
@@ -136,7 +136,7 @@ Konut sözleşme devam ederken geri alınmış veya kullanımı fiilen engellenm
 
 ## Usul
 
-- Görev: İş sözleşmesine dayanan tahsiste kanaatimizce iş mahkemesi (7036 m. 5/1-a); ayrı kira sözleşmesinde sulh hukuk mahkemesi (HMK m. 4/1-a). Konu tartışmalıdır. İş mahkemesi bulunmayan yerde dava, iş mahkemesi sıfatıyla asliye hukuk mahkemesinde görülür.
+- Görev: İş sözleşmesine dayanan tahsiste kanaatimizce iş mahkemesi (7036 m. 5/1-a); ayrı kira sözleşmesinde sulh hukuk mahkemesi (HMK m. 4/1-a). Konu tartışmalıdır. İş mahkemesi kurulmamış yerde dava, 7036 m. 2/3 uyarınca asliye hukuk mahkemesinde bu Kanundaki usule göre görülür.
 - Yetki: İş mahkemesinde dava, davalının dava tarihindeki yerleşim yeri veya işin ya da işlemin yapıldığı yer mahkemesinde açılabilir (7036 m. 6).
 - Dava şartı: Ayrı kira sözleşmesinde kira ilişkisinden kaynaklanan uyuşmazlıklarda, ilamsız icra yoluyla tahliye dışında, arabulucuya başvuru dava şartıdır (6325 m. 18/B). İş sözleşmesine bağlı lojmanda 7036 m. 3/1 alacak, tazminat ve işe iade davalarını sayar. Aynen geri verme taleplerinde arabuluculuğun dava şartı olmadığı öğretide savunulmaktadır (Özer, DEÜHFD 2024). Kullanım bedeli ve ecrimisil birer para alacağı olduğundan kanaatimizce bu talepler için önce arabulucuya başvurulmalıdır. Ayrıntı [zorunlu arabuluculuk yazısındadır](/yazilar/iscilik-alacaklarinda-zorunlu-arabuluculuk/).
 - Görevsizlik: Görevsizlik kararı verilirse, dosyanın görevli mahkemeye gönderilmesi HMK m. 20 uyarınca iki hafta içinde istenmelidir; aksi hâlde dava açılmamış sayılır. Süre, kararın kesinleşme biçimine göre kesinleşme ya da tebliğ tarihinden başlar.
