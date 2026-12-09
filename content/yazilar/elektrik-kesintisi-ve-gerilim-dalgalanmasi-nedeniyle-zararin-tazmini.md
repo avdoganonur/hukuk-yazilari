@@ -121,7 +121,7 @@ Dayanak seçiminin üç pratik sonucu vardır. Sözleşmesel dayanakta TBK m. 11
 
 ## Dilekçede ve dosyada dikkat edilecekler
 
-Talep sonucunda zarar kalemleri ayrı ayrı gösterilmelidir: yanan her cihaz için onarım bedeli veya rayiç bedel, bozulan ürün, varsa işyerindeki kâr kaybı ve faiz başlangıcı. Faiz için temerrüt tarihi olarak başvurunun reddi veya cevapsız kaldığı sürenin sonu, haksız fiil dayanağında ise zarar tarihi gösterilebilir. 7589 sayılı Kanunla HMK m. 107 kaldırıldığından yeni davalarda belirsiz alacak yolu kullanılamaz; dava değeri delil tespiti ve servis raporlarıyla önceden olabildiğince belirlenmeli, gerekirse HMK m. 109/4'teki bir defaya mahsus artırım imkânı gözetilmelidir.
+Talep sonucunda zarar kalemleri ayrı ayrı gösterilmelidir: yanan her cihaz için onarım bedeli veya rayiç bedel, bozulan ürün, varsa işyerindeki kâr kaybı. Her kalem için faizin başlangıç tarihi ve dayanağı ayrıca belirtilmelidir. 7589 sayılı Kanunla HMK m. 107 kaldırıldığından yeni davalarda belirsiz alacak yolu kullanılamaz; dava değeri delil tespiti ve servis raporlarıyla önceden olabildiğince belirlenmeli, gerekirse HMK m. 109/4'teki bir defaya mahsus artırım imkânı gözetilmelidir.
 
 Dosyaya konulması gereken belgeler:
 
