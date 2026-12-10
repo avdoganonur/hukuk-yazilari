@@ -81,3 +81,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - elektrik-kesintisi-ve-gerilim-dalgalanmasi-nedeniyle-zararin-tazmini (09.12)
 - iscinin-sosyal-medya-paylasimi-nedeniyle-fesih (09.12)
 - is-kazasinda-kusur-raporu-ve-bilirkisi-incelemesi (09.12)
+- iscinin-ikinci-bir-iste-calismasi (10.12)
+- amme-alacaginin-tecil-ve-taksitlendirilmesi (10.12)
+- is-iliskisinin-varliginin-tespiti-ve-bagimlilik-unsuru (10.12)
+- yurt-disinda-calistirilan-iscinin-haklari (10.12)
+- iscinin-baska-isyerine-veya-sehre-nakli (10.12)
