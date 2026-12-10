@@ -4,7 +4,7 @@ aciklama: "İş sözleşmesindeki nakil kaydının geçerliliği ve sınırları
 kisaca:
   - "Sözleşmedeki nakil kaydı uygulamada geçerli sayılır; ancak dürüstlük kuralına uygun ve işçinin durumunu ağırlaştırmadan kullanılmalıdır."
   - "Nakil kaydı yoksa başka ile nakil kural olarak esaslı değişikliktir; işçinin yazılı kabulü olmadan işçiyi bağlamaz."
-  - "Başka bir şirkete sürekli geçiş işveren değişikliğidir ve işçinin yazılı rızasını gerektirir; kıdem başlangıcı korunur."
+  - "Başka bir şirkete sürekli geçiş işveren değişikliğidir; işyeri devri dışında işçinin yazılı rızasını gerektirir ve rızayla yapılan devirde kıdem başlangıcı korunur."
 tarih: 2026-12-10
 alan: is-hukuku
 dayanak:
@@ -19,6 +19,8 @@ dayanak:
     not: "Derhal fesih hakkını kullanma süresi"
   - ad: "4857 sayılı İş Kanunu m. 20"
     not: "Feshe itiraz, arabulucuya başvuru süresi, ispat yükü"
+  - ad: "4857 sayılı İş Kanunu m. 6"
+    not: "İşyerinin veya işyeri bölümünün devri"
   - ad: "4857 sayılı İş Kanunu m. 7"
     not: "Holding veya şirketler topluluğu içinde geçici iş ilişkisi"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 399"
@@ -47,7 +49,7 @@ sss:
   - soru: "Nakil nedeniyle feshedilen işçi işe iade davası açabilir mi?"
     cevap: "İş güvencesi kapsamındaki işçi, naklin reddi üzerine işverence yapılan feshe karşı fesih bildiriminin tebliğinden itibaren bir ay içinde arabulucuya başvurarak işe iade yoluna gidebilir (4857 m. 20/1). İşveren m. 22 uyarınca feshin geçerli nedene dayandığını ispatlamak zorundadır. İşçi naklin hukuka aykırı olduğunu düşünüp kendisi haklı nedenle feshetmişse işe iade yolu kapanır; talep kıdem tazminatı ve diğer alacaklarla sınırlı kalır."
 ---
-İşçinin çalıştığı yerin değiştirilmesi, uygulamada çalışma koşullarına ilişkin uyuşmazlıkların en sık görülen türlerinden biridir: başka bir şubeye, başka bir ile ya da aynı grubun başka bir şirketine gönderilen işçi bu işleme uymak zorunda mıdır, uymazsa sonuç nedir? Kısa cevap şudur: sözleşmede geçerli bir nakil kaydı varsa işveren yer değişikliğini yönetim hakkı kapsamında yapabilir, ancak bu yetki dürüstlük kuralıyla sınırlıdır. Kayıt yoksa ve değişiklik esaslı nitelikteyse 4857 sayılı İş Kanunu m. 22'deki yazılı bildirim ve kabul usulü işler. Başka bir tüzel kişiliğe sürekli geçiş ise artık bir yer değişikliği değil, işveren değişikliğidir ve 6098 sayılı Türk Borçlar Kanunu (TBK) m. 429'a tabidir.
+İşçinin çalıştığı yerin değiştirilmesi, uygulamada çalışma koşullarına ilişkin uyuşmazlıkların en sık görülen türlerinden biridir: başka bir şubeye, başka bir ile ya da aynı grubun başka bir şirketine gönderilen işçi bu işleme uymak zorunda mıdır, uymazsa sonuç nedir? Kısa cevap şudur: sözleşmede geçerli bir nakil kaydı varsa işveren yer değişikliğini yönetim hakkı kapsamında yapabilir, ancak bu yetki dürüstlük kuralıyla sınırlıdır. Kayıt yoksa ve değişiklik esaslı nitelikteyse 4857 sayılı İş Kanunu m. 22'deki yazılı bildirim ve kabul usulü işler. Başka bir tüzel kişiliğe sürekli geçiş ise artık bir yer değişikliği değil, işveren değişikliğidir ve işyeri devri hâli dışında 6098 sayılı Türk Borçlar Kanunu (TBK) m. 429'a tabidir.
 
 Bu yazı nakil sorununun kendine özgü yönlerine odaklanır. Esaslı değişikliğin genel usulü [çalışma koşullarında esaslı değişiklik yazısında](/yazilar/calisma-kosullarinda-esasli-degisiklik/), yönetim hakkının genel sınırları [işverenin talimat hakkı yazısında](/yazilar/isverenin-talimat-hakki-ve-sinirlari/), devamsızlık feshinin şartları [devamsızlık yazısında](/yazilar/devamsizlik-nedeniyle-isten-cikarma/), işçinin haklı fesih hâlleri [işçinin haklı nedenle derhal feshi yazısında](/yazilar/iscinin-hakli-nedenle-derhal-feshi/) ve işyeri devrinin sonuçları [işyeri devri yazısında](/yazilar/isyeri-devrinde-iscinin-haklari/) ayrıca işlenmiştir.
 
@@ -65,7 +67,7 @@ Kaydın genel işlem koşulu niteliği ayrıca tartışılmaktadır. Tip sözle�
 
 Geçerli bir kayıt, işverene sınırsız bir nakil yetkisi vermez. 4721 sayılı Türk Medeni Kanunu (TMK) m. 2'ye göre herkes, haklarını kullanırken ve borçlarını yerine getirirken dürüstlük kurallarına uymak zorundadır; bir hakkın açıkça kötüye kullanılmasını hukuk düzeni korumaz. TBK m. 399'un "dürüstlük kurallarının gerektirdiği ölçüde" ibaresi aynı ilkeyi iş ilişkisine taşır. Öğretide bu denetime "kullanım" ya da "hakkaniyet" denetimi denmektedir: kayıt geçerli olsa bile, somut nakil işleminin bu kayda dayanılarak dürüstlük kuralına uygun yapılıp yapılmadığı ayrıca incelenir.
 
-Akademik çalışmalarda aktarılan Yargıtay uygulamasından şu sınırlar çıkmaktadır:
+Öğretide aktarılan Yargıtay kararlarından şu sınırlar çıkmaktadır:
 
 - Nakil kaydı işin niteliğinde, ücrette, çalışma süresinde veya diğer çalışma koşullarında değişikliğe yol açamaz; açarsa değişiklik esaslı kabul edilir.
 - Görevlendirme nesnel bir nedene dayanmalıdır; nakil yetkisi bulunsa bile keyfî kullanılamaz.
@@ -92,7 +94,7 @@ Birincisi, işverenin nakil teklifinin samimi olması gerekir. Çalışma ve Top
 
 Naklin hukuka aykırı olduğu durumlarda işçinin önünde başlıca üç yol vardır.
 
-1. Eski koşullarla çalışmaya devam etmek: Esaslı değişikliği kabul etmeyen işçi, eski işyerinde iş görmeye hazır olduğunu bildirerek sözleşmenin eski koşullarla sürdürülmesini isteyebilir. İşveren bu durumda değişiklikten vazgeçebilir ya da m. 22/2 uyarınca geçerli nedene dayanıp bildirim süresine uyarak sözleşmeyi feshedebilir. Bu bir işveren feshidir; kıdem ve ihbar tazminatı doğar, iş güvencesi kapsamındaki işçi işe iade yoluna gidebilir.
+1. Eski koşullarla çalışmaya devam etmek: Esaslı değişikliği kabul etmeyen işçi, eski işyerinde iş görmeye hazır olduğunu bildirerek sözleşmenin eski koşullarla sürdürülmesini isteyebilir. İşveren bu durumda değişiklikten vazgeçebilir ya da m. 22/1 uyarınca geçerli nedene dayanıp bildirim süresine uyarak sözleşmeyi feshedebilir. Bu bir işveren feshidir; şartları varsa kıdem ve ihbar tazminatı doğar, iş güvencesi kapsamındaki işçi işe iade yoluna gidebilir.
 2. Haklı nedenle derhal fesih: İşveren nakli fiilen dayatıyorsa işçi m. 24/II hükümlerine dayanabilir; (f) alt bendi, işverenin "çalışma şartları"nı uygulamaması hâlini de içerir. Öğretide esaslı değişikliğin işçiye dayatılması hâlinde işçinin m. 24/II uyarınca haklı fesih yapabileceği belirtilmektedir. Haklı fesihte bildirim süresi gerekmez, ihbar tazminatı doğmaz, en az bir yıllık kıdemi olan işçi kıdem tazminatına hak kazanır (1475 m. 14).
 3. İş görme borcunu yerine getirmeye hazır olduğunu bildirip feshi beklemek: İşveren işçiyi eski işyerinde çalıştırmaz ve kapıdan çevirirse, bu davranışın işverence yapılmış bir fesih olarak değerlendirilmesi savunulabilir.
 
@@ -104,13 +106,13 @@ Haklı fesih yolu işe iade imkânını ortadan kaldırdığından, iş güvence
 
 İşveren çoğu zaman nakil yerine gitmeyen işçinin sözleşmesini devamsızlık gerekçesiyle feshetmektedir. 4857 m. 25/II-(g) uyarınca işçinin işverenden izin almaksızın veya haklı bir sebebe dayanmaksızın ardı ardına iki iş günü veya bir ay içinde iki defa herhangi bir tatil gününden sonraki iş günü, yahut bir ayda üç iş günü işine devam etmemesi haklı fesih sebebidir.
 
-Bu iddianın kaderi naklin hukuka uygunluğuna bağlıdır. Nakil geçerli bir kayda dayanıyor ve dürüstlük kuralına uygun kullanılmışsa, işçinin yeni işyerinde çalışma borcu doğar; yukarıda anılan Çalışma ve Toplum arşivindeki kararda nakil yerine gitmeyen işçinin sözleşmesinin devamsızlık nedeniyle feshi haklı bulunmuş, kıdem tazminatı talebinin kabulü hatalı görülmüştür. Buna karşılık nakil hukuka aykırıysa yeni işyerinde çalışma zorunluluğu doğmaz. Selçuk Üniversitesi Hukuk Fakültesi Dergisinde incelenen bir kararda, usulünce tebliğ edilmiş bir tayin yazısı bulunmadığı ve sözleşmenin kendi içinde çelişkili olduğu gerekçesiyle devamsızlığa dayanan fesih haksız sayılmış, kıdem ve ihbar tazminatına hükmedilmiştir.
+Bu iddianın kaderi naklin hukuka uygunluğuna bağlıdır. Nakil geçerli bir kayda dayanıyor ve dürüstlük kuralına uygun kullanılmışsa, işçinin yeni işyerinde çalışma borcu doğar; yukarıda anılan Çalışma ve Toplum arşivindeki kararda nakil yerine gitmeyen işçinin sözleşmesinin devamsızlık nedeniyle feshi haklı bulunmuş, kıdem tazminatı talebinin kabulü hatalı görülmüştür. Buna karşılık nakil hukuka aykırıysa yeni işyerinde çalışma zorunluluğu doğmaz. Selçuk Üniversitesi Hukuk Fakültesi Dergisinde incelenen bir kararda, usulünce tebliğ edilmiş bir tayin yazısı bulunmadığı ve sözleşmenin kendi içinde çelişkili olduğu gerekçesiyle devamsızlığa dayanan fesih haksız sayılmış, kıdem ve ihbar tazminatına hükmedilmesi gerektiği belirtilmiştir.
 
 Bu nedenle devamsızlık iddiasında tartışma aslında naklin hukuka uygunluğu üzerinden yürür. İşveren tarafında tayin yazısının usulünce tebliği, nakil kaydının varlığı ve kapsamı, yol giderinin karşılandığı ve naklin nesnel bir gerekçeye dayandığı ispat edilmelidir. İşçi tarafında ise naklin reddedildiğine ilişkin yazılı itiraz ve eski işyerinde iş görmeye hazır olunduğunu gösteren deliller dosyaya konmalıdır. Devamsızlık tutanaklarının nakil yerinde değil, işçinin hiç bağlı olmadığı bir işyerinde tutulmuş olması da kanaatimizce iddiayı zayıflatır. Fesih için m. 26'daki altı iş günlük süre de ayrıca denetlenmelidir.
 
 ## Grup şirketleri arasında nakil: işveren değişikliği ve kıdem
 
-İşçinin aynı grubun başka bir şirketine gönderilmesi, aynı işverenin başka işyerine naklinden hukuken farklıdır; çünkü bu durumda işveren değişir. Sürekli geçiş TBK m. 429'a tabidir: hizmet sözleşmesi, ancak işçinin yazılı rızası alınmak suretiyle, sürekli olarak başka bir işverene devredilebilir. Devir işlemiyle devralan, bütün hak ve borçları ile birlikte hizmet sözleşmesinin işveren tarafı olur; işçinin hizmet süresine bağlı hakları bakımından devreden işveren yanında işe başladığı tarih esas alınır (m. 429/2).
+İşçinin aynı grubun başka bir şirketine gönderilmesi, aynı işverenin başka işyerine naklinden hukuken farklıdır; çünkü bu durumda işveren değişir. Sürekli geçiş TBK m. 429'a tabidir: hizmet sözleşmesi, ancak işçinin yazılı rızası alınmak suretiyle, sürekli olarak başka bir işverene devredilebilir. Devir işlemiyle devralan, bütün hak ve borçları ile birlikte hizmet sözleşmesinin işveren tarafı olur; işçinin hizmet süresine bağlı hakları bakımından devreden işveren yanında işe başladığı tarih esas alınır (m. 429/2). Geçiş bir işyerinin veya işyeri bölümünün devri şeklinde gerçekleşiyorsa ise sözleşme 4857 m. 6 uyarınca kanun gereği devralana geçer ve işçinin rızası aranmaz; bu hâl işyeri devri yazısında işlenmiştir.
 
 Rızanın zamanı tartışmalıdır. TBB Dergisinde yayımlanan bir çalışmada Yargıtay'ın rızanın devir anında ortaya çıkması gerektiğine karar verdiği, işçinin devre rıza göstermemesinin işveren için haklı veya geçerli fesih nedeni olmadığı ve rıza vermeyen işçinin çalıştırılmamasının işverence yapılmış fesih sayıldığı aktarılmaktadır. Öğretide holding içi sürekli devirde önceden verilen rızanın belirli sınırlarla geçerli olabileceğini savunan görüş de bulunmaktadır; bu görüşe göre kayıt önceden bilinen grup şirketleriyle sınırlı olmalı ve devirde işçinin özel durumu gözetilmelidir. Geçici görevlendirme ise ayrı bir rejime tabidir: 4857 m. 7 uyarınca devir sırasında işçinin yazılı rızası alınarak, altı ayı geçmemek üzere yazılı olarak kurulur ve en fazla iki defa yenilenebilir. Ayrıntısı [geçici iş ilişkisi yazısında](/yazilar/gecici-is-iliskisi-odunc-isci/) işlenmiştir.
 
@@ -121,7 +123,7 @@ Uygulamada sık görülen yöntem, işçinin bir şirketten çıkışının veri
 ## Usul
 
 - Görev ve yetki: Uyuşmazlık iş mahkemesinde görülür. 7036 m. 6/1 uyarınca davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesi ile işin veya işlemin yapıldığı yer mahkemesi yetkilidir; davalı birden fazlaysa birinin yerleşim yeri mahkemesi de yetkilidir (m. 6/2). Bu hükümlere aykırı yetki sözleşmeleri geçersizdir (m. 6/5). Kanaatimizce nakil sonrası uyuşmazlıkta hem eski hem yeni işyerinin bulunduğu yer, işlemin yapıldığı yer olarak tartışmaya açıktır.
-- Dava şartı: İşçi alacağı ve tazminatı ile işe iade taleplerinde arabulucuya başvuru dava şartıdır (7036 m. 3/1). Son tutanak dilekçeye eklenmemişse mahkeme bir haftalık kesin süre verir (m. 3/2). Kanaatimizce grup şirketleri arasında birlikte sorumluluk ileri sürülecekse arabuluculuk başvurusunun sorumlu tutulmak istenen tüm şirketlere yöneltilmesi yerinde olur.
+- Dava şartı: İşçi alacağı ve tazminatı ile işe iade taleplerinde arabulucuya başvuru dava şartıdır (7036 m. 3/1). Son tutanak dilekçeye eklenmemişse mahkeme, bir hafta içinde sunulmazsa davanın usulden reddedileceği ihtarını içeren davetiye gönderir (m. 3/2). Kanaatimizce grup şirketleri arasında birlikte sorumluluk ileri sürülecekse arabuluculuk başvurusunun sorumlu tutulmak istenen tüm şirketlere yöneltilmesi yerinde olur.
 - Süreler: İşe iade için fesih bildiriminin tebliğinden itibaren bir ay içinde arabulucuya başvurulur; anlaşma sağlanamazsa son tutanaktan itibaren iki hafta içinde dava açılır (4857 m. 20/1). Kıdem ve ihbar tazminatında zamanaşımı beş yıldır; ayrıntısı [işçilik alacaklarında zamanaşımı yazısında](/yazilar/iscilik-alacaklarinda-zamanasimi/) anlatılmıştır. Derhal fesihte m. 26'daki altı iş günü ve bir yıllık süreler denetlenir.
 - Harç: Kıdem ve ihbar tazminatı gibi para alacaklarında nispi harç alınır; tutarlar her yıl yeniden belirlenir.
 - İspat: İşe iade davasında feshin geçerli nedene dayandığını işveren ispatlar (4857 m. 20/2). Devamsızlık gerekçeli haklı fesihte de kanaatimizce naklin hukuka uygunluğunu, tayin yazısının tebliğini ve nakil yetkisinin dürüstlük kuralına uygun kullanıldığını işveren ispatlamalıdır; öğretide aktarılan bir kararda işverenin naklin gerekçesini ve objektif kullanımını ispatlayamadığı gerekçesiyle sonuca varıldığı görülmektedir.
