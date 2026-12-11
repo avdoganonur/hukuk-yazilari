@@ -84,7 +84,7 @@ Kanun periyodu Bakanlığa bırakmıştır. Süreler, 20.07.2013 tarihli ve 2871
 | Çok tehlikeli sınıftaki işler | En geç yılda bir |
 | Özel politika gerektiren gruptan çocuk, genç ve gebe çalışanlar | En geç altı ayda bir |
 
-İşyeri hekiminin gerek görmesi hâlinde bu süreler kısaltılır. Risk değerlendirmesinde belirli bir maruziyet (gürültü, toz, kimyasal) saptanmışsa, hekimin daha kısa periyot belirleyip belirlemediği ve belirlenen periyoda uyulup uyulmadığı ayrıca incelenmelidir.
+Bu süreler, çalışanın özellikleri ve işyerinin tehlike sınıfı göz önünde tutularak işyeri hekimince kısaltılabilir. Risk değerlendirmesinde belirli bir maruziyet (gürültü, toz, kimyasal) saptanmışsa, hekimin daha kısa periyot belirleyip belirlemediği ve belirlenen periyoda uyulup uyulmadığı ayrıca incelenmelidir.
 
 Raporun içeriği de önemlidir. Yönetmelik, çalışanların yapacakları işe uygun olduklarını belirten işe giriş ve periyodik muayene raporlarının düzenlenmesini ve işe dönüşte eski görevinde çalışması sakıncalı bulunanların uygun bir işe yerleştirilmesi için rapor verilmesini işyeri hekiminin görevleri arasında sayar. Öğretide raporun sonuç kısmında çalışanın yapamayacağı ve yapabileceği işlerin belirtilmesi gerektiği vurgulanmaktadır. Yalnız "çalışmasında sakınca yoktur" yazan, hangi iş için verildiği belli olmayan bir rapor, kanaatimizce m. 15/2'deki "yapacakları işe uygun" olma şartını karşılamaz.
 
@@ -105,9 +105,9 @@ SGK'nın rücu davası bakımından da sonuç benzerdir. 5510 m. 21/1 uyarınca 
 
 ## Muayeneye gitmeyi reddeden işçi ve fesih
 
-İşçinin muayeneye katılma yükümlülüğü, 6331 m. 19/1'deki genel yükümlülükten çıkar: çalışanlar, aldıkları eğitim ve işverenin talimatları doğrultusunda kendilerinin ve etkiledikleri diğer çalışanların sağlık ve güvenliğini tehlikeye düşürmemekle yükümlüdür. Öte yandan işveren işçiyi zorla muayene ettiremez. Muayeneden kaçınan işçi, işverenin kanuni borcunu yerine getirmesini engellemiş olur; işveren bu kişiyi çalıştırmaya devam ederse idari yaptırım ve kusur riski kendisinde kalır.
+Kanaatimizce işçinin muayeneye katılma yükümlülüğü, 6331 m. 19/1'deki genel yükümlülükten çıkar: çalışanlar, aldıkları eğitim ve işverenin talimatları doğrultusunda kendilerinin ve etkiledikleri diğer çalışanların sağlık ve güvenliğini tehlikeye düşürmemekle yükümlüdür. Öte yandan işveren işçiyi zorla muayene ettiremez. Muayeneden kaçınan işçi, işverenin kanuni borcunu yerine getirmesini engellemiş olur; işveren bu kişiyi çalıştırmaya devam ederse idari yaptırım ve kusur riski kendisinde kalır.
 
-Fesih bakımından öğretide iki yaklaşım vardır. Sicil dergisinde yayımlanan bir karar incelemesinde, tüm uyarı ve ısrarlara rağmen haklı bir mazereti olmaksızın periyodik muayeneye girmeyen işçinin sözleşmesinin 25/II-(h), (ı) ve (e) bentlerine dayanılarak derhal feshinin haklı bulunduğu ve bu kararın bölge adliye mahkemesince onandığı aktarılmakta, yazar da feshin haklı olduğu görüşündedir. Dokuz Eylül Üniversitesi Hukuk Fakültesi Dergisinde yayımlanan bir çalışmada ise sonucun önceden genel olarak belirlenemeyeceği, somut olaya göre değerlendirilmesi gerektiği savunulmaktadır.
+Fesih bakımından öğretide iki yaklaşım vardır. Sicil dergisinde yayımlanan bir karar incelemesinde, tüm uyarı ve ısrarlara rağmen haklı bir mazereti olmaksızın periyodik muayeneye girmeyen işçinin sözleşmesinin 25/II-(h), (ı) ve (e) bentlerine dayanılarak derhal feshinin haklı bulunduğu ve kararın bu feshe bağlı kıdem ve ihbar tazminatı yönünden bölge adliye mahkemesince onandığı aktarılmakta, yazar da feshin haklı olduğu görüşündedir. Dokuz Eylül Üniversitesi Hukuk Fakültesi Dergisinde yayımlanan bir çalışmada ise sonucun önceden genel olarak belirlenemeyeceği, somut olaya göre değerlendirilmesi gerektiği savunulmaktadır.
 
 Kanaatimizce en güvenli dayanak 25/II-(h) bendidir: işçinin yapmakla ödevli bulunduğu görevleri kendisine hatırlatıldığı hâlde yapmamakta ısrar etmesi. Bu bende dayanmak için şunlar dosyada bulunmalıdır:
 
