@@ -55,7 +55,7 @@ Bu yazı yükümlülüğün şartlarını, hizmet alımı yolunu, kreş yardım�
 
 ## Dayanak: 6331 m. 30 ve Yönetmelik
 
-Yükümlülüğün kanuni dayanağı 6331 m. 30/1-(a)'dır. Bu bent, Bakanlıkça yönetmelikle düzenlenecek konular arasında gebe ve emziren kadınların çalışma şartları ile emzirme odaları ve çocuk bakım yurtlarının "kurulması veya dışarıdan hizmet alınması"nı sayar. Kanun metnindeki bu ifade, hizmet alımının yönetmelikle tanınmış bir istisna değil, doğrudan kanuni bir seçenek olduğunu gösterir.
+Yükümlülüğün kanuni dayanağı 6331 m. 30/1-(a)'dır. Bu bent, Bakanlıkça yönetmelikle düzenlenecek konular arasında gebe ve emziren kadınların çalışma şartları ile emzirme odaları ve çocuk bakım yurtlarının "kurulması veya dışarıdan hizmet alınması"nı sayar. Kanaatimizce kanun metnindeki bu ifade, hizmet alımının yönetmelikle tanınmış bir istisna değil, doğrudan kanuni bir seçenek olduğunu gösterir.
 
 2013 tarihli Yönetmelik, aynı adı taşıyan 14.07.2004 tarihli ve 25522 sayılı Resmî Gazetede yayımlanan önceki yönetmeliği yürürlükten kaldırmıştır (m. 24). Yönetmelik 6331 sayılı Kanun kapsamındaki ve kadın çalışan çalıştıran işyerlerine uygulanır (m. 2). 6331 m. 2/1, Kanunu kamu ve özel sektöre ait bütün işlere ve işyerlerine uygular; bu nedenle yükümlülük yalnız 4857 sayılı Kanuna tabi işyerleriyle sınırlı değildir. Ev hizmetleri ve m. 2/2'de sayılan diğer faaliyetler ise kapsam dışındadır.
 
@@ -141,4 +141,4 @@ Sık yapılan hatalar şunlardır: eşiğin yalnız davacının çalıştığı 
 
 İşverenin muhtemel savunmaları; eşiğin aşılmadığı, yükümlülüğün yetkilendirilmiş bir kurumla anlaşma yoluyla yerine getirildiği, işçinin bu imkândan yararlanmak için başvurmadığı, ödenen nakit yardımın yükümlülüğü karşıladığı ve fesih hakkının m. 26'daki süre geçtikten sonra kullanıldığıdır. Başvurmama savunmasına karşı kanaatimizce işverenin hizmeti duyurduğunu ve işçinin erişebileceği bir düzen kurduğunu göstermesi gerekir; hiç kurulmamış bir hizmete başvurmamak işçinin aleyhine yorumlanamaz.
 
-Gerçek bir dosyaya dayanmayan bir örnekte, aynı ilçede iki fabrikası bulunan bir işverenin birinde doksan, diğerinde seksen kadın çalışan olsun. Her fabrika tek başına yüz elli eşiğinin altında kalsa da m. 13/4 uyarınca sayım birlikte yapılır ve yurt yükümlülüğü doğar. İşveren yalnız birkaç çalışana yetecek kontenjanla bir kreşle anlaşmışsa, kontenjan dışında kalan ve kendi imkânıyla kreş bulan işçinin ödediği bedel kanaatimizce tazminat konusu yapılabilir.
+Gerçek bir dosyaya dayanmayan bir örnekte, aynı belediye ve mücavir alan sınırları içinde iki fabrikası bulunan bir işverenin birinde doksan, diğerinde seksen kadın çalışan olsun. Her fabrika tek başına yüz elli eşiğinin altında kalsa da m. 13/4 uyarınca sayım birlikte yapılır ve yurt yükümlülüğü doğar. İşveren yalnız birkaç çalışana yetecek kontenjanla bir kreşle anlaşmışsa, kontenjan dışında kalan ve kendi imkânıyla kreş bulan işçinin ödediği bedel kanaatimizce tazminat konusu yapılabilir.
