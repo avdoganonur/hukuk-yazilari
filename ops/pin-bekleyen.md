@@ -86,3 +86,7 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - is-iliskisinin-varliginin-tespiti-ve-bagimlilik-unsuru (10.12)
 - yurt-disinda-calistirilan-iscinin-haklari (10.12)
 - iscinin-baska-isyerine-veya-sehre-nakli (10.12)
+- isyerinde-kres-ve-emzirme-odasi-yukumlulugu (11.12)
+- yuzde-usulu-servis-ucreti-ve-bahsis (11.12)
+- ise-giris-ve-periyodik-saglik-muayenesi (11.12)
+- meslek-egitimindeki-ogrenci-ve-stajyerin-haklari (11.12)
