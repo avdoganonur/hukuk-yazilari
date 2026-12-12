@@ -62,10 +62,10 @@ Bu yazı ceza muhakemesindeki yenilemeyi ele alır. Hukuk yargılamasındaki yar
 m. 311/1'e göre kesin hükümle sonuçlanmış bir dava, aşağıdaki hâllerde hükümlü lehine yargılamanın yenilenmesi yoluyla tekrar görülür:
 
 - (a) Duruşmada kullanılıp hükme etkili olan bir belgenin sahte olduğunun anlaşılması.
-- (b) Yeminle dinlenmiş bir tanığın veya bilirkişinin hükme etkili olacak şekilde hükümlünün aleyhine gerçeğe aykırı tanıklıkta bulunduğunun ya da oy verdiğinin anlaşılması.
-- (c) Hükme katılan hâkimlerden birinin, hükümlünün kendisinin sebep olduğu hâller dışında, görevini yaparken kusurlu davranması.
+- (b) Yeminle dinlenmiş bir tanığın veya bilirkişinin hükme etkili olacak şekilde kasıt veya ihmal ile hükümlünün aleyhine gerçeğe aykırı tanıklıkta bulunduğunun ya da oy verdiğinin anlaşılması.
+- (c) Hükme katılan hâkimlerden birinin, hükümlünün kendisinin sebep olduğu hâller dışında, aleyhine ceza kovuşturmasını veya bir ceza ile mahkûmiyetini gerektirecek biçimde görevini yaparken kusur etmesi.
 - (d) Ceza hükmünün dayandığı hukuk mahkemesi hükmünün başka bir kesinleşmiş hükümle ortadan kaldırılması.
-- (e) Yeni olay veya yeni delillerin ortaya konulması ve bunların önceki delillerle birlikte değerlendirildiğinde sanığın beraatini ya da daha hafif cezayı içeren bir kanun hükmünün uygulanmasıyla mahkûmiyetini gerektirecek nitelikte olması.
+- (e) Yeni olay veya yeni delillerin ortaya konulması ve bunların yalnız başına veya önceden sunulan delillerle birlikte değerlendirildiğinde sanığın beraatini ya da daha hafif cezayı içeren bir kanun hükmünün uygulanmasıyla mahkûmiyetini gerektirecek nitelikte olması.
 - (f) Hükmün Avrupa İnsan Hakları Sözleşmesi veya eki protokollerin ihlali suretiyle verildiğinin Avrupa İnsan Hakları Mahkemesinin (AİHM) kesinleşmiş kararıyla tespit edilmesi ya da başvuru hakkında dostane çözüm veya tek taraflı deklarasyon sonucunda düşme kararı verilmesi.
 
 Uygulamada en sık başvurulan bent (e)'dir. Öğretide bu bent için üç koşul aranır: olay veya delilin gerçekten var olması, yeni olması ve hükmü sarsacak önemde olması. Yenilik, tarafların değil mahkemenin bilgisi esas alınarak değerlendirilir. Mahkemeye sunulup değerlendirilen ve reddedilen bir delil yeni sayılmaz. Temyiz aşamasında ilk kez ileri sürülen delilin de yeni sayılmadığı aktarılmaktadır. Önemlilik bakımından kesin ispat aranmaz; mahkûmiyetin dayandığı delil yapısını ciddi biçimde sarsan yeterli şüphe yeterlidir (Sümer, DEÜHFD 2022).
@@ -76,12 +76,12 @@ AİHM kararına dayanan (f) bendinde talep, AİHM kararının kesinleşmesinden 
 
 ## Aleyhe yenileme ve yenilemenin sınırları (m. 313-316)
 
-m. 314 sanık veya hükümlü aleyhine yenilemeyi daha dar tutar. Sebepler şunlardır: duruşmada sanık veya hükümlü lehine ileri sürülen ve hükme etkili olan bir belgenin sahteliğinin anlaşılması; hükme katılan hâkimin sanık veya hükümlü lehine görevini yaparken kusurlu davranması; beraat eden sanığın beraatten sonra suçla ilgili olarak hâkim önünde güvenilir bir ikrarda bulunması. Lehe yenilemedeki yeni delil sebebinin aleyhe yenilemede karşılığı yoktur. Öğretide aktarıldığına göre güvenilirlik ve özgür iradeyle yapılıp yapılmadığı, istemi inceleyen mahkemece değerlendirilir.
+m. 314 sanık veya hükümlü aleyhine yenilemeyi daha dar tutar. Sebepler şunlardır: duruşmada sanık veya hükümlü lehine ileri sürülen ve hükme etkili olan bir belgenin sahteliğinin anlaşılması; hükme katılan hâkimin sanık veya hükümlü lehine, ceza kovuşturmasını veya bir ceza ile mahkûmiyetini gerektirecek biçimde görevini yaparken kusur etmesi; beraat eden sanığın beraatten sonra suçla ilgili olarak hâkim önünde güvenilir bir ikrarda bulunması. Lehe yenilemedeki yeni delil sebebinin aleyhe yenilemede karşılığı yoktur. Öğretide aktarıldığına göre güvenilirlik ve özgür iradeyle yapılıp yapılmadığı, istemi inceleyen mahkemece değerlendirilir.
 
 Yenilemenin önündeki engeller ve sınırlar şöyledir:
 
 - m. 313: Hükmün infaz edilmiş olması ve hükümlünün ölümü yenilemeye engel değildir. Hükümlü ölmüşse eşi, üstsoyu, altsoyu ve kardeşleri talepte bulunabilir; bunlar yoksa talep hakkı Adalet Bakanınındır.
-- m. 315: Kanunun aynı maddesindeki sınırlar içinde yalnızca cezanın değiştirilmesi amacıyla yenileme istenemez. Hükümdeki hata başka bir kanun yoluyla giderilebiliyorsa yenileme yoluna gidilemez.
+- m. 315: Kanunun aynı maddesindeki sınırlar içinde yalnızca cezanın değiştirilmesi amacıyla yenileme istenemez. Hükümdeki hata başka bir yolla giderilebiliyorsa yenileme yoluna gidilemez.
 - m. 316: Bir suç işlendiği iddiasına dayanan yenileme istemi (sahte belge veya yalan tanıklık gibi) ancak bu fiil nedeniyle kesinleşmiş bir mahkûmiyet hükmü verilmişse ya da mahkûmiyete yeterli delil bulunmaması dışında bir sebeple ceza kovuşturması başlatılamamış veya sürdürülememişse kabul edilir. Bu koşul m. 311/1-e'deki yeni olay ve delil hâlinde aranmaz.
 
 m. 316 uygulamada sık gözden kaçar. Tanığın yalan beyanına dayanan istemde, tanık hakkında kesinleşmiş bir mahkûmiyet yoksa (b) bendinden gidilemez. Bu durumda yalan beyanı gösteren olgular yeni delil olarak (e) bendine dayandırılabilir. Tanık beyanının değişmesine ilişkin tartışmalar için [yalan tanıklık suçu yazısına](/yazilar/yalan-taniklik-sucu/) bakılabilir.
@@ -90,9 +90,9 @@ m. 316 uygulamada sık gözden kaçar. Tanığın yalan beyanına dayanan istemd
 
 İstemde yenilemenin kanuni sebebi ve buna ilişkin deliller gösterilir (m. 317). Öğretide, talep hakkı ve başvurunun şekli bakımından kanun yollarına ilişkin genel hükümlerin uygulandığı, müdafiin hükümlünün açık iradesine aykırı olmamak üzere lehe yenileme isteyebileceği ve tutuklu ya da hükümlünün beyanını zabıt kâtibine veya ceza infaz kurumu müdürüne yapabileceği aktarılmaktadır.
 
-İstem hükmü veren mahkemeye yapılır ve istemin kabule değer olup olmadığına bu mahkeme karar verir (m. 318). Kabule değerlik kararı duruşma yapılmadan verilir. CMK m. 23/3 uyarınca yargılamanın yenilenmesi hâlinde önceki yargılamada görev yapan hâkim aynı işte görev alamaz. Öğretide ve uygulamada bu yasağın kabule değerlik incelemesinde de gözetildiği aktarılmaktadır. Kanaatimizce heyetin oluşumu ilk dilekçede denetlenmeli, önceki hükme katılan hâkim incelemeye katılmışsa itirazda bu ayrıca ileri sürülmelidir.
+İstem hükmü veren mahkemeye yapılır ve istemin kabule değer olup olmadığına bu mahkeme karar verir (m. 318). Kabule değerlik kararı duruşma yapılmadan verilir. CMK m. 23/3 uyarınca yargılamanın yenilenmesi hâlinde önceki yargılamada görev yapan hâkim aynı işte görev alamaz. Öğretide aktarıldığına göre bu yasak kabule değerlik incelemesinde de gözetilir. Kanaatimizce heyetin oluşumu ilk dilekçede denetlenmeli, önceki hükme katılan hâkim incelemeye katılmışsa itirazda bu ayrıca ileri sürülmelidir.
 
-m. 319/1'e göre istem kanunda öngörülen şekle uygun yapılmamışsa, yenilemeyi gerektiren kanuni bir sebep gösterilmemişse veya bu sebebi doğrulayan deliller ortaya konulmamışsa kabule değer görülmez ve reddedilir. İstem kabule değer bulunursa Cumhuriyet savcısına ve ilgiliye tebliğ edilir. 7499 sayılı Kanunla değiştirilen m. 319/2 uyarınca bunlara diyeceklerini bildirmeleri için iki haftalık süre verilir; eski metindeki yedi günlük süre birçok ikincil kaynakta hâlâ yer aldığından dikkat edilmelidir.
+m. 319/1'e göre istem kanunda öngörülen şekle uygun yapılmamışsa, yenilemeyi gerektiren kanuni bir sebep gösterilmemişse veya bu sebebi doğrulayan deliller ortaya konulmamışsa kabule değer görülmez ve reddedilir. İstem kabule değer bulunursa Cumhuriyet savcısına ve ilgiliye tebliğ edilir. 7499 sayılı Kanunla değiştirilen m. 319/2 uyarınca bunlara diyeceklerini bildirmeleri için iki haftalık süre verilir; 7499 sayılı Kanunla eklenen CMK geçici m. 6 uyarınca yeni süreler 1.6.2024 ve sonrasında verilen kararlara uygulanır. Eski metindeki yedi günlük süre birçok ikincil kaynakta hâlâ yer aldığından dikkat edilmelidir.
 
 ## Delillerin toplanması, duruşma ve hüküm (m. 320-323)
 
@@ -121,7 +121,7 @@ CMK m. 311/1-f yalnız AİHM kararlarını sayar; Anayasa Mahkemesinin bireysel 
 - İhlalin varlığı ve yeniden yargılamanın gerekip gerekmediği konusundaki takdir Anayasa Mahkemesine aittir; derece mahkemesi bu tespiti tartışamaz.
 - Yeniden yargılama kural olarak hükmün icrasını kendiliğinden durdurmaz.
 
-Ceza dosyasında bunun pratik anlamı şudur: mahkeme "kabule değer görülmedi" gerekçesiyle ret kararı veremez; ihlalin niteliğine göre ya dosya üzerinden ihlali gideren bir karar verir ya da duruşma açarak eksik kalan usul işlemini (örneğin dinlenmeyen tanığın dinlenmesi, sanığa savunma imkânı tanınması) tamamlar. Kanaatimizce ihlal kararından sonra verilecek dilekçede ihlalin hangi işlemden kaynaklandığı, giderilmesi için hangi işlemin yapılması gerektiği ve m. 312 kapsamında infazın durdurulması talebi birlikte gösterilmelidir.
+Ceza dosyasında bunun pratik anlamı şudur: mahkeme "kabule değer görülmedi" gerekçesiyle ret kararı veremez; ihlalin niteliğine göre ya dosya üzerinden ihlali gideren bir karar verir ya da duruşma açarak eksik kalan usul işlemini (örneğin dinlenmeyen tanığın dinlenmesi, sanığa savunma imkânı tanınması) tamamlar. Kanaatimizce ihlal kararından sonra verilecek dilekçede ihlalin hangi işlemden kaynaklandığı, giderilmesi için hangi işlemin yapılması gerektiği ve gerekiyorsa infazın durdurulması talebi birlikte gösterilmelidir.
 
 ## Usul
 
