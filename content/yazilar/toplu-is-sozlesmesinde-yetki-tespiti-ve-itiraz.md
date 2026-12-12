@@ -79,13 +79,13 @@ Yetki belgesi olmadan sözleşme imzalanmışsa m. 45 devreye girer. Taraflardan
 
 ## Bakanlık kayıtları, başvuru tarihi ve muvazaa iddiaları
 
-Bakanlık, yetkili sendikayı tespit ederken ve istatistikleri düzenlerken kendisine gönderilen üyelik ve üyelikten çekilme bildirimlerini ve Sosyal Güvenlik Kurumuna yapılan işçi bildirimlerini esas alır (m. 41/7). Üyelik ve çekilme işlemleri e-Devlet üzerinden yürütüldüğünden, üye sayısına ilişkin maddi hata itirazları bugün eskisine göre dar bir alanda kalmaktadır. Uyuşmazlık daha çok işçi sayısında, yani paydada çıkar.
+Bakanlık, yetkili sendikayı tespit ederken ve istatistikleri düzenlerken kendisine gönderilen üyelik ve üyelikten çekilme bildirimlerini ve Sosyal Güvenlik Kurumuna yapılan işçi bildirimlerini esas alır (m. 41/7). Üyelik ve çekilme işlemleri e-Devlet üzerinden yürütüldüğünden (m. 17, m. 19), kanaatimizce üye sayısına ilişkin maddi hata itirazları bugün eskisine göre dar bir alanda kalmaktadır. Uyuşmazlık daha çok işçi sayısında, yani paydada çıkar.
 
 m. 42/4 bu noktada kritik bir sınır koyar: sigortalılığın başlangıcına ve sona ermesine ilişkin bildirimlerden yasal süresi içinde Sosyal Güvenlik Kurumuna yapılmayanlar, yetkili sendikanın tespitinde dikkate alınmaz. Hükmün amacı, başvurudan sonra geriye dönük giriş bildirimi yaparak paydayı büyütmeyi önlemektir. Öğretide hükmün amaçsal yorumla daraltılması gerektiği de savunulmaktadır. Kanaatimizce işverenin kendi geç bildirimi ona yarar sağlamamalıdır.
 
 Belirleyici an başvuru tarihidir. Öğretide aktarıldığına göre çoğunluk başvuru tarihindeki duruma göre belirlenir; başvurudan sonraki istifalar veya işveren değişikliği bu tespiti etkilemez. Çalışma ve Toplum dergisinde yayımlanan bir Yargıtay kararında, işe iade davası açan işçilerin işe başlatılmadıkları tarihe kadar yetki tespitinde dikkate alınabileceği, ancak kesinleşen işe iade kararından sonra süresinde işe başlamak için başvurmayan işçi bakımından ilk feshin geçerli hâle geleceği kabul edilmiştir.
 
-Muvazaa iddiaları iki yönden gelir. İşveren tarafında en sık görülen yöntem, başvurudan kısa süre önce işçi alarak ya da başka işyerine kayıtlı işçileri fiilen bu işyerinde çalıştırarak paydayı büyütmektir. Öğretide derlenen Yargıtay kararlarına göre başvurudan kısa süre önce işe alınan işçiler kural olarak hesaba katılır. Ancak sendika, işçilerin yetkiyi düşürmek amacıyla alındığını ileri sürmüşse mahkeme şu noktaları araştırmak zorundadır:
+Muvazaa iddiaları iki yönden gelir. İşveren tarafında en sık görülen yöntem, başvurudan kısa süre önce işçi alarak ya da başka işyerine kayıtlı işçileri fiilen bu işyerinde çalıştırarak paydayı büyütmektir. Öğretide derlenen Yargıtay kararlarına göre sendika, başvurudan kısa süre önce alınan işçilerin yetkiyi düşürmek amacıyla alındığını ileri sürmüşse mahkeme şu noktaları araştırmak zorundadır:
 
 - İşe giriş ve fiilen işbaşı tarihleri, işçilerin gerçekten çalışıp çalışmadığı.
 - Çalışmıyorlarsa çıkış bildirimlerinin ne zaman yapıldığı ve sigortalı hizmet dökümleri.
@@ -109,7 +109,7 @@ Alt işverenlik ilişkisinin muvazaalı olduğu iddiası da aynı sonucu doğura
 - Durdurucu etki: İtiraz, karar kesinleşinceye kadar yetki işlemlerini durdurur (m. 43/5). Bu nedenle işveren itirazı, kanun yolları tükenene kadar toplu görüşme sürecini fiilen erteler.
 - Harç: Kanaatimizce yetki itirazı ve tespit davası para ile ölçülemeyen bir hukuki durumun tespitine yöneldiğinden maktu harca tabidir; tutar dava tarihindeki tarifeye göre belirlenir.
 - İspat ve deliller: Bakanlık yetki dosyası, SGK işyeri tescil ve sigortalı giriş-çıkış kayıtları, e-Devlet üyelik kayıtları, işyeri ve işletme yapısına ilişkin ticaret sicil ve vergi kayıtları, gerekirse bilirkişi kurulu ve keşif. Öğretide derlenen kararlarda İş Teftiş Kurulu raporlarının da muvazaa tespitinde kullanıldığı görülmektedir.
-- İşkolu uyuşmazlığı: İşkoluna ilişkin tespit ve davaların yetki sürecine etkisi m. 5'te ayrıca düzenlenmiştir. Öğretide aktarıldığına göre Yargıtay, işkolu tespit başvurusu yetki başvurusundan önce yapılmışsa işkolu kararının beklenmesi gerektiğini kabul etmektedir.
+- İşkolu uyuşmazlığı: Yeni bir toplu iş sözleşmesi için yetki tespiti başvurusu yapılmışsa işkolu değişikliği sonraki dönemde uygulanır; işkolu tespit talebi ve buna ilişkin davalar yetki işlemleri ve yetki davaları bakımından bekletici sebep sayılmaz (m. 5/2). Öğretide aktarıldığına göre Yargıtay, işkolu tespit başvurusu yetki başvurusundan önce yapılmışsa işkolu kararının beklenmesi gerektiğini kabul etmektedir.
 
 ## Dilekçede ve dosyada dikkat edilecekler
 
