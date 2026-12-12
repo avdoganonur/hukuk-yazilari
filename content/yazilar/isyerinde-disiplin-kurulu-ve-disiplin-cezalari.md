@@ -4,7 +4,7 @@ aciklama: "İşverenin disiplin yetkisi, disiplin kurulu usulüne uyulmadan fesi
 kisaca:
   - "Disiplin yetkisi genel bir kanuna değil, TBK m. 399'daki yönetim hakkına, iş sözleşmesine, TİS'e ve iç yönetmeliğe dayanır."
   - "TİS veya yönetmelikte öngörülen disiplin kurulu atlanırsa feshin haklı nedene dayandırılması zorlaşır; geçerli neden ayrıca araştırılır."
-  - "Altı iş günlük süre olayın feshe yetkili kişi veya kurula intikaliyle başlar; kurulun görüşmesi süreyi yeniden başlatmaz."
+  - "Öğretide aktarılan Yargıtay uygulamasına göre altı iş günlük süre olayın feshe yetkili kişi veya kurula intikaliyle başlar; kurulun görüşmesi süreyi yeniden başlatmaz."
 tarih: 2026-12-12
 alan: is-hukuku
 dayanak:
@@ -75,11 +75,11 @@ Mülayim'in çalışmasında aktarılan daha yeni uygulama şöyle özetlenebili
 - Yargıtay 9. Hukuk Dairesine göre TİS'teki kurul usulüne uyulmaması tek başına feshi haksız kılmaz; uyuşmazlık mahkemeye taşınırsa geçerli feshin koşulları ayrıca araştırılır. Kurul kararının sonradan alındığı durumda da fesih tarihinde geçerli bir nedenin bulunup bulunmadığı incelenir.
 - Yargıtay 22. Hukuk Dairesine göre aranan kurul kararının alınmamış olması, feshin haklı nedenle yapıldığının ileri sürülmesine engeldir; ancak fesih geçerli nedenle yapılmış sayılabilir.
 
-Her iki yazar da bu çizgiyi eleştirir ve kurul kararı alınmadan yapılan feshin, geçerli neden bulunsa bile salt TİS hükmüne aykırılık nedeniyle haksız sayılması gerektiğini savunur. Kanaatimizce öğretideki görüş, işverenin kendi kabul ettiği usule bağlılığı ilkesiyle daha uyumludur; ancak dosya kurgulanırken aktarılan Yargıtay uygulaması esas alınmalıdır.
+Her iki yazar da bu çizgiyi eleştirir ve kurul kararı alınmadan yapılan feshin, geçerli neden bulunsa bile salt TİS hükmüne aykırılık nedeniyle haksız veya geçersiz sayılması gerektiğini savunur. Kanaatimizce öğretideki görüş, işverenin kendi kabul ettiği usule bağlılığı ilkesiyle daha uyumludur; ancak dosya kurgulanırken aktarılan Yargıtay uygulaması esas alınmalıdır.
 
-Bu uygulamanın sonucu, işçinin iş güvencesi kapsamında olup olmamasına göre değişir. İş güvencesi kapsamındaki işçi bakımından fesih geçerli nedenle fesih olarak denetlenecektir; davranışa dayanan geçerli nedenle fesihte m. 19/2 uyarınca savunma alınmamışsa fesih bu yönden de geçersiz sayılabilir. Kapsam dışındaki işçi bakımından ise Mülayim'in de belirttiği gibi tartışma işe iade değil, haklı neden bulunmaması nedeniyle kıdem ve ihbar tazminatı ekseninde sonuç doğurur ([ihbar tazminatı](/yazilar/ihbar-suresi-ve-ihbar-tazminati/), [kötüniyet tazminatı](/yazilar/kotu-niyet-tazminati/)).
+Bu uygulamanın sonucu, işçinin iş güvencesi kapsamında olup olmamasına göre değişir. İş güvencesi kapsamındaki işçi bakımından fesih geçerli nedenle fesih olarak denetlenecektir; davranışa dayanan geçerli nedenle fesihte m. 19/2 uyarınca savunma alınmamışsa fesih bu yönden de geçersiz sayılabilir. Kapsam dışındaki işçi bakımından ise tartışma işe iade değil, haklı neden bulunmaması nedeniyle kıdem ve ihbar tazminatı ekseninde sonuç doğurur ([ihbar tazminatı](/yazilar/ihbar-suresi-ve-ihbar-tazminati/), [kötüniyet tazminatı](/yazilar/kotu-niyet-tazminati/)).
 
-Savunma ile disiplin usulü birbirinin yerine geçmez. Kurulda işçinin dinlenmiş olması, savunma davetinin isnadı açıkça gösterdiği ve işçiye makul süre tanıdığı ölçüde m. 19/2 şartını da karşılayabilir. Buna karşılık feshe varmayan disiplin cezaları için kanunda genel bir savunma şartı yoktur; öğretide TİS, iş sözleşmesi veya iç yönetmelik savunma öngörmüşse buna uyulması gerektiği belirtilir. Savunmaya davetin şekli ve zamanlaması savunma yazısında ayrıntılı işlendiği için burada tekrar edilmemiştir.
+Savunma ile disiplin usulü birbirinin yerine geçmez. Kanaatimizce kurulda işçinin dinlenmiş olması, savunma davetinin isnadı açıkça gösterdiği ve işçiye makul süre tanıdığı ölçüde m. 19/2 şartını da karşılayabilir. Buna karşılık feshe varmayan disiplin cezaları için kanunda genel bir savunma şartı yoktur; öğretide TİS, iş sözleşmesi veya iç yönetmelik savunma öngörmüşse buna uyulması gerektiği belirtilir. Savunmaya davetin şekli ve zamanlaması savunma yazısında ayrıntılı işlendiği için burada tekrar edilmemiştir.
 
 ## Altı iş günlük süre ve disiplin kurulu
 
@@ -105,7 +105,7 @@ Kanaatimizce ayrım şöyle yapılmalıdır. İşveren bir olayı öğrenip değ
 
 TİS veya yönetmelik çoğu zaman kurul kararına karşı bir üst kurula ya da işveren yönetimine itiraz yolu öngörür. Bu iç yol, yargı yolunun yerine geçmez. Süzek, işçinin disiplin cezasının iptalini dava etme hakkının hak arama özgürlüğünün doğal sonucu olduğunu ve dava hakkını ortadan kaldıran sözleşme hükümlerinin geçersiz olduğunu belirtir.
 
-Davanın niteliği tartışmalıdır. Hem Süzek hem Mülayim, mevzuatta açık bir düzenleme bulunmadığından mahkemenin işverene bir işlem yaptırmaya yönelik iptal hükmü kuramayacağını; verilecek kararın cezanın hukuka aykırı olduğunun tespiti niteliğinde olduğunu savunur. Uygulamada ise talepler çoğu zaman "iptal" başlığıyla açılmaktadır; Çalışma ve Toplum dergisinin karar arşivinde, işçi disiplin kurulunca verilen yevmiye kesme cezasının iptali istemiyle açılmış ve Yargıtayca esastan incelenmiş bir dosya yer almaktadır.
+Davanın niteliği tartışmalıdır. Hem Süzek hem Mülayim, mevzuatta açık bir düzenleme bulunmadığından mahkemenin işverene bir işlem yaptırmaya yönelik iptal hükmü kuramayacağını; verilecek kararın cezanın hukuka aykırı olduğunun tespiti niteliğinde olduğunu belirtir. Uygulamada ise talepler çoğu zaman "iptal" başlığıyla açılmaktadır; Çalışma ve Toplum dergisinin karar arşivinde, işçi disiplin kurulunca verilen yevmiye kesme cezasının iptali istemiyle açılmış ve Yargıtayca esastan incelenmiş bir dosya yer almaktadır.
 
 Tespit davası açılabilmesi için davacının hukuken korunmaya değer güncel bir yararının bulunması gerekir (HMK m. 106). Kanaatimizce disiplin cezasının özlük dosyasına işlenmesi, terfi ve ücret artışında dikkate alınması ya da ileride tekerrür unsuru olarak kullanılabilecek olması bu yararı kurar. İş ilişkisi sona ermiş ve cezanın hiçbir hukuki sonucu kalmamışsa hukuki yarar tartışmaya açılabilir.
 
@@ -113,7 +113,7 @@ Tespit davası açılabilmesi için davacının hukuken korunmaya değer güncel
 
 - Görev ve yetki: İş mahkemeleri işçi ile işveren arasında iş ilişkisi nedeniyle sözleşmeden veya kanundan doğan her türlü hukuk uyuşmazlığına bakar (7036 m. 5). Dava, davalının dava tarihindeki yerleşim yeri mahkemesinde veya işin ya da işlemin yapıldığı yer mahkemesinde açılabilir (7036 m. 6).
 - Dava şartı: Kanuna, bireysel veya toplu iş sözleşmesine dayanan alacak ve tazminat ile işe iade taleplerinde arabulucuya başvurulmuş olması dava şartıdır (7036 m. 3/1). Kanaatimizce yalnız tespit isteyen disiplin cezası davası bu kapsamın dışındadır; kesilen ücretin iadesi gibi bir alacak talebi eklenirse arabuluculuk aranır. Ayrıntı [zorunlu arabuluculuk yazısındadır](/yazilar/iscilik-alacaklarinda-zorunlu-arabuluculuk/).
-- Süre: Feshe varmayan disiplin cezasına karşı dava için kanunda özel bir süre öngörülmemiştir; genel zamanaşımı kuralları ve hukuki yararın güncelliği gözetilir. Ceza fesih biçimindeyse işe iade için fesih bildiriminin tebliğinden itibaren bir ay içinde arabulucuya başvurulmalıdır ([işe iade davası](/yazilar/ise-iade-davasi-sartlar-ve-sureler/)).
+- Süre: Feshe varmayan disiplin cezasına karşı dava için kanunda özel bir süre öngörülmemiştir; kanaatimizce gecikme, hukuki yararın güncelliği yönünden tartışma doğurabilir. Kesilen ücretin iadesi talebi ise ücret alacağı olarak beş yıllık zamanaşımına tabidir. Ceza fesih biçimindeyse işe iade için fesih bildiriminin tebliğinden itibaren bir ay içinde arabulucuya başvurulmalıdır ([işe iade davası](/yazilar/ise-iade-davasi-sartlar-ve-sureler/)).
 - Harç: Tespit davası kanaatimizce maktu harca, alacak talebi nispi harca tabidir. Tutarlar her yıl yeniden belirlenir.
 - İspat: Disiplin cezasının dayandığı fiilin, sözleşmesel dayanağın, usule uyulduğunun ve cezanın orantılı olduğunun ispatı işverene düşer. Fesih hâlinde haklı nedenin ispatı işverendedir; geçerli nedenin ispat yükü de m. 20/2 uyarınca işverene aittir.
 - Kanun yolu: Karara karşı kanun yolu, HMK'nin genel hükümlerine ve dava değerine göre belirlenir; işe iade davasında m. 20/3'teki özel düzenleme uygulanır.
