@@ -90,3 +90,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - yuzde-usulu-servis-ucreti-ve-bahsis (11.12)
 - ise-giris-ve-periyodik-saglik-muayenesi (11.12)
 - meslek-egitimindeki-ogrenci-ve-stajyerin-haklari (11.12)
+- isyerinde-disiplin-kurulu-ve-disiplin-cezalari (12.12)
+- is-kazasi-tespit-davasi (12.12)
+- toplu-is-sozlesmesinde-yetki-tespiti-ve-itiraz (12.12)
+- isyeri-sendika-temsilcisinin-is-guvencesi (12.12)
+- ceza-yargilamasinda-yargilamanin-yenilenmesi (12.12)
