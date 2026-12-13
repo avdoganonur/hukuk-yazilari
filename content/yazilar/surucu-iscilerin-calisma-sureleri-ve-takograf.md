@@ -52,7 +52,7 @@ Sürüş süresinin kanuni dayanağı 2918 sayılı Karayolları Trafik Kanunu m
 
 Sürücülerin taşıt kullanma, mola ve dinlenme süreleri, birden fazla sürücü görevlendirilmesi gereken hâller ve işletenin sorumlulukları yönetmeliğe bırakılmıştır. Kanun, ihlalleri günlük sürekli kullanma, günlük toplam kullanma, haftalık veya birleşik iki haftalık kullanma süresinin aşılması ile günlük ve haftalık dinlenmenin ihlali olarak ayrı kademelere bağlar. Sürücü aynı zamanda işletense cezalar iki kat uygulanır. Sürücü işleten değilse sürücüye ceza verilir; sorumluluğunu yerine getirmeyen işletene de tescil plakası üzerinden iki kat ceza uygulanır.
 
-Takograf yükümlülüğü m. 31'dedir. Yük taşımada kullanılan ve azami yüklü ağırlığı 3.500 kilogramı aşan motorlu taşıtlar ile kanunda sayılan yolcu taşıma araçlarında takografın bulundurulması, kullanılır durumda olması ve kullanılması zorunludur. Sürücüler takograf sürücü kartını kullanmak zorundadır. Bozuk veya geçersiz kartla ya da başkasına ait kartla araç kullanmak yasaktır; kart sahibi de kartını başkasının kullanmaması için tedbir almakla yükümlüdür.
+Takograf yükümlülüğü m. 31'dedir. Yük taşımada kullanılan ve azami yüklü ağırlığı 3.500 kilogramı aşan motorlu taşıtlar ile kanunda sayılan yolcu taşıma araçlarında takografın bulundurulması, kullanılır durumda olması ve kullanılması zorunludur; yeni kapsama giren taşıtlar için geçici m. 27'deki geçiş takvimi saklıdır. Sürücüler takograf sürücü kartını kullanmak zorundadır. Bozuk veya geçersiz kartla ya da başkasına ait kartla araç kullanmak yasaktır; kart sahibi de kartını başkasının kullanmaması için tedbir almakla yükümlüdür.
 
 Süre sınırları Karayolları Trafik Yönetmeliği m. 98'dedir (RG 02.09.2004 değişikliğiyle). Bu hüküm ticari yük taşımacılığında 3,5 tonu aşan araçların ve ticari yolcu taşımacılığında sürücü dahil dokuz kişiyi aşan araçların sürücülerine uygulanır:
 
@@ -62,7 +62,7 @@ Süre sınırları Karayolları Trafik Yönetmeliği m. 98'dedir (RG 02.09.2004 
 - En fazla altı günlük sürüşten sonra en az yirmi dört saatlik hafta tatili verilir. Düzenli sefer dışı uluslararası yolcu taşımacılığında on iki gün sürüşün ardından iki günlük hafta tatili öngörülmüştür. Birleşik iki haftada toplam sürüş doksan saati aşamaz.
 - Araç en az iki sürücüyle kullanılıyorsa her sürücü otuz saatlik süre içinde en az sekiz saat dinlenir.
 
-Kanun m. 49 yeni sürelerin yönetmelikle belirleneceğini öngörmektedir. Yeni bir yönetmelik yayımlanırsa sınırların oradan kontrol edilmesi gerekir. Uluslararası taşımada ayrıca AETR ve uluslararası takograf mevzuatı uygulanır.
+Kanun m. 49 yeni sürelerin yönetmelikle belirleneceğini öngörmektedir. 7574 sayılı Kanunla eklenen geçici m. 27 uyarınca, öngörülen yeni yönetmelik yürürlüğe girene kadar Karayolları Trafik Yönetmeliği'nin Kanuna aykırı olmayan hükümleri uygulanır. Yeni bir yönetmelik yayımlanırsa sınırların oradan kontrol edilmesi gerekir. Uluslararası taşımada ayrıca AETR ve uluslararası takograf mevzuatı uygulanır.
 
 ## İş Kanunu m. 63 ile ilişkisi
 
@@ -78,7 +78,7 @@ Azami yüklü ağırlığı 3.500 kilogramı aşmayan dağıtım araçları ve s
 
 ## Takograf, araç takip verisi ve sefer kayıtlarıyla ispat
 
-Takograf, aracın hızını, sürüş ve duraklama sürelerini ve sürücü kartı takılıysa hangi sürücünün aracı kullandığını kaydeder. Yönetmelik m. 98/B işletene takograf kayıtlarını işyerinde beş yıl saklama yükümlülüğü yükler. Bu süre, fazla çalışma alacağındaki beş yıllık zamanaşımıyla örtüştüğünden, işverenin kayıt sunmama savunması çoğu dosyada zayıf kalır.
+Takograf, aracın hızını, sürüş ve duraklama sürelerini ve sürücü kartı takılıysa hangi sürücünün aracı kullandığını kaydeder. Yönetmelik m. 98/B işletene takograf kayıtlarını işyerinde beş yıl saklama yükümlülüğü yükler. Bu süre, fazla çalışma alacağındaki beş yıllık zamanaşımıyla örtüştüğünden, kanaatimizce işverenin kayıt sunmama savunması çoğu dosyada zayıf kalır.
 
 Çukurova Üniversitesi Hukuk Araştırmaları Dergisinde yayımlanan bir çalışmada aktarılan Yargıtay kararlarından şu ölçütler çıkmaktadır:
 
