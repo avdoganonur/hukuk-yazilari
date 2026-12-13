@@ -95,3 +95,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - toplu-is-sozlesmesinde-yetki-tespiti-ve-itiraz (12.12)
 - isyeri-sendika-temsilcisinin-is-guvencesi (12.12)
 - ceza-yargilamasinda-yargilamanin-yenilenmesi (12.12)
+- ozel-guvenlik-gorevlisinin-is-hukukundan-dogan-haklari (13.12)
+- is-guvenligi-uzmani-ve-isyeri-hekiminin-hukuki-durumu (13.12)
+- surucu-iscilerin-calisma-sureleri-ve-takograf (13.12)
+- hukuk-davasinda-yargilama-giderleri-ve-karsi-vekalet-ucreti (13.12)
+- belediye-ve-belediye-sirketlerinde-calisan-iscilerin-haklari (13.12)
