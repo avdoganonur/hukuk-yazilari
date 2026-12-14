@@ -2,7 +2,7 @@
 baslik: "Araç Kiralama Sözleşmesinde Hasar, Depozito ve Ek Ücret Uyuşmazlıkları"
 aciklama: "Rent a car sözleşmesinde kiracının özen ve geri verme borcu, iade tutanağı, muafiyet kayıtlarının denetimi, provizyon, ceza ve geçiş ücretleri ile usul."
 kisaca:
-  - "Araç kiralama, TBK m. 299 vd. kapsamında bir kira sözleşmesidir; kiracı bireyse aynı zamanda tüketici işlemidir."
+  - "Araç kiralama, TBK m. 299 vd. kapsamında bir kira sözleşmesidir; kiracı ticari veya mesleki olmayan amaçla hareket ediyorsa aynı zamanda tüketici işlemidir."
   - "Kiraya veren aracı geri alırken gözden geçirip eksiklikleri hemen ve yazılı bildirmezse kiracı kural olarak sorumluluktan kurtulur."
   - "Konut ve çatılı işyeri kiralarındaki güvence sınırı araç kiralamada uygulanmaz; depozito ve provizyon şartları sözleşme denetimiyle sınırlanır."
 tarih: 2026-12-14
@@ -51,7 +51,7 @@ dayanak:
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5"
 sss:
   - soru: "Araç kiralamada alınan depozitoya TBK m. 342'deki üç aylık kira sınırı uygulanır mı?"
-    cevap: "Hayır. TBK m. 342 yalnızca konut ve çatılı işyeri kiraları için güvence sınırı öngörür; m. 339 bu hükümlerin uygulama alanını konut ve çatılı işyeriyle sınırlar. Taşınır kirası olan araç kiralamada depozito ve provizyon tutarı sözleşmeyle belirlenir. Kiracı tüketiciyse bu şart 6502 m. 5, kiracı tacirse TBK m. 20 vd. çerçevesinde denetlenebilir."
+    cevap: "Hayır. TBK m. 342 yalnızca konut ve çatılı işyeri kiraları için güvence sınırı öngörür; m. 339 bu hükümleri yalnızca konut ve çatılı işyeriyle birlikte kullanımı bırakılan eşyaya genişletir. Taşınır kirası olan araç kiralamada depozito ve provizyon tutarı sözleşmeyle belirlenir. Kiracı tüketiciyse bu şart 6502 m. 5, kiracı tacirse TBK m. 20 vd. çerçevesinde denetlenebilir."
   - soru: "Araç iade edildikten günler sonra bildirilen hasar kiracıdan istenebilir mi?"
     cevap: "TBK m. 335 uyarınca kiraya veren, geri verme sırasında kiralananı gözden geçirmek ve kiracının sorumlu olduğu eksiklikleri hemen yazılı olarak bildirmek zorundadır; bildirmezse kiracı sorumluluktan kurtulur. Olağan incelemeyle anlaşılamayacak eksikliklerde sorumluluk sürer, ancak bunlar da fark edilince hemen yazılı bildirilmelidir. Kaporta çiziği veya göçük gibi göze görünen bir hasar için sonradan yapılan bildirim kanaatimizce bu istisnaya girmez."
   - soru: "Kiracı şirket olduğunda muafiyet ve hasar şartları denetlenebilir mi?"
@@ -59,7 +59,7 @@ sss:
   - soru: "Kiralama şirketinin hasar alacağı için önce arabulucuya gitmek gerekir mi?"
     cevap: "Uyuşmazlık tüketici işlemiyse ve tutar hakem heyetinin parasal sınırını aşıyorsa tüketici mahkemesinde dava açmadan önce arabulucuya başvurmak 6502 m. 73/A uyarınca dava şartıdır. Hakem heyetinin görev alanına giren uyuşmazlıklar ve hakem heyeti kararlarına itirazlar bu zorunluluğun dışındadır. Kiracı da tacir ise uyuşmazlık ticari dava niteliği taşıyabilir ve ticari davalara ilişkin arabuluculuk kuralı ayrıca değerlendirilmelidir."
 ---
-Araç kiralama dosyaları genellikle aynı yerden kopar: iade sırasında aceleyle imzalanmış bir form, birkaç gün sonra gelen hasar faturası ve kredi kartında bloke edilmiş ya da çekilmiş bir tutar. Uyuşmazlığın hukuki çerçevesi ise sanıldığından daha belirgindir. Rent a car sözleşmesi TBK m. 299 vd. anlamında bir taşınır kirasıdır; kiracı bireyse aynı zamanda 6502 sayılı Kanun kapsamında tüketici işlemidir. Hasar, depozito ve ek ücret tartışmalarının büyük kısmı, kiralananın geri verilmesine ilişkin TBK m. 334-335 ile standart sözleşme şartlarının denetimine ilişkin TBK m. 20 vd. ve 6502 m. 5'in birlikte uygulanmasıyla çözülür.
+Araç kiralama dosyaları genellikle aynı yerden kopar: iade sırasında aceleyle imzalanmış bir form, birkaç gün sonra gelen hasar faturası ve kredi kartında bloke edilmiş ya da çekilmiş bir tutar. Uyuşmazlığın hukuki çerçevesi ise sanıldığından daha belirgindir. Rent a car sözleşmesi TBK m. 299 vd. anlamında bir taşınır kirasıdır; kiracı ticari veya mesleki olmayan amaçla hareket ediyorsa aynı zamanda 6502 sayılı Kanun kapsamında tüketici işlemidir. Hasar, depozito ve ek ücret tartışmalarının büyük kısmı, kiralananın geri verilmesine ilişkin TBK m. 334-335 ile standart sözleşme şartlarının denetimine ilişkin TBK m. 20 vd. ve 6502 m. 5'in birlikte uygulanmasıyla çözülür.
 
 Bu yazı, araç kiralamaya özgü hasar, depozito ve ek ücret sorunlarına odaklanır. Haksız şart denetiminin genel ölçütleri [tüketici sözleşmesinde haksız şart yazısında](/yazilar/tuketici-sozlesmesinde-haksiz-sart/), kasko sigortacının kiracıya rücuu [kasko yazısında](/yazilar/kasko-sigortasinda-tazminat-ve-sigortacinin-rucu-hakki/), değer kaybının hesabı [araç değer kaybı yazısında](/yazilar/trafik-kazasinda-arac-deger-kaybi/), hakem heyeti ve parasal sınırlar ise [tüketici hakem heyetine başvuru yazısında](/yazilar/tuketici-hakem-heyetine-basvuru/) ayrıca işlenmiştir.
 
@@ -75,9 +75,9 @@ Ayrımın pratik sonucu şudur:
 - Kiracı tacir ya da ticari amaçla hareket ediyorsa 6502 uygulanmaz; ancak kiralama şirketinin önceden ve tek başına hazırladığı koşullar TBK m. 20 anlamında genel işlem koşuludur ve m. 21 ile m. 25 denetimine tabidir.
 - Her iki hâlde de TBK'nın kira genel hükümleri uygulanır.
 
-Konut ve çatılı işyeri kiralarına özgü hükümler araç kiralamada uygulanmaz. TBK m. 339 bu hükümlerin uygulama alanını konut ve çatılı işyeri ile bunlarla birlikte kullanımı bırakılan eşyayla sınırlar. Bu nedenle m. 342'deki güvence sınırı, depozito tartışmasında araç kiralamaya taşınamaz. Konut kirasındaki güvence rejimi [kira depozitosu yazısında](/yazilar/kira-depozitosu-guvence-bedeli/) anlatılmıştır.
+Konut ve çatılı işyeri kiralarına özgü hükümler araç kiralamada uygulanmaz. Bu hükümler TBK'nın konut ve çatılı işyeri kiralarına ayrılan bölümünde yer alır; m. 339 bunların konut ve çatılı işyeriyle birlikte kullanımı kiracıya bırakılan eşyaya da uygulanacağını öngörür; bağımsız olarak kiralanan bir araç bu kapsama girmez. Bu nedenle m. 342'deki güvence sınırı, depozito tartışmasında araç kiralamaya taşınamaz. Konut kirasındaki güvence rejimi [kira depozitosu yazısında](/yazilar/kira-depozitosu-guvence-bedeli/) anlatılmıştır.
 
-Genel hükümler içinde kiracıyı koruyan iki emredici kayıt öne çıkar. TBK m. 301'e göre kiraya veren, kiralananı kararlaştırılan tarihte sözleşmeye uygun kullanıma elverişli durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür; konut ve çatılı işyeri dışındaki kiralarda bu borcun kiracı aleyhine değiştirilebileceğine ilişkin hükümler genel işlem koşulu ile konulamaz. Lastik, fren ya da cam gibi teslim anında var olan kusurların kiracıya yüklenmesine yönelik standart kayıtlar bu engelle karşılaşır.
+Genel hükümler içinde kiracıyı koruyan emredici kayıtlardan biri teslim borcuna ilişkindir. TBK m. 301'e göre kiraya veren, kiralananı kararlaştırılan tarihte sözleşmede amaçlanan kullanıma elverişli durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür; konut ve çatılı işyeri dışındaki kiralarda bu borcun kiracı aleyhine değiştirilebileceğine ilişkin hükümler genel işlem koşulu ile konulamaz. Lastik, fren ya da cam gibi teslim anında var olan kusurların kiracıya yüklenmesine yönelik standart kayıtlar bu engelle karşılaşır.
 
 ## Kiracının özen borcu ve aracı geri verme borcu
 
@@ -138,7 +138,7 @@ Hasarlı iade edilen araçta kiralama şirketi onarım bedelinin yanında değer
 
 Mahrumiyet zararı somut olarak ispat edilmelidir. Kiralama şirketi bakımından bu zarar, onarım süresince araç kiraya verilebilecek olsaydı elde edilecek gelirdir. Kanaatimizce filoda aynı sınıftan boşta bekleyen araçların bulunduğu dönemde, şirketin hasarlı araç yüzünden bir kiralamayı kaçırdığını ispat etmesi gerekir; yalnızca günlük liste fiyatı ile onarım gün sayısının çarpılması yeterli değildir. Filo doluluk kayıtları ve o dönemde geri çevrilen rezervasyonlar bu ispatın araçlarıdır. Onarım süresinin de makul ölçüde olması gerekir; servis kaynaklı uzayan beklemelerin kiracıya yansıtılması tartışmalıdır.
 
-Hasar kiralama şirketinin kasko sigortacısı tarafından ödenmişse ilişki değişir. Sigortacı ödediği ölçüde sigortalının haklarına halef olur ve kiracıya rücu edebilir; kiralama sözleşmesinde satın alınmış güvence paketinin bu rücuya etkisi ve kiracının poliçe karşısındaki konumu [kasko yazısında](/yazilar/kasko-sigortasinda-tazminat-ve-sigortacinin-rucu-hakki/) incelenmiştir. Burada yalnızca şunu belirtmek gerekir: kiralama şirketi hasarı kaskodan tahsil etmişse aynı hasar için kiracıdan ayrıca onarım bedeli isteyemez. Kanaatimizce şirketin kiracıya yönelttiği talepte kaskodan tahsilat yapılıp yapılmadığının sorulması ve ödeme belgelerinin istenmesi bu nedenle zorunludur.
+Hasar kiralama şirketinin kasko sigortacısı tarafından ödenmişse ilişki değişir. Sigortacı ödediği ölçüde sigortalının haklarına halef olur ve şartları varsa kiracıya rücu edebilir; kiralama sözleşmesinde satın alınmış güvence paketinin bu rücuya etkisi ve kiracının poliçe karşısındaki konumu [kasko yazısında](/yazilar/kasko-sigortasinda-tazminat-ve-sigortacinin-rucu-hakki/) incelenmiştir. Burada yalnızca şunu belirtmek gerekir: kiralama şirketi hasarı kaskodan tahsil etmişse aynı hasar için kiracıdan ayrıca onarım bedeli isteyemez. Kanaatimizce şirketin kiracıya yönelttiği talepte kaskodan tahsilat yapılıp yapılmadığının sorulması ve ödeme belgelerinin istenmesi bu nedenle zorunludur.
 
 ## Usul
 
