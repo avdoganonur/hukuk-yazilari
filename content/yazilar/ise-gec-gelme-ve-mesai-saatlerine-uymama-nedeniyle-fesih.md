@@ -5,7 +5,7 @@ kisaca:
   - "Geç gelme ve erken çıkma devamsızlık değildir; iş görme borcunun eksik ifası olarak 25/II-(g) dışında değerlendirilir."
   - "25/II-(h) ancak görevin hatırlatılmasına rağmen yapılmamakta ısrar edilmesi hâlinde uygulanır; tek ihlal yetmez."
   - "Sık ve uyarıya rağmen süren gecikme kural olarak geçerli nedendir; savunma alınmadan fesih yapılamaz."
-  - "Mesai takibinde biyometrik veri kullanılması, Kurulun 2026/921 sayılı ilke kararına göre açık rıza olsa bile ölçüsüzdür."
+  - "Mesai takibinde biyometrik veri kullanılması, Kişisel Verileri Koruma Kurulunun 2026/921 sayılı ilke kararına göre açık rıza olsa bile ölçüsüzdür."
 tarih: 2026-12-14
 alan: is-hukuku
 dayanak:
@@ -116,7 +116,7 @@ Ulaşım gecikmeleri bakımından öğretide, trafik yoğunluğunun nadir gecikm
 
 Telafi bakımından m. 64, işçinin talebiyle izin verilmesi hâlinde çalışılmayan süreler için iki ay içinde telafi çalışması yaptırılmasına imkân tanır; telafi çalışması günde üç saatten fazla olamaz ve tatil günlerinde yaptırılamaz. Kanaatimizce işverenin izniyle geç başlanan süre telafi kapsamına alınabilir; izinsiz gecikme ise telafi kurumuyla meşrulaşmaz.
 
-Ücret yönünden iki kurum ayrılmalıdır. m. 38'e göre işveren toplu iş sözleşmesi veya iş sözleşmesinde gösterilmiş sebepler dışında işçiye ücret kesme cezası veremez. Kanaatimizce gecikilen süreye isabet eden ücretin ödenmemesi ise edimin karşılığının ödenmemesidir; ceza niteliği taşımaz, ancak fiilen çalışılmayan süreyi aşamaz. Uygulamada da bir saatlik gecikme için iki saatlik kesinti yapılamayacağı vurgulanmaktadır. Gecikmeden fazla kesinti m. 38'e tabidir; şartları ve aylık sınırı [ücret kesme yazısındadır](/yazilar/ucret-kesme-cezasi-ve-ucretin-odenmesi/). Kanaatimizce aynı gecikme için hem ücret kesme cezası verilip hem fesih yapılması, aynı fiile iki yaptırım tartışmasını doğurur.
+Ücret yönünden iki kurum ayrılmalıdır. m. 38'e göre işveren toplu iş sözleşmesi veya iş sözleşmesinde gösterilmiş sebepler dışında işçiye ücret kesme cezası veremez. Kanaatimizce gecikilen süreye isabet eden ücretin ödenmemesi ise edimin karşılığının ödenmemesidir; ceza niteliği taşımaz, ancak fiilen çalışılmayan süreyi aşamaz. Gecikmeden fazla kesinti m. 38'e tabidir; şartları ve aylık sınırı [ücret kesme yazısındadır](/yazilar/ucret-kesme-cezasi-ve-ucretin-odenmesi/). Kanaatimizce aynı gecikme için hem ücret kesme cezası verilip hem fesih yapılması, aynı fiile iki yaptırım tartışmasını doğurur.
 
 ## Usul
 
@@ -144,4 +144,4 @@ Telafi bakımından m. 64, işçinin talebiyle izin verilmesi hâlinde çalış�
 
 Sık yapılan hatalar şunlardır: gecikmeleri toplayıp 25/II-(g)'ye dayanmak, tek ihlal veya tek ihtar sonrasında 25/II-(h) ile derhal fesih yapmak, ihtar vermeden ve savunma almadan bildirimli fesih yapmak, gecikmeden fazla ücret kesip ardından aynı fiile fesih bağlamak, biyometrik kayda tek başına dayanmak.
 
-Karşı tarafın muhtemel savunmaları işçi yönünden; gecikmenin işverenin servisinden veya sözlü izinden kaynaklandığı, mesai saatinin hiç tebliğ edilmediği, kayıtların hatalı olduğu, diğer çalışanlara aynı işlemin yapılmadığıdır. İşveren yönünden ise işyerinde otuzdan az işçi bulunduğu veya işçinin altı aylık kıdemi olmadığı, gecikmelerin iş düzenini bozduğu ve uyarılara rağmen sürdüğü ileri sürülür. Mazeret iddiasında öğretide aktarılan kararlarda, işçinin yöneticisine haber verdiği iddiasını ispatlayamaması hâlinde mazeretin kabul edilmediği görülmektedir; işçi vekili bu nedenle izin veya bildirim yazışmalarını delil listesine eklemelidir.
+Karşı tarafın muhtemel savunmaları işçi yönünden; gecikmenin işverenin servisinden veya sözlü izinden kaynaklandığı, mesai saatinin hiç tebliğ edilmediği, kayıtların hatalı olduğu, diğer çalışanlara aynı işlemin yapılmadığıdır. İşveren yönünden ise işyerinde otuzdan az işçi bulunduğu veya işçinin altı aylık kıdemi olmadığı, gecikmelerin iş düzenini bozduğu ve uyarılara rağmen sürdüğü ileri sürülür. Mazeret iddiasında öğretide aktarılan bir kararda, işçinin yöneticisine haber verdiği iddiasını ispatlayamaması üzerine mazeretin kabul edilmediği görülmektedir; işçi vekili bu nedenle izin veya bildirim yazışmalarını delil listesine eklemelidir.
