@@ -7,6 +7,7 @@ kisaca:
   - "7589 sayılı Kanunla belirsiz alacak davası kaldırıldı; kısmi davada talep bir defaya mahsus tahkikat sonuna kadar artırılabilir."
   - "Fazla çalışma ücreti alacağında zamanaşımı beş yıldır ve arabuluculuk süresince durur."
 tarih: 2026-11-05
+guncelleme: 2026-12-14
 alan: is-hukuku
 dayanak:
   - ad: "4857 sayılı İş Kanunu m. 41"
@@ -84,7 +85,7 @@ Genel bakımdan çalışma süresi haftada en çok kırk beş saattir; aksi kara
 
 m. 41'e göre haftalık kırk beş saati aşan çalışma fazla çalışmadır ve her saati normal saat ücretinin yüzde elli fazlasıyla ödenir. Sözleşmeyle haftalık süre kırk beş saatin altında belirlenmişse, bu süreyi aşıp kırk beş saate kadar yapılan çalışmalar fazla sürelerle çalışmadır ve zam yüzde yirmi beştir. Denkleştirme uygulanan işyerinde ortalama normal haftalık süreyi aşmadıkça bazı haftalarda kırk beş saatin geçilmesi fazla çalışma sayılmaz. Bu nedenle davalı işveren denkleştirme savunması yaptığında, denkleştirme anlaşmasının ve hangi dönem için uygulandığının belgelenmesi gerekir.
 
-Fazla saatlerle çalışmak için işçinin onayı alınmalıdır ve fazla çalışmanın toplamı bir yılda iki yüz yetmiş saati geçemez (m. 41). Fazla Çalışma ve Fazla Sürelerle Çalışma Yönetmeliği m. 9 onayın yazılı olmasını, iş sözleşmesi yapılırken ya da ihtiyaç doğduğunda alınıp özlük dosyasında saklanmasını ister; işçi onayını otuz gün önceden yazılı bildirimle geri alabilir. Onay alınmaması m. 102/c uyarınca idari para cezası gerektirir. Kanunda onaysız yapılan ya da 270 saati aşan çalışmanın karşılığının ödenmeyeceğine dair bir hüküm yoktur; m. 41 her saat fazla çalışma için zamlı ücret öngörür. Gece çalışmasında ve sağlık nedenine dayalı kısa süreli işlerde fazla çalışma yaptırılamayacağı da aynı maddededir.
+Fazla saatlerle çalışmak için işçinin onayı alınmalıdır ve fazla çalışmanın toplamı bir yılda iki yüz yetmiş saati geçemez (m. 41). Fazla Çalışma ve Fazla Sürelerle Çalışma Yönetmeliği m. 9 onayın yazılı olmasını, iş sözleşmesi yapılırken ya da ihtiyaç doğduğunda alınıp özlük dosyasında saklanmasını ister; işçi onayını otuz gün önceden yazılı bildirimle geri alabilir. Onay alınmaması m. 102/c uyarınca idari para cezası gerektirir. Kanunda onaysız yapılan ya da 270 saati aşan çalışmanın karşılığının ödenmeyeceğine dair bir hüküm yoktur; m. 41 her saat fazla çalışma için zamlı ücret öngörür. Sağlık kuralları gereğince günde ancak yedi buçuk saat veya daha az çalışılması gereken işlerde ve gece çalışmasında kural olarak fazla çalışma yaptırılamayacağı ise Fazla Çalışma ve Fazla Sürelerle Çalışma Yönetmeliği m. 7'de düzenlenmiştir.
 
 İşçi isterse zamlı ücret yerine fazla çalıştığı her saat için bir saat otuz dakika, fazla sürelerle çalıştığı her saat için bir saat on beş dakika serbest zaman kullanabilir. Serbest zaman altı ay içinde, çalışma süreleri içinde ve ücrette kesinti olmadan kullanılır. Serbest zamanın kullandırıldığı savunması, ödeme savunması niteliğindedir ve işverence ispat edilmelidir. Konunun ayrıntısı [fazla mesai ve serbest zaman yazımızdadır](/yazilar/fazla-mesai-ucreti-ve-serbest-zaman/).
 
