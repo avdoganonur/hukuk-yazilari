@@ -47,7 +47,7 @@ m. 91'e göre Devlet, çalışma hayatı ile ilgili mevzuatın uygulanmasını i
 - Cumhurbaşkanlığı İletişim Merkezi (CİMER),
 - teftiş sırasında doğrudan iş müfettişine başvuru.
 
-Kanal seçimi sonuç doğurmaz; belirleyici olan başvurunun konusudur. m. 91'in güncel metnine göre işçilerin kanun, iş ve toplu iş sözleşmesinden doğan bireysel alacaklarına ilişkin başvuruları üzerine iş sözleşmesi devam ettiği sürece işlem yapılabilir. Uygulamada en çok karıştırılan nokta budur: işten çıkarıldıktan sonra kıdem, ihbar ya da ücret alacağı için yapılan şikâyet müfettiş incelemesine konu olmaz. Öğretide, 6111 sayılı Kanun döneminde sözleşmesi sona eren işçilerin alacak şikâyetlerini idari birimlerin inceleyebildiği, sonraki düzenlemeyle bu yolun kapatılıp işçinin arabuluculuğa yönlendirildiği aktarılmaktadır. Bu nedenle eski kaynaklarda anlatılan "bölge müdürlüğünde alacak incelemesi" bugünkü metne göre okunmamalıdır.
+Kanal seçimi sonuç doğurmaz; belirleyici olan başvurunun konusudur. 7036 sayılı Kanunla değişik m. 91/2'ye göre işçilerin kanun, iş ve toplu iş sözleşmesinden doğan bireysel alacaklarına ilişkin başvuruları üzerine iş sözleşmesi devam ettiği sürece işlem yapılabilir. Uygulamada en çok karıştırılan nokta budur: işten çıkarıldıktan sonra kıdem, ihbar ya da ücret alacağı için yapılan şikâyet müfettiş incelemesine konu olmaz. Öğretide, 6111 sayılı Kanun döneminde sözleşmesi sona eren işçilerin alacak şikâyetlerini idari birimlerin inceleyebildiği, 7036 sayılı Kanunla bu yolun kapatılıp işçinin arabuluculuğa yönlendirildiği aktarılmaktadır. Bu nedenle eski kaynaklarda anlatılan "bölge müdürlüğünde alacak incelemesi" bugünkü metne göre okunmamalıdır.
 
 Kanaatimizce bireysel alacak dışındaki ihbarlar bu sınıra tabi değildir. Kayıt dışı çalıştırma, iş sağlığı ve güvenliği, çalışma süreleri gibi işyerinin genel uygulamasına ilişkin aykırılıklar, sözleşmesi sona ermiş bir işçinin ihbarıyla da teftişe konu olabilir. Kanaatimizce sözleşmesi sona ermiş işçinin vekili, şikâyet metnini bireysel alacak talebi olarak değil, işyerindeki genel aykırılığın ihbarı olarak kurarsa inceleme yapılmasının önü açık kalır; ancak bu inceleme işçinin kendi alacağını tahsil yolu değildir.
 
@@ -79,7 +79,7 @@ Alt işveren ilişkisinde müfettişin muvazaa tespiti ve buna karşı otuz iş 
 
 m. 18/3 hiçbir surette geçerli sebep oluşturmayan hâlleri sayar. (c) bendi şöyledir: "Mevzuattan veya sözleşmeden doğan haklarını takip veya yükümlülüklerini yerine getirmek için işveren aleyhine idari veya adli makamlara başvurmak veya bu hususta başlatılmış sürece katılmak." Bentte "şikâyet" kelimesi geçmez; korunan davranış idari veya adli makama başvurudur. ALO 170, CİMER veya il müdürlüğü başvurusu bu kapsamdadır.
 
-Bendin ikinci kısmı da uygulamada önemlidir. Kanaatimizce başkasının şikâyeti üzerine başlatılan teftişte müfettişe ifade veren işçi de "başlatılmış sürece katılmak" kapsamında korunur. Aynı şekilde başvurunun haklı çıkması şart değildir; koruma başvurunun mevzuattan veya sözleşmeden doğan hakların takibi amacıyla yapılmasına bağlıdır. Ancak kanaatimizce gerçeğe aykırı olduğunu bile bile yapılan ihbar bu korumadan yararlanamaz ve ayrıca davranış kaynaklı bir fesih tartışması doğurabilir.
+Bendin ikinci kısmı da uygulamada önemlidir. Kanaatimizce başkasının şikâyeti üzerine başlatılan teftişte müfettişe ifade veren işçi de "başlatılmış sürece katılmak" kapsamında korunur. Aynı şekilde kanaatimizce başvurunun haklı çıkması şart değildir; koruma başvurunun mevzuattan veya sözleşmeden doğan hakların takibi amacıyla yapılmasına bağlıdır. Ancak kanaatimizce gerçeğe aykırı olduğunu bile bile yapılan ihbar bu korumadan yararlanamaz ve ayrıca davranış kaynaklı bir fesih tartışması doğurabilir.
 
 İspat yükü m. 20/2'de bölünmüştür. Feshin geçerli sebebe dayandığını işveren ispat eder; işçi feshin başka bir sebebe, yani şikâyete dayandığını ileri sürüyorsa bunu ispatla yükümlüdür. Uygulamada bu ispat çoğunlukla dolaylı delillerle yapılır:
 
@@ -90,7 +90,7 @@ Bendin ikinci kısmı da uygulamada önemlidir. Kanaatimizce başkasının şik�
 
 İşveren bildirimde gösterdiği gerçek ve geçerli bir sebebi ispat ederse, şikâyetin varlığı feshi tek başına geçersiz kılmaz. Bu nedenle işçi vekili, şikâyet ile fesih arasındaki bağı kurarken işverenin gösterdiği sebebin geçerliliğine de ayrıca itiraz etmelidir. İş güvencesinin şartları ve süreleri [işe iade davası yazısında](/yazilar/ise-iade-davasi-sartlar-ve-sureler/) işlenmiştir.
 
-İşçi iş güvencesi kapsamında değilse geçerli sebep denetimi yapılmaz; şikâyet üzerine yapılan fesih fesih hakkının kötüye kullanılması olarak değerlendirilir ve [kötüniyet tazminatı](/yazilar/kotu-niyet-tazminati/) gündeme gelir.
+İşçi iş güvencesi kapsamında değilse geçerli sebep denetimi yapılmaz; şikâyet üzerine yapılan fesih, fesih hakkının kötüye kullanılması olarak değerlendirilebilir ve [kötüniyet tazminatı](/yazilar/kotu-niyet-tazminati/) gündeme gelir.
 
 ## İşçilik alacakları, zamanaşımı ve arabuluculuk
 
@@ -103,7 +103,7 @@ Sözleşmesi devam eden işçi açısından iki yol birlikte yürüyebilir. İş
 ## Usul
 
 - Müfettiş tutanağına itiraz: Görevli mahkeme iş mahkemesidir. Süre otuz gündür ve raporun bütün hâlinde tebliğinden işler; aktarılan kararlarda bu süre hak düşürücü olarak nitelendirilmektedir. Husumet denetimin türüne göre Bakanlığa veya Bakanlıkla birlikte şikâyetçi işçiye yöneltilir.
-- İşe iade: Fesih bildiriminin tebliğinden itibaren bir ay içinde arabulucuya başvuru, anlaşma sağlanamazsa son tutanaktan itibaren iki hafta içinde dava (m. 20/1). Görev ve yetki 7036 m. 6'ya göre belirlenir.
+- İşe iade: Fesih bildiriminin tebliğinden itibaren bir ay içinde arabulucuya başvuru, anlaşma sağlanamazsa son tutanaktan itibaren iki hafta içinde dava (m. 20/1). Görev 7036 m. 5'e, yetki m. 6'ya göre belirlenir.
 - Alacak davası: Arabuluculuk dava şartıdır (7036 m. 3/1); şikâyet zamanaşımını kesmez, arabuluculuk başvurusu durdurur.
 - Harç: Harcın türü ve tutarı dava tarihinde yürürlükte olan Harçlar Kanunu tarifesine göre belirlenir; tutarlar her yıl yeniden belirlenir.
 - İspat: Şikâyet nedeniyle fesih iddiasını işçi ispat eder (m. 20/2); müfettiş tutanakları aksi kanıtlanıncaya kadar geçerlidir (m. 92).
