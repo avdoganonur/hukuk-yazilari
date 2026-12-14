@@ -100,3 +100,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - surucu-iscilerin-calisma-sureleri-ve-takograf (13.12)
 - hukuk-davasinda-yargilama-giderleri-ve-karsi-vekalet-ucreti (13.12)
 - belediye-ve-belediye-sirketlerinde-calisan-iscilerin-haklari (13.12)
+- iscinin-bakanliga-sikayeti-ve-is-teftisi (14.12)
+- fesih-bildiriminin-teblig-edilmesi-ve-ispati (14.12)
+- ise-gec-gelme-ve-mesai-saatlerine-uymama-nedeniyle-fesih (14.12)
+- arac-kiralama-sozlesmesinde-hasar-ve-depozito (14.12)
+- ise-giriste-imzalatilan-bos-senet-ve-istifa-dilekcesi (14.12)
