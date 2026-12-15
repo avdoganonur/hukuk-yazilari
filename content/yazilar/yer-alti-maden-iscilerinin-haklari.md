@@ -44,6 +44,9 @@ dayanak:
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7036&MevzuatTur=1&MevzuatTertip=5"
   - ad: "7036 sayılı İş Mahkemeleri Kanunu m. 6"
     not: "İş mahkemesinde yetki"
+  - ad: "6100 sayılı Hukuk Muhakemeleri Kanunu m. 109"
+    not: "Kısmi dava; dördüncü fıkra ile bir defaya mahsus talep artırımı"
+    baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5"
 sss:
   - soru: "Maden işletmesinin yer üstünde çalışan işçisi de yüzde yüz zamdan ve otuz yedi buçuk saat sınırından yararlanır mı?"
     cevap: "Hayır. 4857 m. 41 ve 63'teki özel rejim yer altı maden işlerinde çalışan işçiler içindir. Aynı işletmenin lavvar, atölye, idari bina gibi yer üstü birimlerinde çalışan işçiye genel kurallar, yani haftalık kırk beş saat ve yüzde elli zam uygulanır. Dönem dönem yer altına inen işçide kanaatimizce hangi sürenin hangi rejime tabi olduğu fiilî görev kayıtlarıyla ayrıca ortaya konmalıdır."
@@ -103,7 +106,7 @@ Yıllık izin bakımından 4857 m. 53'e eklenen cümleye göre yer altı işleri
 
 5510 m. 40'a göre maden ocakları (elementer cıva bulunduğu saptanan cıva maden ocakları hariç), kanalizasyon ve tünel yapımı gibi yer altında yapılan işlerde çalışan sigortalıların her 360 gün için 180 gün fiili hizmet süresi zammı hizmet süresine eklenir; 360 günden eksik süreler orantılı hesaplanır. Bu kalemde zammın yaş haddinden indirilmesinde süre sınırı uygulanmaz. Zammın yaş haddinden indirilebilmesi için ölüm ve malullük hâlleri dışında en az 1.800 gün bu işlerde çalışılmış olması gerekir.
 
-Zam, sigortalının bu işlerde fiilen çalışmasına ve işin risklerine maruz kalmasına bağlıdır. Ancak 6552 sayılı Kanunla yapılan düzenlemeyle yer altı maden işçileri yönünden yıllık izin, hastalık izni, hafta tatili, genel tatiller ile eğitim ve vardiya öncesi-sonrası hazırlık süreleri de bu hesapta dikkate alınır. Bu ayrım yalnız yer altı işleri için geçerlidir ve diğer fiili hizmet süresi zammı kalemlerine taşınmamalıdır.
+Zam, sigortalının bu işlerde fiilen çalışmasına ve işin risklerine maruz kalmasına bağlıdır. Ancak 6552 sayılı Kanunla yapılan düzenlemeyle yer altı işleri yönünden yıllık izin, hastalık izni, hafta tatili, genel tatiller ile eğitim ve vardiya öncesi-sonrası hazırlık süreleri de bu hesapta dikkate alınır. Bu ayrım yalnız yer altı işleri için geçerlidir ve diğer fiili hizmet süresi zammı kalemlerine taşınmamalıdır.
 
 Fiili hizmet süresi zammı bir işçilik alacağı değil, sigortalılık süresine ilişkin bir haktır. Bu nedenle işverenin bildirimde yanlış meslek kodu ya da işyeri kodu kullanması hâlinde mesele, ücret alacağı davasıyla değil, Kuruma başvuru ve gerekirse hizmet tespiti niteliğinde bir davayla çözülür. Kanaatimizce işçi vekili, alacak davası hazırlarken SGK hizmet dökümündeki fiili hizmet kodlarını da kontrol etmeli ve eksik bildirimi ayrı bir talep olarak ele almalıdır.
 

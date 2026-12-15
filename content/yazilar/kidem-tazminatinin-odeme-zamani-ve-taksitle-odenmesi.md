@@ -61,7 +61,7 @@ Bu yazı ödeme zamanına, taksit anlaşmasına ve ödemenin ispatına odaklanı
 
 TBK m. 90'a göre ifa zamanı taraflarca kararlaştırılmamışsa veya hukuki ilişkinin özelliğinden anlaşılmıyorsa her borç doğumu anında muaccel olur. Kıdem tazminatı, iş sözleşmesinin 1475 m. 14'te sayılan bir hâlle sona ermesiyle doğar. Kanun ayrıca bir ödeme günü öngörmediğinden borç, sona erme anında muacceldir. İşverenin "bordro dönemi sonunda", "hesaplar kapanınca" ya da "SGK işlemleri tamamlanınca" ödeme yapacağına dair iç uygulaması bu sonucu değiştirmez.
 
-1475 m. 14/11 bu muacceliyetin sonucunu doğrudan bağlar: kıdem tazminatının zamanında ödenmemesi hâlinde açılacak davada hâkim, gecikme süresi için ödenmeyen süreye göre mevduata uygulanan en yüksek faizin ödenmesine hükmeder. Faiz başlangıcı kanundan doğduğu için ihtar aranmaz; başlangıç fesih tarihidir. Çalışma ve Toplum dergisinin karar arşivinde yayımlanan bir kararda, emeklilik nedeniyle ayrılmada faiz başlangıcının, işçinin emekliliğe hak kazandığını gösteren belgeyi işverene verdiği tarih olduğu, belge işverene bildirilmemişse dava ya da takip tarihinin esas alınacağı belirtilmektedir. Kanaatimizce bu, muacceliyetin belgenin işverene ulaşmasına bağlanmasının doğal sonucudur; işveren hakkın doğduğunu bilmeden temerrüde düşürülemez.
+1475 m. 14/11 bu muacceliyetin sonucunu doğrudan bağlar: kıdem tazminatının zamanında ödenmemesi hâlinde açılacak davada hâkim, gecikme süresi için ödenmeyen süreye göre mevduata uygulanan en yüksek faizin ödenmesine hükmeder. Faiz başlangıcı kanundan doğduğu için ihtar aranmaz; başlangıç fesih tarihidir.
 
 Oranın nasıl belirlendiği ve kısmi davada artırılan kısma faiz yürütülmesi gibi konular faiz yazısında anlatılmıştır. Bu yazının konusu bakımından önemli olan, ödemenin her gecikmesinin işçi lehine kendiliğinden faiz doğurduğu ve bu yüzden taksit anlaşmasının, işveren açısından aslında bir vade erteleme talebi olduğudur.
 
@@ -105,7 +105,7 @@ Bir hususa da dikkat edilmelidir. Arabuluculukta kararlaştırılan tutar, işç
 
 Ödemenin ispat yükü, ödeme savunmasında bulunan işverendedir. Ödeme bir itfa işlemidir ve HMK m. 200 uyarınca belli bir değeri aşan hukuki işlemler gibi itfa amacıyla yapılan işlemler de senetle ispat edilir. Senetle ispat sınırı yeniden değerleme ile değiştiğinden tutar burada yazılmamıştır; kıdem tazminatı tutarları uygulamada bu sınırı çoğu zaman aşar. Dolayısıyla işverenin "tazminat elden ödendi" savunması, işçinin açık muvafakati olmadıkça tanıkla kanıtlanamaz.
 
-Banka kaydı, ödemenin yapıldığını ve tarihini gösteren en güçlü delildir. Ancak hesap hareketinin açıklamasında ödemenin niteliği yazılmamışsa, yatırılan tutarın kıdem tazminatı mı yoksa ücret, ikramiye ya da başka bir kalem mi olduğu tartışılır. Bankadan yapılan ödemenin niteliğinin açıklamada gösterilmesi ve ücret ödemelerinde banka zorunluluğu [ücret hesap pusulası ve bankadan ödeme yazısında](/yazilar/ucret-hesap-pusulasi-ve-bankadan-odeme/) ele alınmıştır. Kanaatimizce kıdem tazminatı, bu düzenlemedeki "bu nitelikteki her türlü istihkak" ifadesi kapsamında değerlendirilmelidir.
+Banka kaydı, ödemenin yapıldığını ve tarihini gösteren en güçlü delildir. Ancak hesap hareketinin açıklamasında ödemenin niteliği yazılmamışsa, yatırılan tutarın kıdem tazminatı mı yoksa ücret, ikramiye ya da başka bir kalem mi olduğu tartışılır. Bankadan yapılan ödemenin niteliğinin açıklamada gösterilmesi ve ücret ödemelerinde banka zorunluluğu [ücret hesap pusulası ve bankadan ödeme yazısında](/yazilar/ucret-hesap-pusulasi-ve-bankadan-odeme/) ele alınmıştır. Kanaatimizce kıdem tazminatı, bu düzenlemedeki "bu nitelikteki her çeşit istihkak" ifadesi kapsamında değerlendirilmelidir.
 
 İşçinin imzasını taşıyan bordro ya da makbuz kısmi ödemenin ispatında kullanılır. Burada TBK m. 420/3 belirleyicidir: hakkın gerçek tutarda ödendiğini göstermeyen ibra sözleşmeleri veya ibra beyanı içeren ödeme belgeleri, yalnızca içerdikleri miktarla sınırlı olarak makbuz hükmündedir ve bu sonuç için de ödemenin banka aracılığıyla yapılmış olması gerekir. Buna göre elden ödeme yapılıp "kıdem tazminatımı aldım, ibra ederim" yazılı bir belge alınmışsa, bu belge ne ibra ne de m. 420/3 anlamında makbuz sonucu doğurur. Kanaatimizce belge, genel ispat kuralları çerçevesinde ödemenin yazılı delili olarak değerlendirilebilir; ancak içerdiği vazgeçme beyanı hükümsüz kalır.
 
@@ -113,9 +113,9 @@ Taksitli ödemelerde her taksidin ayrı dekontla, açıklamasında "kıdem tazmi
 
 ## Kesintiler: gelir vergisi istisnası ve damga vergisi
 
-Kıdem tazminatı, 193 sayılı Gelir Vergisi Kanunu m. 25/7 uyarınca gelir vergisinden istisnadır. Gelir İdaresi Başkanlığının 13.12.2023 tarihli özelgesinde istisnanın, en yüksek devlet memuruna ödenen azami emekli ikramiyesi kadarlık kısım için uygulanacağı, bunu aşan kısmın ücret olarak vergilendirileceği belirtilmektedir. Bu sınır dönemsel olarak değiştiğinden tutar yazılmamıştır; tavanın kendisi [kıdem tazminatı tavanı yazısında](/yazilar/kidem-tazminati-tavani/) ele alınmıştır.
+Kıdem tazminatı, 193 sayılı Gelir Vergisi Kanunu m. 25/7 uyarınca gelir vergisinden istisnadır. Gelir İdaresi Başkanlığı Ankara Vergi Dairesi Başkanlığının 13.12.2023 tarihli özelgesinde istisnanın, en yüksek devlet memuruna ödenen azami emekli ikramiyesi kadarlık kısım için uygulanacağı, bunu aşan kısmın ücret olarak vergilendirileceği belirtilmektedir. Bu sınır dönemsel olarak değiştiğinden tutar yazılmamıştır; tavanın kendisi [kıdem tazminatı tavanı yazısında](/yazilar/kidem-tazminati-tavani/) ele alınmıştır.
 
-Bakanlık el kitabına göre kanuni sınırlar içinde ödenen kıdem tazminatından yalnızca damga vergisi kesilir. Aynı özelgede, aynı aya ait maaş ile kıdem tazminatı ayrı kâğıtlarda düzenlenmişse, maaş için tamamı kullanılmayan asgari ücret damga vergisi istisnasının kalanının, o ayın istisna tutarını aşmamak üzere tazminata uygulanabileceği kabul edilmiştir. Oran ve istisna tutarı ödeme tarihindeki mevzuata göre belirlendiğinden burada rakam verilmemiştir.
+Bakanlık el kitabında kıdem tazminatından yalnızca damga vergisi kesildiği belirtilir; bu, gelir vergisi istisnası sınırı içinde kalan kısım için geçerlidir. Aynı özelgede, aynı aya ait maaş ile kıdem tazminatı ayrı kâğıtlarda düzenlenmişse, maaş için tamamı kullanılmayan asgari ücret damga vergisi istisnasının kalanının, o ayın istisna tutarını aşmamak üzere tazminata uygulanabileceği kabul edilmiştir. Oran ve istisna tutarı ödeme tarihindeki mevzuata göre belirlendiğinden burada rakam verilmemiştir.
 
 Uyuşmazlık bakımından önemli olan nokta, davada ve takipte kıdem tazminatının brüt tutar üzerinden istenmesidir. Kesinti, ödeme sırasında işverence yapılır. Taksitli ödemelerde ise kanaatimizce her taksitte yapılan kesintinin bordroda ayrıca gösterilmesi, sonradan ödenen ve ödenmeyen kısmın hesabını kolaylaştırır. Brüt tutar ile bankaya yatan net tutar arasındaki farkın tamamını "eksik ödeme" saymak, bilirkişi hesabında sık görülen bir hatadır.
 
@@ -140,7 +140,7 @@ Dosyada bulunması gerekenler:
 - Her taksit için banka dekontu ve açıklama satırı.
 - Ödeme dönemlerine ait bordrolar ve kesinti dökümü.
 - Faiz hakkının saklı tutulduğunu gösteren yazılı bildirim, ihtarname ya da makbuz kaydı.
-- Fesih bildirimi ve SGK işten ayrılış kaydı; emeklilik nedeniyle ayrılmada belgenin işverene verildiği tarih.
+- Fesih bildirimi ve SGK işten ayrılış kaydı.
 
 Sık yapılan hatalar şunlardır: taksit anlaşmasına muacceliyet kaydı konulmaması, arabuluculuk belgesinde eda hükmü yerine yalnızca mutabakat ifadesi kullanılması, son taksit ödenirken faiz hakkının saklı tutulmaması, taksit belgesine genel ibra cümlesi eklenip diğer alacakların da bununla sona erdiğinin varsayılması, net ödemenin brüt alacakla karşılaştırılması.
 
