@@ -31,7 +31,7 @@ dayanak:
     not: "Linyit ve taşkömürü çıkarılan işyerlerinde yer altı işçisinin ücretinin asgari ücretin iki katından az olamaması"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3213&MevzuatTur=1&MevzuatTertip=5"
   - ad: "3213 sayılı Maden Kanunu m. Ek 7"
-    not: "Rödovans sözleşmeleri; yer altı kömür işletmelerinde üretime yönelik rödovans yasağı ve rödovansçının sorumluluğu"
+    not: "Rödovans sözleşmeleri; yer altı kömür işletmelerinde üretime yönelik rödovans yasağı"
   - ad: "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu m. 40"
     not: "Yer altında yapılan maden işlerinde her 360 gün için 180 gün fiili hizmet süresi zammı"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5510&MevzuatTur=1&MevzuatTertip=5"
@@ -82,7 +82,7 @@ Tablodan iki sonuç çıkar. Birincisi, izin ilavesi ve kıdem şartı istisnas�
 
 4857 m. 63/1'e göre yer altı maden işlerinde çalışan işçilerin çalışma süresi günde en çok yedi buçuk, haftada en çok otuz yedi buçuk saattir. Bu cümle 6552 sayılı Kanunla günde altı, haftada otuz altı saat olarak eklenmiş, 6645 sayılı Kanunla bugünkü hâline getirilmiştir. 2015 öncesi dönemlere ilişkin alacaklarda, hangi tarihte hangi sınırın uygulanacağı bu nedenle ayrıca kontrol edilmelidir.
 
-Çalışma süresinin hesabında m. 66/1-(a) belirleyicidir: madenlerde ve yer altında yapılan işlerde işçilerin kuyulara, dehlizlere veya asıl çalışma yerlerine inmeleri, girmeleri ve oralardan çıkmaları için gereken süreler çalışma süresinden sayılır. Uygulamada işverenin puantajı çoğu zaman "ocakta geçen süre" ile değil, aynanın başında geçen süreyle tutar. İşçi vekilinin ilk işi, inme-çıkma, kafes bekleme ve yer altında yürüme sürelerinin hesaba katılıp katılmadığını tespit etmektir.
+Çalışma süresinin hesabında m. 66/1-(a) belirleyicidir: madenlerde, taş ocaklarında ya da yer altında veya su altında çalışılan işlerde işçilerin kuyulara, dehlizlere veya asıl çalışma yerlerine inmeleri, girmeleri ve oralardan çıkmaları için gereken süreler çalışma süresinden sayılır. Uygulamada işverenin puantajı çoğu zaman "ocakta geçen süre" ile değil, aynanın başında geçen süreyle tutar. İşçi vekilinin ilk işi, inme-çıkma, kafes bekleme ve yer altında yürüme sürelerinin hesaba katılıp katılmadığını tespit etmektir.
 
 4857 m. 41'e eklenen fıkralar uyarınca yer altında maden işlerinde çalışan işçilere fazla çalışma yaptırılamaz. Yasağın istisnası m. 42'deki zorunlu nedenler (arıza, arıza ihtimali, makine ve araçlarda acele işler, zorlayıcı sebepler) ile m. 43'teki olağanüstü hâllerdir. Bu hâllerde haftalık otuz yedi buçuk saati aşan her saat için verilecek ücret, normal saat ücretinin yüzde yüzden az olmamak üzere artırılmasıyla ödenir. Fazla Çalışma ve Fazla Sürelerle Çalışma Yönetmeliği aynı kuralı m. 4'e eklenen fıkrada tekrarlar; m. 8/1-(e) ise zorunlu nedenler ve olağanüstü hâller dışında yer altı maden işçilerine fazla çalışma yaptırılamayacağını, fazla çalışma yaptırılamayacak işçiler arasında sayar.
 
@@ -106,7 +106,7 @@ Yıllık izin bakımından 4857 m. 53'e eklenen cümleye göre yer altı işleri
 
 5510 m. 40'a göre maden ocakları (elementer cıva bulunduğu saptanan cıva maden ocakları hariç), kanalizasyon ve tünel yapımı gibi yer altında yapılan işlerde çalışan sigortalıların her 360 gün için 180 gün fiili hizmet süresi zammı hizmet süresine eklenir; 360 günden eksik süreler orantılı hesaplanır. Bu kalemde zammın yaş haddinden indirilmesinde süre sınırı uygulanmaz. Zammın yaş haddinden indirilebilmesi için ölüm ve malullük hâlleri dışında en az 1.800 gün bu işlerde çalışılmış olması gerekir.
 
-Zam, sigortalının bu işlerde fiilen çalışmasına ve işin risklerine maruz kalmasına bağlıdır. Ancak 6552 sayılı Kanunla yapılan düzenlemeyle yer altı işleri yönünden yıllık izin, hastalık izni, hafta tatili, genel tatiller ile eğitim ve vardiya öncesi-sonrası hazırlık süreleri de bu hesapta dikkate alınır. Bu ayrım yalnız yer altı işleri için geçerlidir ve diğer fiili hizmet süresi zammı kalemlerine taşınmamalıdır.
+Zam, sigortalının bu işlerde fiilen çalışmasına ve işin risklerine maruz kalmasına bağlıdır. Ancak 6552 sayılı Kanunla yapılan düzenlemeyle yer altı işleri yönünden yıllık ücretli izin, sıhhi izin, hafta tatili, ulusal bayram ve genel tatil günleri ile eğitim ve vardiya öncesi-sonrası hazırlık süreleri de bu hesapta dikkate alınır. Bu ayrım yalnız yer altı işleri için geçerlidir ve diğer fiili hizmet süresi zammı kalemlerine taşınmamalıdır.
 
 Fiili hizmet süresi zammı bir işçilik alacağı değil, sigortalılık süresine ilişkin bir haktır. Bu nedenle işverenin bildirimde yanlış meslek kodu ya da işyeri kodu kullanması hâlinde mesele, ücret alacağı davasıyla değil, Kuruma başvuru ve gerekirse hizmet tespiti niteliğinde bir davayla çözülür. Kanaatimizce işçi vekili, alacak davası hazırlarken SGK hizmet dökümündeki fiili hizmet kodlarını da kontrol etmeli ve eksik bildirimi ayrı bir talep olarak ele almalıdır.
 
@@ -114,11 +114,10 @@ Fiili hizmet süresi zammı bir işçilik alacağı değil, sigortalılık süre
 
 Yer altı maden işyerlerinde iş sağlığı ve güvenliği yükümlülüklerinin genel çerçevesini 6331 sayılı İş Sağlığı ve Güvenliği Kanunu çizer. Maden işyerlerine özgü teknik kurallar ise Maden İşyerlerinde İş Sağlığı ve Güvenliği Yönetmeliği'nde yer alır. Bu yükümlülüklerin ihlali, maden kazası hâlinde işverenin kusur sorumluluğunun ve tazminatın temelini oluşturur. Kusur dağılımı, tazminat kalemleri ve SGK rücuu ilgili yazılarda ele alındığından burada tekrar edilmemiştir; bkz. [iş kazasında işverenin sorumluluğu](/yazilar/is-kazasinda-isverenin-sorumlulugu-ve-tazminat/).
 
-Yer altı madenciliğine özgü üç yapı kuralı vardır:
+Yer altı madenciliğine özgü iki yapı kuralı vardır:
 
 - 4857 m. 7/4 uyarınca yer altında maden çıkarılan işyerlerinde, maddenin ikinci fıkrası kapsamında geçici iş ilişkisi (özel istihdam bürosu aracılığıyla işçi temini) kurulamaz.
 - 3213 ek m. 7'ye göre maden ruhsat sahibi, kamu kurum ve kuruluşları ile bunların iştirakleri dışında, yer altı kömür işletmelerinde üretime yönelik rödovans sözleşmesi yapamaz. Bu yasağa aykırı faaliyet durdurulur.
-- Aynı maddenin üçüncü fıkrasının birinci cümlesine göre izinli rödovans sözleşmelerinde İş Kanunu ve iş sağlığı ve güvenliği mevzuatından doğan sorumluluk rödovansçıya aittir; ruhsat sahibinin maden mevzuatından doğan yükümlülükleri saklıdır.
 
 Kanunda yer altı madenciliğinde alt işverenliği genel olarak yasaklayan özel bir hüküm tespit edemedik. Bu nedenle yer altı maden işyerlerinde alt işveren ilişkisinin geçerliliği 4857 m. 2'deki genel ölçütlere göre denetlenir: asıl iş ancak işletmenin ve işin gereği ile teknolojik nedenlerle uzmanlık gerektiren hâllerde alt işverene verilebilir. Kömür çıkarma, kazı ve tahkimat gibi işler kanaatimizce maden işletmesinin asıl işidir ve bunların bölünerek alt işverene verilmesi m. 2 bakımından ciddi muvazaa riski taşır. Alt işverenin işçisinin hakları ve asıl işverenin birlikte sorumluluğu [alt işveren işçisinin hakları yazısında](/yazilar/alt-isveren-iscisinin-haklari/) işlenmiştir.
 
@@ -130,7 +129,7 @@ Rödovans ile alt işverenlik ayrımı davalı tarafın belirlenmesi bakımında
 - Görev ve yetki: Görevli mahkeme iş mahkemesidir. Dava, davalının dava tarihindeki yerleşim yeri mahkemesinde veya işin ya da işlemin yapıldığı yer mahkemesinde açılabilir (7036 m. 6). Maden sahasının bulunduğu yer mahkemesi pratikte delil toplama bakımından genellikle daha elverişlidir.
 - Zamanaşımı: Ücret niteliğindeki alacaklar beş yıllık zamanaşımına tabidir (4857 m. 32). Kullandırılmayan izin ücreti sözleşmenin sona ermesiyle muaccel olur. Arabulucuya başvurudan son tutanağa kadar zamanaşımı durur (7036 m. 3/17). Ayrıntı [işçilik alacaklarında zamanaşımı yazısındadır](/yazilar/iscilik-alacaklarinda-zamanasimi/).
 - Harç: Alacak davaları nispi harca tabidir; tutar dava tarihindeki tarifeye göre belirlenir.
-- Dava türü: 7589 sayılı Kanunla HMK m. 107 yürürlükten kaldırıldığından, 31.07.2026 sonrası açılan davalarda alacak kısmi dava olarak açılır. HMK m. 109/4 uyarınca talep bir defaya mahsus tahkikat sonuna kadar artırılabilir ve zamanaşımı artırılan kısım için de dava tarihinde kesilmiş sayılır.
+- Dava türü: 7589 sayılı Kanunla HMK m. 107 yürürlükten kaldırıldığından, 31.07.2026 sonrası açılan davalarda belirsiz alacak davası yolu yoktur; alacak tamamı için ya da kısmi dava olarak açılır. HMK m. 109/4 uyarınca talep bir defaya mahsus tahkikat sonuna kadar artırılabilir ve zamanaşımı artırılan kısım için de dava tarihinde kesilmiş sayılır.
 - İspat: Fazla çalışmanın ispatı işçidedir. Yer altı işyerlerinde vardiya çizelgeleri, lamba odası ve kafes giriş-çıkış kayıtları, gaz izleme ve kişi takip sistemi verileri en güçlü delillerdir. İmzalı bordronun ispat değeri [fazla çalışmanın ispatı yazısında](/yazilar/fazla-calismanin-ispati-ve-imzali-bordro/) ele alınmıştır.
 - İşe iade: Yer altı işlerinde çalışan işçilerde m. 18/1'deki altı aylık kıdem şartı aranmaz. Diğer şartlar ve süreler [işe iade davası yazısındadır](/yazilar/ise-iade-davasi-sartlar-ve-sureler/).
 - Kanun yolu: İş mahkemesi kararlarına karşı genel hükümler uyarınca istinaf, parasal sınırı aşan kararlarda temyiz yoluna gidilir.
