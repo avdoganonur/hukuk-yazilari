@@ -1,6 +1,6 @@
 ---
 baslik: "Ücretli Avukatın İş Hukukundan Doğan Hakları ve Mesleki Bağımsızlık"
-aciklama: "Av.K. m. 12/1-c ve 4857: büroda veya şirkette iş sözleşmesiyle çalışan avukatın statüsü, vekâlet ücreti, çalışma süresi, rekabet yasağı, fesih ve vekâletnameler."
+aciklama: "Av.K. m. 12/1-c ve 4857: iş sözleşmesiyle çalışan avukatın statüsü, vekâlet ücreti, çalışma süresi, rekabet yasağı, fesih ve vekâletnameler."
 kisaca:
   - "Bir avukat yazıhanesinde ücret karşılığı avukatlık ve özel hukuk tüzel kişisinin sürekli avukatlığı Av.K. m. 12/1-c ile meslekle bağdaşır."
   - "Bağımlılık unsuru varsa ilişki iş sözleşmesidir; 4857 sayılı İş Kanunu ve 5510 m. 4/1-a sigortalılığı uygulanır."
@@ -14,6 +14,8 @@ dayanak:
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1136&MevzuatTur=1&MevzuatTertip=5"
   - ad: "1136 sayılı Avukatlık Kanunu m. 12"
     not: "Avukatlıkla birleşebilen işler; (c) bendi: özel hukuk tüzel kişilerinin sürekli avukatlığı ve avukat yazıhanesinde ücret karşılığı avukatlık"
+  - ad: "1136 sayılı Avukatlık Kanunu m. 16"
+    not: "Sigortalı çalışmanın, stajı fiilen engellememek kaydıyla staja engel olmaması"
   - ad: "1136 sayılı Avukatlık Kanunu m. 27"
     not: "Staj kredisi; stajyerlerin genel sağlık sigortası primlerinin TBB tarafından ödenmesi"
   - ad: "1136 sayılı Avukatlık Kanunu m. 41"
@@ -71,15 +73,13 @@ Avukatlık serbest meslek olarak düzenlenmiştir; ancak meslektaşların öneml
 
 Bu yazı ücretli avukatın kendine özgü sorunlarına odaklanır. Bağımlılık ölçütlerinin genel anlatımı [iş ilişkisinin varlığının tespiti yazısında](/yazilar/is-iliskisinin-varliginin-tespiti-ve-bagimlilik-unsuru/), sözleşme sonrası rekabet yasağının ayrıntısı [işçi rekabet yasağı yazısında](/yazilar/isci-rekabet-yasagi/), vekâlet ilişkisinin sona ermesi [vekâlet sözleşmesi ve azil yazısında](/yazilar/vekalet-sozlesmesi-ve-azil/) ele alınmıştır.
 
-## Avukatlık Kanunu m. 12 ve ücretli avukatlığın meşruiyeti
+## Av.K. m. 12/1-c, iş sözleşmesi ve stajyerin durumu
 
 Avukatlık Kanunu m. 11 avukatlıkla birleşemeyen işleri, m. 12 ise birleşebilen işleri sayar. 12. maddenin birinci fıkrasının (c) bendi iki ayrı ücretli çalışma biçimini meslekle bağdaşır kabul eder: özel hukuk tüzel kişilerinin hukuk müşavirliği ve sürekli avukatlığı ile bir avukat yazıhanesinde ücret karşılığında avukatlık. Uygulamada "şirket avukatı" ve "büro avukatı" olarak anılan iki tip bu bentten doğar.
 
 Ücretli avukatın içinde çalıştığı yapının hukuki niteliği de önemlidir. Av.K. m. 44 iki model öngörür. Aynı büroda birlikte çalışan avukatların birlikteliğinin tüzel kişiliği yoktur ve yapılan iş ticari sayılmaz. Avukatlık ortaklığı ise birden çok avukatın mesleklerini yürütmek için oluşturdukları bir tüzel kişiliktir. Kanaatimizce bu ayrım işveren sıfatını belirler: avukatlık ortaklığında işveren ortaklığın kendisidir; tüzel kişiliği olmayan birlikte çalışmada ise sözleşmeyi yapan avukat ya da avukatlar işveren sıfatını taşır ve davalı buna göre gösterilmelidir.
 
 Av.K. m. 43 her avukatın baro bölgesinde bir büro kurmasını ister ve birlikte çalışan avukatların ayrı büro edinemeyeceğini belirtir. TBB Dergisinde yayımlanan bir değerlendirmede, m. 12/1-c'nin ücret karşılığı avukatlığa izin vermesine karşın bu düzenlemenin m. 43 ve m. 44'teki büro ve birlikte çalışma kurgusuyla uyum sorunu taşıdığı ve aylıklı avukatın fiilen "bağımsız ve serbest" olmadığı ileri sürülmüştür (Gürseler, TBB Dergisi, Sayı 63, 2006). Bu tartışma ilişkinin geçerliliğini etkilemez; ama sözleşmenin dikkatle kurulması gereğini gösterir.
-
-## İş sözleşmesinin unsurları ve 4857'nin uygulanması
 
 4857 m. 8/1'e göre iş sözleşmesi, bir tarafın (işçi) bağımlı olarak iş görmeyi, diğer tarafın (işveren) da ücret ödemeyi üstlenmesinden oluşan sözleşmedir. Avukatlık hizmeti için 4857 m. 4'teki istisnalar arasında bir hüküm bulunmaz; dolayısıyla ücretli avukat kural olarak İş Kanunu'nun kapsamındadır.
 
@@ -93,6 +93,10 @@ Ayırıcı unsur bağımlılıktır. Ücretli avukat ilişkisinde bağımlılı�
 Buna karşılık kendi müvekkillerini kabul eden, ofis giderine katılan ve gelirden pay alan avukat ile büro arasındaki ilişki, adı ne olursa olsun Av.K. m. 44 anlamında birlikte çalışma ya da adi ortaklık niteliği taşıyabilir. Sözleşmenin "danışmanlık" veya "serbest meslek" diye adlandırılması belirleyici değildir; fiilî çalışma biçimine bakılır.
 
 İlişki iş sözleşmesiyse sosyal güvenlik bakımından 5510 m. 4/1-a uygulanır: hizmet akdi ile bir veya birden fazla işveren tarafından çalıştırılanlar sigortalıdır. Kendi adına ve hesabına bağımsız çalışan avukat ise 4/1-b kapsamındadır. Kanaatimizce ücretli çalıştığı hâlde serbest meslek makbuzu kestirilen ve 4/1-b'li olarak bırakılan avukat, iş ilişkisinin ve hizmetin tespitini isteyebilir; bu yolun usulü [sigortasız çalıştırılan işçi yazısında](/yazilar/sigortasiz-calistirilan-iscinin-haklari-hizmet-tespit/) anlatılmıştır.
+
+Avukatlık stajı Av.K.'da düzenlenen bir mesleki eğitim sürecidir. Kanun stajyer ile staj yaptıran avukat arasında ücret veya iş ilişkisi kuran bir hüküm içermez. Av.K. m. 27 staj süresince TBB tarafından staj kredisi verilmesini ve stajyerlerin genel sağlık sigortası primlerinin TBB tarafından ödenmesini düzenler. Av.K. m. 16'ya göre başka bir işte sigortalı olarak çalışmak, stajı fiilen engellememek kaydıyla stajın yapılmasına engel değildir.
+
+Öğretide aktarıldığına göre staj ilişkisi bir iş ilişkisi değildir ve staj yapılan işyeri stajyerin işvereni sayılmaz. Kanaatimizce bu kural, stajın eğitim amacına uygun yürütüldüğü hâller içindir. Stajyer staj programının dışında, eğitim amacını aşan biçimde ve büronun ücretli bir çalışanı gibi bağımlı olarak iş görüyorsa, iş ilişkisinin varlığı somut olayda tartışılabilir. Bu tartışmada belirleyici olan fiilî çalışma düzeni, ödemenin niteliği ve stajyere eğitim dışı yükümlülük yüklenip yüklenmediğidir.
 
 ## Mesleki bağımsızlık ve işverenin talimat hakkı
 
@@ -141,12 +145,6 @@ Sözleşme sona erdikten sonra yasak ancak TBK m. 444 uyarınca yazılı olarak 
 İki hüküm birlikte gözetilmelidir. Av.K. m. 41/1'e göre kendi isteği ile bir işten çekilen avukatın vekâleti, bu durumun müvekkile tebliğinden itibaren on beş gün süreyle devam eder. HMK m. 82/1'e göre ise istifa eden vekilin vekâlet görevi, istifanın müvekkiline tebliğinden itibaren iki hafta süreyle devam eder; vekâlet veren davayı takip etmez ve başka vekil görevlendirmezse tarafın yokluğuna ilişkin hükümler uygulanır ve bu husus istifa dilekçesiyle birlikte vekâlet verene ihtaren bildirilir. Öğretide, dava yargılamasında daha yeni ve özel düzenleme olan HMK'daki iki haftalık sürenin, icra takiplerinde ise Av.K. m. 41'deki on beş günlük sürenin uygulanması gerektiği savunulmaktadır (Köroğlu, AÜHFD, 65(4), 2016).
 
 Kanaatimizce ücretli avukatın ayrılışında izlenecek yol şudur: devredilecek dosyaların listesi ve süreleri yazılı olarak işverene teslim edilir; işveren devralan avukatın vekâletini dosyaya sunar; ayrılan avukat ise istifasını müvekkile tebliğ ettirip mahkemeye ve icra dairesine bildirir. Müvekkilin azil iradesi de aynı sonucu doğurur; azlin vekâlet hukukundaki sonuçları için [vekâlet sözleşmesi ve azil yazısına](/yazilar/vekalet-sozlesmesi-ve-azil/) bakılabilir. İşveren, istifanın tebliğine kadar dosyada süre kaçırılmasından doğacak zarar bakımından ayrılan avukatla birlikte risk altındadır; bu nedenle devir tutanağı her iki taraf için de korunma aracıdır.
-
-## Stajyer avukatın durumu
-
-Avukatlık stajı Av.K.'da düzenlenen bir mesleki eğitim sürecidir. Kanun stajyer ile staj yaptıran avukat arasında ücret veya iş ilişkisi kuran bir hüküm içermez. Av.K. m. 27 staj süresince TBB tarafından staj kredisi verilmesini ve stajyerlerin genel sağlık sigortası primlerinin TBB tarafından ödenmesini düzenler. Av.K. m. 16'ya göre başka bir işte sigortalı olarak çalışmak, stajı fiilen engellememek kaydıyla stajın yapılmasına engel değildir.
-
-Öğretide aktarıldığına göre staj ilişkisi bir iş ilişkisi değildir ve staj yapılan işyeri stajyerin işvereni sayılmaz. Kanaatimizce bu kural, stajın eğitim amacına uygun yürütüldüğü hâller içindir. Stajyer staj programının dışında, eğitim amacını aşan biçimde ve büronun ücretli bir çalışanı gibi bağımlı olarak iş görüyorsa, iş ilişkisinin varlığı somut olayda tartışılabilir. Bu tartışmada belirleyici olan fiilî çalışma düzeni, ödemenin niteliği ve stajyere eğitim dışı yükümlülük yüklenip yüklenmediğidir.
 
 ## Usul
 
