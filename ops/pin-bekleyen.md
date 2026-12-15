@@ -105,3 +105,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - ise-gec-gelme-ve-mesai-saatlerine-uymama-nedeniyle-fesih (14.12)
 - arac-kiralama-sozlesmesinde-hasar-ve-depozito (14.12)
 - ise-giriste-imzalatilan-bos-senet-ve-istifa-dilekcesi (14.12)
+- kidem-tazminatinin-odeme-zamani-ve-taksitle-odenmesi (15.12)
+- ozel-hastane-saglik-personelinin-is-hukukundan-dogan-haklari (15.12)
+- yer-alti-maden-iscilerinin-haklari (15.12)
+- ucretli-avukatin-is-hukukundan-dogan-haklari (15.12)
+- bosanmada-ceyiz-ve-kisisel-esyalarin-iadesi (15.12)
