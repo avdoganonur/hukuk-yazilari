@@ -110,3 +110,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - yer-alti-maden-iscilerinin-haklari (15.12)
 - ucretli-avukatin-is-hukukundan-dogan-haklari (15.12)
 - bosanmada-ceyiz-ve-kisisel-esyalarin-iadesi (15.12)
+- parca-basi-akort-ve-goturu-ucretle-calisan-iscinin-haklari (17.12)
+- hizmet-alimi-ihalesinde-yuklenici-degisince-iscinin-haklari (17.12)
+- is-kazasinda-isverenin-ve-yoneticilerin-cezai-sorumlulugu (17.12)
+- motokurye-ve-platform-uzerinden-calisanlarin-hukuki-durumu (17.12)
+- insaat-iscilerinin-haklari-ve-yapi-sahibinin-sorumlulugu (17.12)
