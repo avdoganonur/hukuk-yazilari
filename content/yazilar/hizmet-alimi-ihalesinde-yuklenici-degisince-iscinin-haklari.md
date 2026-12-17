@@ -53,7 +53,7 @@ Alt işveren ilişkisinin genel şartları ve muvazaa [alt işveren işçisinin 
 
 4857 m. 6, işyerinin ya da bir bölümünün hukuki bir işleme dayanarak başkasına devri hâlinde devir tarihindeki iş sözleşmelerinin bütün hak ve borçlarıyla devralana geçeceğini düzenler. Devirden önce doğmuş ve devir tarihinde ödenmesi gereken borçlardan devreden ve devralan birlikte sorumludur; devredenin sorumluluğu devir tarihinden itibaren iki yılla sınırlıdır.
 
-Sorun, eski ve yeni yüklenici arasında çoğu zaman hiçbir hukuki işlem bulunmamasıdır. İhaleyi idare yapar, sözleşmeyi her yüklenici asıl işverenle ayrı ayrı imzalar. Öğretide bir görüş, bu durumda m. 6'nın aradığı "hukuki işlem" unsuru bulunmadığından devir hükümlerinin işletilemeyeceğini savunur. Buna karşılık işin, işyerinin ve işçilerin aynı kaldığı, yalnız işverenin değiştiği durumda zımni bir işyeri bölümü devri bulunduğu ve AB Adalet Divanı içtihadının da yazılı işlem aramadığı görüşü de öğretide savunulmaktadır.
+Sorun, eski ve yeni yüklenici arasında çoğu zaman hiçbir hukuki işlem bulunmamasıdır. İhaleyi idare yapar, sözleşmeyi her yüklenici asıl işverenle ayrı ayrı imzalar. Öğretide bir görüş, bu durumda m. 6'nın aradığı "hukuki işlem" unsuru bulunmadığından devir hükümlerinin işletilemeyeceğini savunur. Buna karşılık işin, işyerinin ve işçilerin aynı kaldığı, yalnız işverenin değiştiği durumda zımni bir işyeri bölümü devri bulunduğu ve AB Adalet Divanı içtihadının da devir için şeklen bir hukuki işlem aramadığı görüşü de öğretide savunulmaktadır.
 
 Öğretide aktarıldığına göre Yargıtay uygulaması da kesintisiz çalışmanın sürdüğü alt işveren değişikliklerinde işçilik alacaklarını işyeri devrine ilişkin kurallarla çözmektedir. Kanaatimizce bu yaklaşım isabetlidir: işçi açısından ekonomik birlik ve işin kimliği korunmuştur, değişen yalnız sözleşmenin karşı tarafıdır. Bu nitelendirmenin pratik sonucu, işçinin yeni yükleniciyle "sıfırdan" başlamadığı ve feshe bağlı hakların toplam süre üzerinden doğduğudur.
 
@@ -87,7 +87,7 @@ Yeni yüklenicinin işçiye deneme süreli sözleşme imzalatması da ayrı bir 
 
 Bu hüküm iki ayrı sorunu çözer. Birincisi, izin süresinin kademesi: on yılı aşkın süredir aynı hastanede temizlik işinde çalışan işçi, yeni yüklenicinin ilk yılında da kıdemine uygun kademeden izin kullanır. İkincisi, ispat: asıl işverenin denetim yükümlülüğü ve izin kayıt belgesinin örneğinin ona verilmesi, uyuşmazlıkta izin kullanımının asıl işverenin kayıtlarından da araştırılmasını mümkün kılar.
 
-Kullanılmayan izin ücreti sözleşme sona erince istenebilir hâle gelir. Öğretide aktarılan uygulamada bu alacaktan son alt işveren sorumlu tutulmakta, önceki alt işverenler sorumlu tutulmamaktadır. Asıl işverenin birlikte sorumluluğu bu kalem için de geçerlidir. Ücretin hesabı [kullanılmayan yıllık izin ücreti yazısında](/yazilar/kullanilmayan-yillik-izin-ucreti/) ayrıca anlatılmıştır.
+Kullanılmayan izin ücreti sözleşme sona erince istenebilir hâle gelir. Öğretide aktarılan uygulamada bu alacaktan son alt işveren sorumlu tutulmakta, önceki alt işverenler sorumlu tutulmamaktadır. Kanaatimizce asıl işverenin m. 2'deki birlikte sorumluluğu bu kalem için de geçerlidir. Ücretin hesabı [kullanılmayan yıllık izin ücreti yazısında](/yazilar/kullanilmayan-yillik-izin-ucreti/) ayrıca anlatılmıştır.
 
 ## Kamu hizmet alımlarında kıdem tazminatının ödenmesi
 
@@ -95,9 +95,9 @@ Kullanılmayan izin ücreti sözleşme sona erince istenebilir hâle gelir. Öğ
 
 Usul, 08.02.2015 tarihli ve 29261 sayılı Resmî Gazete'de yayımlanan Kamu İhale Kanununa Göre İhale Edilen Personel Çalıştırılmasına Dayalı Hizmet Alımları Kapsamında İstihdam Edilen İşçilerin Kıdem Tazminatlarının Ödenmesi Hakkında Yönetmelikle düzenlenmiştir. Yönetmeliğe göre işçi, banka hesap bilgisi, çalıştığı kurumların listesi ve alt işverenden alacağı fesih nedenini gösteren belgeyle kuruma yazılı başvuru yapar. Alt işveren belgeyi düzenlemezse SGK kayıtları esas alınır; bilgilerde uyuşmazlık varsa mahkeme kararına göre işlem yapılır. Daha önce kıdem tazminatı ödenmiş süreler hesaba katılmaz ve aynı süre için birden fazla tazminat ödenmez.
 
-Yönetmeliğin geçici maddesi, 6552 sayılı Kanunun yürürlüğünden önce sözleşmesi feshedilmiş işçilere bu düzen içinde ödeme yapılmayacağını öngörür. Bu tarihten önce sona eren ilişkilerde alacak genel hükümlere göre alt işverenlerden ve asıl işveren sıfatıyla kurumdan istenir.
+Yönetmeliğin geçici maddesi, 6552 sayılı Kanunun yürürlüğünden önce sözleşmesi feshedilmiş işçilere bu düzen içinde ödeme yapılmayacağını öngörür. Kanaatimizce bu tarihten önce sona eren ilişkilerde alacak genel hükümlere göre alt işverenlerden ve asıl işveren sıfatıyla kurumdan istenir.
 
-Kurumun ödediği tazminatı alt işverene rücu edip edemeyeceği tartışması da kapanmıştır. 7166 sayılı Kanunla m. 112'ye eklenen ve sözleşmede açık hüküm yoksa rücuyu yasaklayan altıncı fıkra, Anayasa Mahkemesinin 19.9.2019 tarihli, E.2019/42, K.2019/73 sayılı kararıyla eşitlik ilkesine aykırı bulunarak iptal edilmiştir (RG 15.10.2019, 30919). Kararda aktarılan Yargıtay görüşüne göre kıdemin yalnız son kurumca ödenmesi rücu hakkını ortadan kaldırmaz.
+Kurumun ödediği tazminatı alt işverene rücu etmesinin önündeki yasal engel de kalkmıştır. 7166 sayılı Kanunla m. 112'ye eklenen ve sözleşmede açık hüküm yoksa rücuyu yasaklayan altıncı fıkra, Anayasa Mahkemesinin 19.9.2019 tarihli, E.2019/42, K.2019/73 sayılı kararıyla eşitlik ilkesine aykırı bulunarak iptal edilmiştir (RG 15.10.2019, 30919). Kararda aktarılan Yargıtay görüşüne göre kıdemin yalnız son kurumca ödenmesi rücu hakkını ortadan kaldırmaz.
 
 Hizmet alımıyla çalışmış olmak, 4857 m. 2 uyarınca kurumun kadro veya pozisyonlarına atanma hakkı vermez. 696 sayılı KHK ile yapılan sürekli işçi kadrosuna ve belediye şirketlerine geçişin ayrıntısı [belediye ve belediye şirketlerinde çalışan işçiler yazısında](/yazilar/belediye-ve-belediye-sirketlerinde-calisan-iscilerin-haklari/) anlatılmıştır.
 
