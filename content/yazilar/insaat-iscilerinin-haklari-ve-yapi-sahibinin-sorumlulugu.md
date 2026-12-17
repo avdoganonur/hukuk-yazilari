@@ -80,7 +80,7 @@ Kat karşılığı inşaat sözleşmesinde arsa sahibi, binanın yapımını bü
 
 İstisna, arsa sahibinin fiilen işveren gibi davrandığı hâllerdir. Arsa sahibinin şantiyede kendi işçisini çalıştırması, ustalara doğrudan talimat vermesi, puantajı tutması, ücretleri kendi hesabından ödemesi ya da işin bir bölümünü yükleniciden ayırarak kendisi yaptırması bu kapsamdadır. Birden fazla arsa sahibinin ortak arsada her birinin kendi bölümünü ayrı ustalara yaptırdığı küçük ölçekli yapılarda da kanaatimizce gerçek işverenin kim olduğu, ücreti kimin ödediği ve talimatı kimin verdiği üzerinden ayrıca belirlenmelidir.
 
-Kat karşılığı sözleşmenin yükleniciyle birlikte imzalanmış olması, işçinin ihtiyaç duyduğu bir delildir. Arsa sahibi davalı gösterilmek isteniyorsa sözleşmenin, yapı ruhsatındaki yapı sahibi ve yapı müteahhidi kayıtlarının ve SGK işyeri dosyasında işyerinin kimin adına tescil edildiğinin dosyaya getirilmesi gerekir. SGK işyeri tescilinde arsa sahibiyle müteahhit arasındaki inşaat yapım sözleşmesinin Kuruma verilmesi istenebildiğinden, bu belge SGK dosyasında da bulunabilir.
+Kat karşılığı sözleşmenin yükleniciyle birlikte imzalanmış olması, işçinin ihtiyaç duyduğu bir delildir. Arsa sahibi davalı gösterilmek isteniyorsa sözleşmenin, yapı ruhsatındaki yapı sahibi ve yapı müteahhidi kayıtlarının ve SGK işyeri dosyasında işyerinin kimin adına tescil edildiğinin dosyaya getirilmesi gerekir. İşyeri tescilinde Kuruma verilen belgeler de SGK dosyasından istenmelidir; kanaatimizce sözleşmenin bir örneği çoğu zaman bu dosyada da bulunur.
 
 ## Kamu yapım işlerinde 4857 m. 36
 
