@@ -10,7 +10,7 @@ tarih: 2026-12-17
 alan: is-hukuku
 dayanak:
   - ad: "4857 sayılı İş Kanunu m. 2"
-    not: "Asıl işveren-alt işveren ilişkisi, birlikte sorumluluk, muvazaa; kamuda hizmet alımıyla çalışanların kadroya atanamaması"
+    not: "Asıl işveren-alt işveren ilişkisi, birlikte sorumluluk; hizmet alımıyla çalışmanın kadroya atanma hakkı vermemesi"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
   - ad: "4857 sayılı İş Kanunu m. 6"
     not: "İşyerinin veya bir bölümünün hukuki işleme dayalı devri; iki yıllık birlikte sorumluluk"
@@ -51,9 +51,9 @@ Alt işveren ilişkisinin genel şartları ve muvazaa [alt işveren işçisinin 
 
 ## Yüklenici değişikliği işyeri devri sayılır mı
 
-4857 m. 6, işyerinin ya da bir bölümünün hukuki bir işleme dayanarak başkasına devri hâlinde devir tarihindeki iş sözleşmelerinin bütün hak ve borçlarıyla devralana geçeceğini düzenler. Devirden önce doğmuş ve devir tarihinde ödenmesi gereken borçlardan devreden ve devralan birlikte sorumludur; devredenin sorumluluğu devir tarihinden itibaren iki yılla sınırlıdır. Devir tek başına fesih sebebi değildir. İflas nedeniyle malvarlığının tasfiyesi sonucu yapılan devirlerde bu hükümler uygulanmaz.
+4857 m. 6, işyerinin ya da bir bölümünün hukuki bir işleme dayanarak başkasına devri hâlinde devir tarihindeki iş sözleşmelerinin bütün hak ve borçlarıyla devralana geçeceğini düzenler. Devirden önce doğmuş ve devir tarihinde ödenmesi gereken borçlardan devreden ve devralan birlikte sorumludur; devredenin sorumluluğu devir tarihinden itibaren iki yılla sınırlıdır.
 
-Sorun, eski ve yeni yüklenici arasında çoğu zaman hiçbir hukuki işlem bulunmamasıdır. İhaleyi idare yapar, sözleşmeyi her yüklenici asıl işverenle ayrı ayrı imzalar. Öğretide bir görüş, bu durumda m. 6'nın aradığı "hukuki işlem" unsuru bulunmadığından devir hükümlerinin işletilemeyeceğini savunur. Buna karşılık işin, işyerinin ve işçilerin aynı kaldığı, yalnız işverenin değiştiği durumda zımni bir işyeri bölümü devri bulunduğu ve AB Adalet Divanı içtihadının da yazılı işlem aramadığı görüşü öğretide ağırlık kazanmıştır.
+Sorun, eski ve yeni yüklenici arasında çoğu zaman hiçbir hukuki işlem bulunmamasıdır. İhaleyi idare yapar, sözleşmeyi her yüklenici asıl işverenle ayrı ayrı imzalar. Öğretide bir görüş, bu durumda m. 6'nın aradığı "hukuki işlem" unsuru bulunmadığından devir hükümlerinin işletilemeyeceğini savunur. Buna karşılık işin, işyerinin ve işçilerin aynı kaldığı, yalnız işverenin değiştiği durumda zımni bir işyeri bölümü devri bulunduğu ve AB Adalet Divanı içtihadının da yazılı işlem aramadığı görüşü de öğretide savunulmaktadır.
 
 Öğretide aktarıldığına göre Yargıtay uygulaması da kesintisiz çalışmanın sürdüğü alt işveren değişikliklerinde işçilik alacaklarını işyeri devrine ilişkin kurallarla çözmektedir. Kanaatimizce bu yaklaşım isabetlidir: işçi açısından ekonomik birlik ve işin kimliği korunmuştur, değişen yalnız sözleşmenin karşı tarafıdır. Bu nitelendirmenin pratik sonucu, işçinin yeni yükleniciyle "sıfırdan" başlamadığı ve feshe bağlı hakların toplam süre üzerinden doğduğudur.
 
@@ -99,7 +99,7 @@ Yönetmeliğin geçici maddesi, 6552 sayılı Kanunun yürürlüğünden önce s
 
 Kurumun ödediği tazminatı alt işverene rücu edip edemeyeceği tartışması da kapanmıştır. 7166 sayılı Kanunla m. 112'ye eklenen ve sözleşmede açık hüküm yoksa rücuyu yasaklayan altıncı fıkra, Anayasa Mahkemesinin 19.9.2019 tarihli, E.2019/42, K.2019/73 sayılı kararıyla eşitlik ilkesine aykırı bulunarak iptal edilmiştir (RG 15.10.2019, 30919). Kararda aktarılan Yargıtay görüşüne göre kıdemin yalnız son kurumca ödenmesi rücu hakkını ortadan kaldırmaz.
 
-4857 m. 2 ayrıca, kamu kurum ve kuruluşları ile sermayesinin en az yüzde ellisi bunlara ait ortaklıklarda hizmet alımı yoluyla yüklenici aracılığıyla çalıştırılanların, bu çalışmaya dayanarak kadro veya pozisyonlara atanamayacağını ve kadrolu çalışanlara tanınan mali haklardan yararlanamayacağını düzenler. 696 sayılı KHK ile yapılan sürekli işçi kadrosuna ve belediye şirketlerine geçişin ayrıntısı [belediye ve belediye şirketlerinde çalışan işçiler yazısında](/yazilar/belediye-ve-belediye-sirketlerinde-calisan-iscilerin-haklari/) anlatılmıştır.
+Hizmet alımıyla çalışmış olmak, 4857 m. 2 uyarınca kurumun kadro veya pozisyonlarına atanma hakkı vermez. 696 sayılı KHK ile yapılan sürekli işçi kadrosuna ve belediye şirketlerine geçişin ayrıntısı [belediye ve belediye şirketlerinde çalışan işçiler yazısında](/yazilar/belediye-ve-belediye-sirketlerinde-calisan-iscilerin-haklari/) anlatılmıştır.
 
 ## Usul
 
@@ -114,7 +114,7 @@ Kurumun ödediği tazminatı alt işverene rücu edip edemeyeceği tartışması
 
 ## Dilekçede ve dosyada dikkat edilecekler
 
-Talep sonucu her davalının sorumluluk kapsamını ayrı gösterecek biçimde kurulmalıdır. Kıdem tazminatı için toplam süre ve son brüt ücret üzerinden asıl hesap yapılmalı, her alt işveren yönünden kendi dönemi ve devir tarihindeki ücretle sınırlı tutar ayrıca belirtilmelidir. İhbar tazminatı ve yıllık izin ücreti son alt işveren ile asıl işverene yöneltilmelidir. Hükmün hangi davalı bakımından hangi tutarla kurulacağının dilekçede açık olmaması, infazda tereddüt doğurur ve bozma sebebi olarak karşılaşılan bir eksikliktir.
+Talep sonucu her davalının sorumluluk kapsamını ayrı gösterecek biçimde kurulmalıdır. Kıdem tazminatı için toplam süre ve son brüt ücret üzerinden asıl hesap yapılmalı, her alt işveren yönünden kendi dönemi ve devir tarihindeki ücretle sınırlı tutar ayrıca belirtilmelidir. İhbar tazminatı ve yıllık izin ücreti son alt işveren ile asıl işverene yöneltilmelidir. Hükmün hangi davalı bakımından hangi tutarla kurulacağı belirsiz kalırsa infazda tereddüt doğar; kanaatimizce bu belirsizlik daha dilekçe aşamasında giderilmelidir.
 
 Dosyada bulunması gerekenler:
 
@@ -124,6 +124,6 @@ Dosyada bulunması gerekenler:
 - Varsa istifa dilekçesi, ibraname ve deneme süreli sözleşme örnekleri.
 - İzin kayıt belgeleri; asıl işverene verilen örnekler dahil.
 
-Karşı tarafın muhtemel savunmaları şunlardır: önceki dönemde sözleşmenin işçinin istifasıyla sona erdiği, yeni yüklenicinin önceki dönemden sorumlu olmadığı, alt işveren ilişkisi bulunmadığı ya da işçinin başka işyerlerinde de çalıştırıldığı, kamu kurumu yönünden ise ödemenin yönetmelikteki başvuru yapılmadığı için gecikdiği. İstifa savunmasına karşı çalışmanın aynı işte kesintisiz sürdüğü, işin ve işyerinin kimliğinin değişmediği öne çıkarılmalıdır. Asıl işveren, "işçi benim değil" savunmasını sıkça kullanır; m. 2'deki birlikte sorumluluk bu savunmayı karşılar, ancak işçinin o işyerinde ve o işte çalıştığı somut olarak ispatlanmalıdır.
+Karşı tarafın muhtemel savunmaları şunlardır: önceki dönemde sözleşmenin işçinin istifasıyla sona erdiği, yeni yüklenicinin önceki dönemden sorumlu olmadığı, alt işveren ilişkisi bulunmadığı ya da işçinin başka işyerlerinde de çalıştırıldığı, kamu kurumu yönünden ise ödemenin yönetmelikteki başvuru yapılmadığı için geciktiği. İstifa savunmasına karşı çalışmanın aynı işte kesintisiz sürdüğü, işin ve işyerinin kimliğinin değişmediği öne çıkarılmalıdır. Asıl işveren, "işçi benim değil" savunmasını sıkça kullanır; m. 2'deki birlikte sorumluluk bu savunmayı karşılar, ancak işçinin o işyerinde ve o işte çalıştığı somut olarak ispatlanmalıdır.
 
-Faaliyetini sonlandırmış ya da tasfiyeye girmiş eski yükleniciler bakımından ticaret sicil kaydı dava açılmadan önce kontrol edilmeli, gerekirse taraf ehliyeti sorunu doğmadan ihya yolu düşünülmelidir. Hesap bilirkişiye bırakılsa da kıdem dağılımının hangi görüşe göre yapılacağı dilekçede açıkça tartışılmalı, toplam süreden son alt işverenin sorumluluğu terditli olarak ileri sürülmelidir.
+Faaliyetini sonlandırmış ya da tasfiyeye girmiş eski yükleniciler bakımından ticaret sicil kaydı dava açılmadan önce kontrol edilmelidir. Hesap bilirkişiye bırakılsa da kıdem dağılımının hangi görüşe göre yapılacağı dilekçede açıkça tartışılmalı, toplam süreden son alt işverenin sorumluluğu terditli olarak ileri sürülmelidir.
