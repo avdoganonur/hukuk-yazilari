@@ -115,3 +115,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - is-kazasinda-isverenin-ve-yoneticilerin-cezai-sorumlulugu (17.12)
 - motokurye-ve-platform-uzerinden-calisanlarin-hukuki-durumu (17.12)
 - insaat-iscilerinin-haklari-ve-yapi-sahibinin-sorumlulugu (17.12)
+- ilamli-takipte-icranin-durdurulmasi-tehiri-icra (18.12)
+- is-sagligi-ve-guvenligi-kurulu-ve-calisan-temsilcisi (18.12)
+- tarim-ve-orman-islerinde-calisan-iscilerin-haklari (18.12)
+- isverenin-kurumsal-e-posta-ve-bilgisayar-denetimi (18.12)
+- gemi-adamlarinin-is-hukukundan-dogan-haklari (18.12)
