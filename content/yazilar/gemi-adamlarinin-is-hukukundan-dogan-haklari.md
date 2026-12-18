@@ -11,7 +11,6 @@ alan: is-hukuku
 dayanak:
   - ad: "854 sayılı Deniz İş Kanunu m. 1"
     not: "Kapsam: Türk bayraklı, yüz grostonilato ve üzeri gemiler; filo toplamı ve beş gemi adamı ölçütü"
-    baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=854&MevzuatTur=1&MevzuatTertip=5"
   - ad: "854 sayılı Deniz İş Kanunu m. 4"
     not: "Yabancı gemi adamları bakımından karşılıklılık"
   - ad: "854 sayılı Deniz İş Kanunu m. 5"
@@ -76,7 +75,7 @@ sss:
   - soru: "Yabancı bayraklı bir gemide çalışan Türk gemi adamı Deniz İş Kanununa dayanabilir mi?"
     cevap: "Kural olarak hayır. Kanunun 1. maddesi Türk bayrağını taşıyan gemileri kapsar ve gemi Türk bayrağından ayrılırsa sözleşme m. 14/IV uyarınca kendiliğinden sona erer. Yabancı bayraklı gemideki çalışmaya hangi hukukun uygulanacağı MÖHUK m. 27'ye göre belirlenir; Türk hukuku uygulanacaksa deniz taşıma işi 4857 sayılı Kanunun kapsamı dışında kaldığından kanaatimizce TBK'nın hizmet sözleşmesi hükümleri devreye girer."
   - soru: "Gemi adamı işe iade davası açabilir mi?"
-    cevap: "Deniz İş Kanununda iş güvencesine ilişkin bir düzenleme yoktur ve Kanun 4857 sayılı Kanunun 18-21. maddelerine yollama yapmaz. Akademik bir derlemede aktarıldığına göre Yargıtay, bölge adliye mahkemeleri arasındaki görüş ayrılığını 2026 yılında bu yönde gidermiştir. Sendika üyeliği veya şikâyet nedeniyle yapılan fesihte ise m. 16 uyarınca bildirim süresi ücretinin üç katı tutarında tazminat istenebilir."
+    cevap: "Deniz İş Kanununda iş güvencesine ilişkin bir düzenleme yoktur ve Kanun 4857 sayılı Kanunun 18-21. maddelerine yollama yapmaz. Kanaatimizce bu nedenle DİK'e tabi gemi adamı işe iade davası açamaz. Sendika üyeliği veya şikâyet nedeniyle yapılan fesihte ise m. 16 uyarınca bildirim süresi ücretinin üç katı tutarında tazminat istenebilir."
   - soru: "Gemi batarsa gemi adamının sözleşmesi ve hakları ne olur?"
     cevap: "Geminin kayba uğraması, terk edilmesi veya harp ganimeti ilan edilmesi hâlinde sözleşme m. 14/IV uyarınca kendiliğinden sona erer. Kanunun 20. maddesi bu sona erme hâlini kıdem tazminatına hak kazandıran sebepler arasında sayar. Sözleşme yurt dışında sona ermişse işveren gemi adamını bağlama limanına geri götürmekle yükümlüdür."
   - soru: "Deniz İş Kanununa tabi gemi adamının fazla çalışma ücreti nasıl ispat edilir?"
@@ -94,7 +93,7 @@ Yabancı uyruklu gemi adamları, ülkeleri Türk gemi adamlarına aynı nitelikt
 
 4857 sayılı Kanun m. 4/1-a deniz ve hava taşıma işlerini kapsam dışında bırakır. Aynı maddeye göre kıyılarda, liman ve iskelelerde gemiden karaya ve karadan gemiye yapılan yükleme ve boşaltma işleri İş Kanununa tabi kalır. Bu nedenle limanda yükleme yapan işçi ile gemide çalışan gemi adamı farklı rejimlere girer.
 
-DİK'in şartları gerçekleşmemişse gemi adamı ne DİK'e ne 4857 sayılı Kanuna tabidir. Akademik çalışmalarda aktarıldığına göre böyle bir taşıma işinde TBK'nın hizmet sözleşmesi hükümleri uygulanır. Taşıma niteliği taşımayan deniz işlerinde ise 4857 sayılı Kanun gündeme gelir. Aynı çalışmalarda, Yargıtay'ın DİK'in uygulanıp uygulanmadığına karar verilmeden önce geminin bayrağının, grostonilatosunun ve işverenin çalıştırdığı gemi adamı sayısının belirlenmesini aradığı aktarılmaktadır.
+DİK'in şartları gerçekleşmemiş ve yapılan iş deniz taşıma işiyse gemi adamı ne DİK'e ne 4857 sayılı Kanuna tabidir. Akademik çalışmalarda aktarıldığına göre böyle bir taşıma işinde TBK'nın hizmet sözleşmesi hükümleri uygulanır. Taşıma niteliği taşımayan deniz işlerinde ise 4857 sayılı Kanun gündeme gelir. Aynı çalışmalarda, Yargıtay'ın DİK'in uygulanıp uygulanmadığına karar verilmeden önce geminin bayrağının, grostonilatosunun ve işverenin çalıştırdığı gemi adamı sayısının belirlenmesini aradığı aktarılmaktadır.
 
 ## Sözleşmenin şekli, çalışma süreleri ve fazla çalışma
 
@@ -122,7 +121,7 @@ Hafta tatilinde çalışılmayan gün için ücret ödenir (m. 42). Ulusal bayra
 
 DİK m. 14 derhal fesih hâllerini dört grupta toplar. I numaralı bent işverene, II numaralı bent gemi adamına fesih hakkı verir. III numaralı bentte, geminin herhangi bir sebeple otuz günden fazla seferden kalması ya da gemi adamının hastalık veya sakatlık nedeniyle sürekli olarak çalışamayacak duruma gelmesi hâlinde her iki tarafa da fesih hakkı tanınır. IV numaralı bent ise geminin kayba uğraması, terk edilmesi, harp ganimeti ilan edilmesi veya Türk bayrağından ayrılması hâlinde sözleşmenin kendiliğinden sona ereceğini düzenler. Gemi batması bu bentteki kayba uğrama hâlinin tipik örneğidir.
 
-Derhal fesih hakkı, karşı tarafın davranışını öğrendiği günden itibaren altı iş günü geçtikten sonra ve her hâlde davranışın üzerinden bir yıl geçtikten sonra kullanılamaz (m. 15). İşveren feshi sebepleriyle birlikte yazılı olarak bildirir; bildirim yapılamıyorsa durum tutanakla tespit edilir (m. 18). Gemi seyir hâlindeyken yapılan fesih, gemi kararlaştırılan ya da ilk uğrayacağı limanda güvenlik altına alınıncaya kadar hüküm doğurmaz (m. 17). Geminin el değiştirmesi, gemi Türk bayrağını taşımaya devam ettikçe sözleşmeyi tek başına sona erdirmez (m. 19).
+Derhal fesih hakkı, karşı tarafın davranışını öğrendiği günden itibaren altı iş günü geçtikten sonra ve her hâlde davranışın üzerinden bir yıl geçtikten sonra kullanılamaz (m. 15). İşveren feshi sebepleriyle birlikte yazılı olarak bildirir; bildirim yapılamıyorsa durum tutanakla tespit edilir (m. 18). Gemi seyir hâlindeyken yapılan fesih, gemi kararlaştırılan limanda güvenlik altına alınıncaya kadar hüküm doğurmaz (m. 17). Geminin el değiştirmesi, gemi Türk bayrağını taşımaya devam ettikçe sözleşmeyi tek başına sona erdirmez (m. 19).
 
 Belirsiz süreli sözleşme, m. 14 hâlleri dışında, işe alınmadan itibaren altı ay geçmedikçe feshedilemez (m. 16/A). Bildirim süreleri şöyledir:
 
@@ -133,9 +132,9 @@ Belirsiz süreli sözleşme, m. 14 hâlleri dışında, işe alınmadan itibaren
 
 Bildirim süresine uymayan taraf, bu sürenin ücretini ödemek zorundadır. Sendika üyeliği, şikâyet veya benzeri sebeplerle fesih hakkının kötüye kullanılması hâlinde tazminat bildirim süresi ücretinin üç katıdır; gemi adamının diğer hakları saklıdır.
 
-DİK'te iş güvencesine ilişkin bir düzenleme yoktur ve Kanun 4857 sayılı Kanunun 18-21. maddelerine yollama yapmaz. Akademik bir derlemede aktarıldığına göre Yargıtay, Türk bayraklı sondaj gemilerindeki işçiler hakkında bölge adliye mahkemeleri arasında doğan görüş ayrılığını 2026 yılında gidermiştir. Bu karara göre söz konusu işçiler DİK'e tabi gemi adamıdır, işe iade hükümlerinden yararlanamaz ve DİK'te hüküm bulunmayan konularda TBK'nın hizmet sözleşmesi hükümleri uygulanır. İşçinin DİK kapsamı dışında kalan bir deniz işinde çalıştığı ileri sürülüyorsa, [işe iade davası şartları](/yazilar/ise-iade-davasi-sartlar-ve-sureler/) kapsam tartışması çözüldükten sonra incelenir.
+DİK'te iş güvencesine ilişkin bir düzenleme yoktur ve Kanun 4857 sayılı Kanunun 18-21. maddelerine yollama yapmaz. Kanaatimizce bu nedenle DİK'e tabi gemi adamı 4857 sayılı Kanundaki işe iade hükümlerinden yararlanamaz. Kanaatimizce DİK'te hüküm bulunmayan konularda TBK'nın hizmet sözleşmesi hükümlerine başvurulur. İşçinin DİK kapsamı dışında kalan bir deniz işinde çalıştığı ileri sürülüyorsa, [işe iade davası şartları](/yazilar/ise-iade-davasi-sartlar-ve-sureler/) kapsam tartışması çözüldükten sonra incelenir.
 
-Sözleşme yurt dışında sona ererse işveren, sözleşmede aksine hüküm yoksa gemi adamını bağlama limanına geri götürmek ve yol ile iaşe gibi zorunlu giderleri karşılamakla yükümlüdür (m. 21). Geri götürmeyen işveren yol giderlerinin yanında on beş günlük ücreti de öder (m. 24). Gemi adamı bu istemini sözleşmenin sona ermesinden itibaren bir hafta içinde bildirmezse ya da yurt dışında yeni bir işe girerse bu haktan yararlanamaz (m. 25). Gemi kaybında da bu kurallar önem taşır.
+Sözleşme yurt dışında sona ererse işveren, sözleşmede aksine hüküm yoksa gemi adamını bağlama limanına geri götürmek ve yol ile iaşe gibi zorunlu giderleri karşılamakla yükümlüdür (m. 21). Geri götürmeyen işveren yol giderlerinin yanında on beş günlük ücreti de öder (m. 24). Gemi adamı bir hafta içinde geri götürülmesini istemezse ya da yurt dışında başka bir işverenle sözleşme yaparsa bu haktan yararlanamaz (m. 25). Gemi kaybında da bu kurallar önem taşır.
 
 ## Kıdem tazminatı
 
@@ -163,7 +162,7 @@ Yabancılık unsuru taşıyan iş sözleşmesine uygulanacak hukuk MÖHUK m. 27'
 
 Hukuk seçilmemişse işçinin işini mutad olarak yaptığı işyeri hukuku uygulanır; işin geçici olarak başka bir ülkede yapılması o yeri mutad işyeri yapmaz (m. 27/2). İş devamlı olarak birden fazla ülkede yapılıyorsa işverenin esas işyerinin bulunduğu ülke hukuku uygulanır (m. 27/3). Yeni dördüncü fıkrada ise iş sözleşmesiyle daha sıkı ilişkili bir hukuk bulunması hâlinde, işin yapıldığı yer hukukunun zorunlu hükümleri saklı kalmak üzere, birinci, ikinci ve üçüncü fıkralar yerine o hukukun uygulanabileceği belirtilmiştir.
 
-Gemi sürekli olarak farklı ülkelerin karasularında ve açık denizde bulunduğundan mutad işyeri ölçütü gemi adamında kolayca işlemez. Kanaatimizce somut olayda geminin bayrağı, işverenin merkezi, gemi adamının işe alındığı yer, ücretin ödendiği para birimi ve yer ile sosyal güvenlik kaydı birlikte değerlendirilerek m. 27/4'teki daha sıkı ilişki ölçütü işletilmelidir. Türk hukuku uygulanacaksa deniz taşıma işi 4857 sayılı Kanunun dışında kaldığından TBK'nın hizmet sözleşmesi hükümleri esas alınır. Yabancı işçilerin çalışma izni konusu [yabancı işçinin çalışma izni ve hakları](/yazilar/yabanci-iscinin-calisma-izni-ve-haklari/) yazısında ayrıca ele alınmıştır.
+Gemi sürekli olarak farklı ülkelerin karasularında ve açık denizde bulunduğundan mutad işyeri ölçütü gemi adamında kolayca işlemez. Kanaatimizce somut olayda geminin bayrağı, işverenin merkezi, gemi adamının işe alındığı yer, ücretin ödendiği para birimi ve yer ile sosyal güvenlik kaydı birlikte değerlendirilerek m. 27/4'teki daha sıkı ilişki ölçütü işletilmelidir. Türk hukuku uygulanacaksa deniz taşıma işi 4857 sayılı Kanunun dışında kaldığından kanaatimizce TBK'nın hizmet sözleşmesi hükümleri esas alınır. Yabancı işçilerin çalışma izni konusu [yabancı işçinin çalışma izni ve hakları](/yazilar/yabanci-iscinin-calisma-izni-ve-haklari/) yazısında ayrıca ele alınmıştır.
 
 ## Usul
 
