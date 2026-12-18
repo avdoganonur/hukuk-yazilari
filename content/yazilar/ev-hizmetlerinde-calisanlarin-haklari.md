@@ -7,11 +7,14 @@ kisaca:
   - "Ayda 10 gün ve daha fazla çalışana 4/1-a hükümleri uygulanır; 10 günden az çalışan için yalnız iş kazası ve meslek hastalığı primi ödenir."
   - "Uyuşmazlıklara iş mahkemesi bakar; kanaatimizce alacak davalarından önce arabulucuya başvurulmalıdır."
 tarih: 2026-12-05
+guncelleme: 2026-12-18
 alan: is-hukuku
 dayanak:
   - ad: "4857 sayılı İş Kanunu m. 4"
     not: "İstisnalar; (e) bendi ile ev hizmetlerinin kapsam dışında bırakılması"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
+  - ad: "4857 sayılı İş Kanunu ek m. 3"
+    not: "Hangi kanuna tabi olursa olsun ihbar tazminatı ve yıllık izin ücretinde beş yıllık zamanaşımı"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 393"
     not: "Hizmet sözleşmesinin tanımı"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
@@ -117,7 +120,7 @@ SGK'nın ek m. 9 tebliği, sigortalının aynı ay içinde birden fazla gerçek 
 - Yetki: Dava, davalının dava tarihindeki yerleşim yeri mahkemesinde veya işin yapıldığı yer mahkemesinde açılabilir; bu hükme aykırı yetki sözleşmeleri geçersizdir (7036 m. 6). Ev hizmetinde iki yer çoğu zaman örtüşür.
 - Arabuluculuk: 7036 m. 3/1'e göre kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda arabulucuya başvurulmuş olması dava şartıdır. Madde gerekçesinde alacağın 4857'den veya diğer kanunlardan kaynaklanabileceği ifade edilmiştir. Kanaatimizce TBK'ya dayanan ev hizmetlisi alacakları da bu kapsamdadır ve dava açmadan önce arabulucuya başvurulmalıdır. Başvuru, karşı tarafın yerleşim yerindeki veya işin yapıldığı yerdeki arabuluculuk bürosuna yapılır (m. 3/5). Son tutanak eklenmemişse mahkeme bir haftalık kesin süre verir; arabulucuya hiç başvurulmamışsa dava usulden reddedilir (m. 3/2).
 - İlk toplantı: Geçerli mazereti olmadan ilk toplantıya katılmayan taraf, davada haklı çıksa bile karşı tarafın ödemekle yükümlü olduğu yargılama giderlerinin yarısından sorumlu tutulur ve kendi lehine vekâlet ücretinin yarısına hükmedilir (m. 3/12).
-- Zamanaşımı: Ücret gibi dönemsel edimler beş yıllık zamanaşımına tabidir (TBK m. 147/1). Hizmet ilişkisi süresince ev hizmetlilerinin onları çalıştıranlardan olan alacakları için zamanaşımı başlamaz, başlamışsa durur (TBK m. 153/4). Arabulucuya başvurudan son tutanağa kadar zamanaşımı işlemez (7036 m. 3/17). Kanaatimizce 4857 ek m. 3 İş Kanunu kapsamındaki ilişkiler için konulduğundan ev hizmetlisine uygulanmaz; m. 438 tazminatı ve m. 440 ödemesi gibi dönemsel olmayan alacaklarda TBK m. 146'daki on yıllık genel süre esas alınmalıdır.
+- Zamanaşımı: Ücret gibi dönemsel edimler beş yıllık zamanaşımına tabidir (TBK m. 147/1). Hizmet ilişkisi süresince ev hizmetlilerinin onları çalıştıranlardan olan alacakları için zamanaşımı başlamaz, başlamışsa durur (TBK m. 153/4). Arabulucuya başvurudan son tutanağa kadar zamanaşımı işlemez (7036 m. 3/17). 4857 ek m. 3, "hangi kanuna tabi olursa olsun" ihbar (bildirim) tazminatı ve kullanılmamış yıllık izin ücretini beş yıllık zamanaşımına bağladığından, bu alacaklar ev hizmetlisi yönünden de beş yıllık süreye tabidir. Ek m. 3'te sayılmayan ve dönemsel olmayan alacaklarda (örneğin m. 440 ödemesi) kanaatimizce TBK m. 146'daki on yıllık genel süre esas alınır.
 - Hak düşürücü süre: İşçi haklı neden olmaksızın işe başlamaz veya aniden işi bırakırsa işveren aylık ücretin dörtte biri tutarında tazminat isteyebilir; bu hakkı takasla sona ermemişse otuz gün içinde dava veya takip yoluyla kullanmazsa hakkı düşer (TBK m. 439).
 - Harç: Alacak ve tazminat talepleri için harcın türü ve tutarı dava tarihinde yürürlükte olan Harçlar Kanunu tarifesine göre belirlenir; tutarlar her yıl yeniden belirlenir.
 - İspat: Ev hizmetinde yazılı sözleşme ve bordro çoğu zaman yoktur. Çalışma süresi, ücret, yatılı olup olmadığı ve izin kullanımı genellikle tanık, mesaj kayıtları, banka hareketleri ve SGK kayıtlarıyla ispat edilir. Elden ödenen ücretin ispatı [gerçek ücret yazısında](/yazilar/gercek-ucretin-ispati-ve-elden-odenen-ucret/) ele alınmıştır.
