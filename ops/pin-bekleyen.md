@@ -120,3 +120,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - tarim-ve-orman-islerinde-calisan-iscilerin-haklari (18.12)
 - isverenin-kurumsal-e-posta-ve-bilgisayar-denetimi (18.12)
 - gemi-adamlarinin-is-hukukundan-dogan-haklari (18.12)
+- maas-promosyonunda-iscinin-hakki (19.12)
+- belirsiz-alacak-davasinin-kaldirilmasindan-sonra-iscilik-alacaklarinda-dava (19.12)
+- grup-sirketlerinde-calisma-ve-organik-bag (19.12)
+- universite-ogrencisine-verilen-disiplin-cezasina-itiraz (19.12)
+- isyerinin-kapanmasi-nedeniyle-is-sozlesmesinin-sona-ermesi (19.12)
