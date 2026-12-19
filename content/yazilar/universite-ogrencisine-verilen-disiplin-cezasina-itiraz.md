@@ -23,7 +23,7 @@ dayanak:
     not: "Yürütmenin durdurulması şartları ve yedi günlük itiraz"
 sss:
   - soru: "Öğrenciye hâlâ uyarma cezası verilebilir mi?"
-    cevap: "Hayır. 7437 sayılı Kanunla yeniden yazılan 2547 m. 54/1 beş ceza sayar: kınama, bir haftadan bir aya kadar uzaklaştırma, bir yarıyıl uzaklaştırma, iki yarıyıl uzaklaştırma ve çıkarma. Uyarma cezası mülga Yönetmelikte yer alıyordu; kanunda karşılığı yoktur. Uyarma cezası verilmişse işlem kanuni dayanaktan yoksundur."
+    cevap: "Hayır. 7437 sayılı Kanunla yeniden yazılan 2547 m. 54/1 beş ceza sayar: kınama, bir haftadan bir aya kadar uzaklaştırma, bir yarıyıl uzaklaştırma, iki yarıyıl uzaklaştırma ve çıkarma. Uyarma cezası mülga Yönetmelikte yer alıyordu; kanunda karşılığı yoktur. Kanaatimizce uyarma cezası verilmişse işlem kanuni dayanaktan yoksundur."
   - soru: "Üniversite yönetim kuruluna itiraz etmeden doğrudan dava açılabilir mi?"
     cevap: "Evet. Kanun, öğrencilere verilen disiplin cezalarına karşı itiraz hakkı kullanılmadan da idari yargı yoluna başvurulabileceğini açıkça belirtir. İtiraz zorunlu bir ön aşama değildir. Dava açma süresi bakımından risk almamak için altmış günlük süreyi cezanın tebliğinden hesaplamak en güvenli yoldur."
   - soru: "Öğrenci mezun olmuş ya da kaydını sildirmişse soruşturma düşer mi?"
@@ -59,11 +59,11 @@ M. 54/1 beş disiplin cezası sayar:
 - Bir yarıyıl uzaklaştırma ve iki yarıyıl uzaklaştırma: öğrenciye bu süre içinde öğrencilik haklarından yararlanamayacağının yazıyla bildirilmesi.
 - Çıkarma: öğrencinin bir daha çıkarıldığı yükseköğretim kurumuna alınmamak üzere öğrencilikten çıkarıldığının yazıyla bildirilmesi.
 
-Eski Yönetmelikteki uyarma cezası kanunda yoktur. Her cezanın hangi fiillere uygulanacağı bentlerde tek tek gösterilmiştir. Örnek olarak ders düzenini bozmak kınamayı gerektirir. Terör örgütü üyeliğine ilişkin çıkarma hâlinde kesinleşmiş mahkûmiyet aranır.
+Eski Yönetmelikteki uyarma cezası kanunda yoktur. Her cezanın hangi fiillere uygulanacağı bentlerde tek tek gösterilmiştir. Örnek olarak ders, seminer, sınav ve benzeri çalışmaların düzenini bozmak kınamayı gerektirir. Suç işlemek amacıyla örgüt kurma, yönetme veya böyle bir örgüte üye olma fiiline bağlanan çıkarma hâlinde (m. 54/1-d-1) mahkeme kararının kesinleşmiş olması aranır.
 
-Tekerrürde bir derece ağır ceza uygulanır, ancak tekerrür gerekçesiyle çıkarma cezası verilemez (m. 54/2). Yetkili amir veya kurul; fiilin ağırlığını, öğrencinin daha önce disiplin cezası alıp almadığını, pişmanlığını, geçmiş davranışlarını, çalışma ve başarılarını gözeterek bir derece alt ceza verebilir. Bu takdir yetkisi dilekçede orantılılık itirazının dayanağıdır.
+Tekerrürde bir derece ağır ceza uygulanır, ancak tekerrür gerekçesiyle çıkarma cezası verilemez (m. 54/2). Yetkili amir veya kurul; fiilin ağırlığını, öğrencinin daha önce disiplin cezası alıp almadığını, pişmanlığını, geçmiş davranışlarını, çalışma ve başarılarını gözeterek bir derece alt ceza verebilir (m. 54/9). Bu takdir yetkisi dilekçede orantılılık itirazının dayanağıdır.
 
-Yetki cezanın ağırlığına göre ayrılır (m. 54/7). Kınama ve bir haftadan bir aya kadar uzaklaştırmayı fakülte dekanı, enstitü, konservatuvar, yüksekokul veya meslek yüksekokulu müdürü verir; müşterek mekânlarda işlenen fiillerde bu yetki rektöre aittir. Bir ve iki yarıyıl uzaklaştırma ile çıkarma cezalarını yetkili disiplin kurulu verir. Kurul kararlarında soruşturmayı yürüten kişi kurul üyesiyse o dosyanın toplantılarına katılamaz ve oy kullanamaz.
+Yetki cezanın ağırlığına göre ayrılır (m. 54/7). Kınama ve bir haftadan bir aya kadar uzaklaştırmayı fakülte dekanı, enstitü, konservatuvar, yüksekokul veya meslek yüksekokulu müdürü verir; müşterek mekânlarda işlenen fiillerde bu yetki rektöre aittir. Bir ve iki yarıyıl uzaklaştırma ile çıkarma cezalarını yetkili disiplin kurulu verir. Kurul kararlarında soruşturmayı yürüten kişi kurul üyesiyse o dosyanın toplantılarına katılamaz ve oy kullanamaz (m. 54/9).
 
 ## Soruşturma usulü ve savunma hakkı
 
@@ -73,15 +73,15 @@ Olay öğrenilince soruşturmaya derhâl başlanır ve soruşturma en geç otuz 
 
 Savunma hakkı beşinci fıkrada düzenlenir. Hakkında soruşturma açılan öğrenciye, isnat edilen suçun neden ibaret olduğu, savunmasını yapacağı tarihten en az yedi gün önce yazılı olarak bildirilir. Savunma sözlü ya da yazılı yapılabilir; yazılı savunmadan sonra soruşturmacı ek sorular yöneltebilir. Geçerli bir özür bildirmeden davete uymayan öğrenci savunma hakkından vazgeçmiş sayılır. Geçerli özrü bulunan ya da mücbir sebeple gelemeyen öğrenciye uygun bir süre verilir. Kanun ayrıca soruşturmanın, öğrencinin kendini gereği gibi savunmasına imkân verecek şekilde yürütüleceğini öngörür.
 
-Anayasa Mahkemesi 2025 tarihli kararında bu hükümleri belirlilik ve hukuk devleti ilkelerine uygun buldu. Karşı oyda, savunmanın etkili olabilmesi için isnadın ayrıntılı gösterilmesi gerektiği vurgulandı. Kanaatimizce uygulamada belirleyici olan da budur. Davet yazısında fiilin tarihi, yeri ve karşılık gelen bent somut olarak gösterilmemişse yedi günlük süreye uyulmuş olsa bile savunma hakkı fiilen kullandırılmamış sayılabilir. Vekil aracılığıyla savunmaya ilişkin açık bir hüküm m. 54'te bulunmamaktadır. Kanaatimizce öğrencinin yazılı savunmasını avukat yardımıyla hazırlaması engellenemez.
+Anayasa Mahkemesi 2025 tarihli kararında bu hükümleri belirlilik ve hukuk devleti ilkelerine uygun buldu. Karşı oylardan birinde, savunmanın etkili olabilmesi için isnadın ayrıntılı gösterilmesi gerektiği vurgulandı. Kanaatimizce uygulamada belirleyici olan da budur. Davet yazısında fiilin tarihi, yeri ve karşılık gelen bent somut olarak gösterilmemişse yedi günlük süreye uyulmuş olsa bile savunma hakkı fiilen kullandırılmamış sayılabilir. Vekil aracılığıyla savunmaya ilişkin açık bir hüküm m. 54'te bulunmamaktadır. Kanaatimizce öğrencinin yazılı savunmasını avukat yardımıyla hazırlaması engellenemez.
 
 Soruşturma sırasında öğrencinin binalara sokulmaması tedbiri Anayasa Mahkemesince iptal edildiğinden, böyle bir tedbire dayanan yasak kanaatimizce dayanaksızdır.
 
 ## Zamanaşımı ve iptal sonrası yeniden ceza
 
-M. 54/4 iki ayrı zamanaşımı öngörür. Fiilin soruşturma açmaya yetkili amirce öğrenildiği tarihten itibaren kınama ve bir haftadan bir aya kadar uzaklaştırmada bir ay, bir veya iki yarıyıl uzaklaştırma ile çıkarmada üç ay içinde soruşturmaya başlanmazsa ceza verme yetkisi zamanaşımına uğrar. Ayrıca fiilin işlendiği tarihten itibaren en geç iki yıl içinde ceza verilmemişse de yetki düşer. Terör örgütü üyeliğine ilişkin çıkarma hâlinde süre, adli yargı hükmünün kesinleştiği günden başlar.
+M. 54/4 iki ayrı zamanaşımı öngörür. Fiilin soruşturma açmaya yetkili amirce öğrenildiği tarihten itibaren kınama ve bir haftadan bir aya kadar uzaklaştırmada bir ay, bir veya iki yarıyıl uzaklaştırma ile çıkarmada üç ay içinde soruşturmaya başlanmazsa ceza verme yetkisi zamanaşımına uğrar. Ayrıca fiilin işlendiği tarihten itibaren en geç iki yıl içinde ceza verilmemişse de yetki düşer. M. 54/1-d-1 kapsamındaki örgüt fiillerinde süre, adli yargı hükmünün kesinleştiği günden başlar.
 
-Öğrenme tarihi çoğu dosyada belirleyicidir. Soruşturma onayındaki tarih ile şikâyet dilekçesinin ya da tutanağın birime giriş tarihi karşılaştırılmalıdır. Bir aylık süre kısa olduğundan, kınama ve kısa süreli uzaklaştırma dosyalarında zamanaşımı itirazı sık başarı şansı taşır.
+Öğrenme tarihi çoğu dosyada belirleyicidir. Soruşturma onayındaki tarih ile şikâyet dilekçesinin ya da tutanağın birime giriş tarihi karşılaştırılmalıdır. Bir aylık süre kısa olduğundan, kanaatimizce kınama ve kısa süreli uzaklaştırma dosyalarında zamanaşımı itirazı özellikle incelenmelidir.
 
 Kanun, yargı kararıyla iptal edilen cezalar için de bir kural koyar. İdare kalan zamanaşımı süresi içinde yeniden ceza verebilir; süre dolmuşsa ya da üç aydan az kalmışsa en geç üç ay içinde kararın gereklerine göre yeniden ceza tesis edilebilir. Yalnızca usul eksikliğine dayanan bir iptal kararı bu nedenle dosyayı kapatmayabilir.
 
@@ -89,7 +89,7 @@ Kanun, yargı kararıyla iptal edilen cezalar için de bir kural koyar. İdare k
 
 Soruşturma sonucu öğrenciye ve varsa mağdura bildirilir. Verilen cezaya karşı on beş gün içinde üniversite yönetim kuruluna itiraz edilebilir (m. 54/10). Kurul itirazı on beş gün içinde kabul ya da reddeder. Tebligat 7201 sayılı Tebligat Kanununa göre yapılır.
 
-Kanun on beş günün hangi andan başlayacağını ayrıca yazmaz. Kanaatimizce süre, cezanın öğrenciye tebliğini izleyen günden hesaplanmalıdır. İtiraz zorunlu bir ön aşama değildir: öğrencilere verilen disiplin cezalarına karşı itiraz hakkı kullanılmadan da idari yargı yoluna başvurulabilir. Memur disiplinindeki yedi günlük itirazdan farkı da budur.
+Kanun on beş günün hangi andan başlayacağını ayrıca yazmaz. Kanaatimizce süre, cezanın öğrenciye tebliğini izleyen günden hesaplanmalıdır. İtiraz zorunlu bir ön aşama değildir: öğrencilere verilen disiplin cezalarına karşı itiraz hakkı kullanılmadan da idari yargı yoluna başvurulabilir. Memur disiplinindeki yedi günlük itiraz süresinden farklı olarak burada süre on beş gündür ve kanun itiraz yolu tüketilmeden dava açılabileceğini açıkça belirtir.
 
 İtiraz dilekçesinde fiilin işlenmediği, başka bir bende girdiği, zamanaşımının dolduğu, savunmanın usulüne uygun alınmadığı, cezayı veren makamın yetkisiz olduğu veya bir derece alt cezanın değerlendirilmediği somut olarak yazılmalıdır.
 
@@ -99,7 +99,7 @@ Disiplin cezası idari işlemdir. Dava, iptal davası olarak idare mahkemesinde 
 
 Üniversite yönetim kuruluna yapılan itirazın dava süresine etkisi tartışmaya açıktır. İYUK m. 11'e göre üst makama başvuru işlemeye başlamış dava süresini durdurur. Kanaatimizce m. 54/10'daki itiraz bu nitelikte bir başvuru olarak değerlendirilebilir; ancak sürenin durmadığının kabul edilmesi riskine karşı altmış günü ilk tebliğden hesaplamak gerekir. Bu konudaki hesap örneği [iptal davası yazısında](/yazilar/idari-islemin-iptali-davasi/) yer alır.
 
-Disiplin cezaları, kararda başka bir tarih gösterilmemişse verildikleri tarihten itibaren uygulanır. Dava açılması cezanın uygulanmasını durdurmaz. Uzaklaştırma cezalarında dava sonuçlanana kadar ceza çoğunlukla tamamen infaz edilmiş olur. Bu nedenle dava dilekçesinde yürütmenin durdurulması istenmelidir. İYUK m. 27 iki şartı birlikte arar: işlemin uygulanması hâlinde telafisi güç veya imkânsız zarar doğması ve işlemin açıkça hukuka aykırı olması. Yarıyıl kaybı, sınav döneminin kaçırılması, staj veya mezuniyetin gecikmesi zarar unsuru olarak somut tarihlerle gösterilmelidir. Uzaklaştırma süresi yakın bir tarihte başlayacaksa, mahkemeden savunma beklenmeden karar verilmesi de istenebilir. YD kararına karşı yedi günlük itiraz yolu ve istinaf, temyiz aşamaları [ilgili yazılarda](/yazilar/idari-yargida-istinaf-ve-temyiz/) anlatılmıştır.
+Disiplin cezaları, kararda başka bir tarih gösterilmemişse verildikleri tarihten itibaren uygulanır. Dava açılması cezanın uygulanmasını durdurmaz. Uzaklaştırma cezalarında dava sonuçlanana kadar ceza çoğunlukla tamamen infaz edilmiş olur. Bu nedenle dava dilekçesinde yürütmenin durdurulması istenmelidir. İYUK m. 27 iki şartı birlikte arar: işlemin uygulanması hâlinde telafisi güç veya imkânsız zarar doğması ve işlemin açıkça hukuka aykırı olması. Yarıyıl kaybı, sınav döneminin kaçırılması, staj veya mezuniyetin gecikmesi zarar unsuru olarak somut tarihlerle gösterilmelidir. İYUK m. 27/2 uygulanmakla etkisi tükenecek işlemlerde idarenin savunması alınmadan karar verilebileceğini öngördüğünden, kanaatimizce uzaklaştırma süresi yakın bir tarihte başlayacaksa savunma beklenmeden karar verilmesi de istenebilir. YD kararına karşı yedi günlük itiraz yolu ve istinaf, temyiz aşamaları [ilgili yazılarda](/yazilar/idari-yargida-istinaf-ve-temyiz/) anlatılmıştır.
 
 Yargılama giderleri ve harçlar her yıl yeniden belirlendiğinden dava açılırken güncel tarifeye bakılmalıdır.
 
@@ -113,7 +113,7 @@ Bir veya iki yarıyıl uzaklaştırmada öğrenci bu süre boyunca öğrencilik 
 
 Çıkarma cezasında kanun öğrencinin bir daha çıkarıldığı yükseköğretim kurumuna alınmayacağını söyler. Lafız, yasağı çıkarılan kurumla sınırlar. Kanaatimizce öğrencinin merkezi yerleştirmeyle başka bir kuruma girmesi bu hükümle engellenmez; ancak bu konu ilgili mevzuata göre ayrıca değerlendirilmelidir.
 
-Disiplin affı bakımından yürürlükte bir düzenleme bulunmamaktadır. 09.08.2026 tarihli, 33335 sayılı Resmî Gazete'de yayımlanan 7592 sayılı Kanunla 2547 sayılı Kanuna eklenen geçici 85. madde, ilişiği kesilenlere yürürlükten itibaren dört ay içinde başvurarak öğrenime dönme imkânı tanıdı. Bu hüküm disiplin cezalarını affetmez ve disiplin cezasıyla ilişiği kesilenlerin durumunu ayrıca düzenlemez.
+09.08.2026 tarihli, 33335 sayılı Resmî Gazete'de yayımlanan 7592 sayılı Kanunla 2547 sayılı Kanuna eklenen geçici 85. madde, ilişiği kesilenlere yürürlükten itibaren dört ay içinde başvurarak öğrenime dönme imkânı tanıdı. Bu hüküm disiplin affı niteliğinde değildir; disiplin cezalarını kaldırmaz ve disiplin cezasıyla ilişiği kesilenler için ayrı bir hüküm içermez.
 
 ## Dilekçede ve dosyada dikkat edilecekler
 

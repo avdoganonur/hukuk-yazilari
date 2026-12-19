@@ -26,7 +26,7 @@ dayanak:
   - ad: "7036 sayılı İş Mahkemeleri Kanunu m. 3"
     not: "Dava şartı arabuluculuk; son tutanak; zamanaşımının durması"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7036&MevzuatTur=1&MevzuatTertip=5"
-  - ad: "492 sayılı Harçlar Kanunu m. 28"
+  - ad: "492 sayılı Harçlar Kanunu m. 28/1-a"
     not: "Nispi karar ve ilam harcının dörtte birinin peşin alınması"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=492&MevzuatTur=1&MevzuatTertip=5"
   - ad: "492 sayılı Harçlar Kanunu m. 32"
@@ -63,6 +63,7 @@ Hükmün unsurları ayrı ayrı okunmalıdır:
 
 - Kapsam: Yalnız kısmi dava. Alacağın tamamı dava edilmişse artırılacak bir kalan yoktur; tam eda davasında tutarı yükseltmenin yolu ıslahtır.
 - Sayı: Bir defaya mahsus. Kanaatimizce birden fazla kalemin artırımı tek dilekçede birlikte yapılmalıdır; kalemleri farklı tarihlerde artırmak, ikinci artırımın reddi riskini doğurur.
+- Yasak: Artırım, iddianın genişletilmesi yasağına tabi değildir.
 - Zaman: Tahkikatın sona ermesine kadar. Sınır, ıslahtaki sınırla aynıdır.
 - Sonuç: Artırılan kısım için zamanaşımı dava tarihinde kesilmiş sayılır.
 
@@ -114,14 +115,14 @@ Başvuruda hiç yer almayan bir kalem ise artırımla davaya sokulamaz. Artırı
 - Kısmi dava: Geçiş hükmü bu davaları kapsamaz. Usul hükümlerinin tamamlanmış işlemleri etkilememek kaydıyla derhâl uygulanacağına ilişkin HMK m. 448'e ve geçiş hükmünün dar yorumlanması gerektiğine dayanılarak öğretide m. 109/4'ün derdest kısmi davalarda da uygulanacağı savunulmaktadır. Kanaatimizce tahkikatı 31.07.2026'da sona ermemiş kısmi davada artırım yapılabilir; ancak zamanaşımı bu tarihten önce dolmuş bir kısım bakımından davalının kazanılmış zamanaşımı savunmasının ortadan kalkıp kalkmayacağı tartışmalıdır ve yargı kararlarıyla netleşecektir.
 - Daha önce ıslah yapılmış kısmi dava: Islah tamamlanmış bir usul işlemidir. Kanaatimizce o ıslahla artırılan kısım için zamanaşımının ıslah tarihinde kesildiği sonucu yeni hükümle değişmez.
 
-Öğretide aktarıldığına göre Yargıtay, kısmi dava olarak açılmış bir davanın sonradan ıslahla belirsiz alacak davasına dönüştürülemeyeceğini kabul etmektedir. 31.07.2026'dan sonra bu sorunun tersi ortaya çıkabilir: derdest bir belirsiz alacak davasında davacı m. 109/4'e geçemez, m. 107/2'deki belirleme usulüne bağlı kalır.
+Öğretide aktarıldığına göre Yargıtay, kısmi dava olarak açılmış bir davanın sonradan ıslahla belirsiz alacak davasına dönüştürülemeyeceğini kabul etmektedir. 31.07.2026'dan sonra bu sorunun tersi ortaya çıkabilir: kanaatimizce derdest bir belirsiz alacak davasında davacı m. 109/4'e geçemez, m. 107/2'deki belirleme usulüne bağlı kalır.
 
 ## Usul
 
 - Görevli ve yetkili mahkeme: İş mahkemesi; iş mahkemesi kurulmamış yerlerde asliye hukuk mahkemesi iş mahkemesi sıfatıyla bakar. Yetki ve basit yargılama usulü [Kayseri iş mahkemelerinde dava süreci](/yazilar/kayseri-is-mahkemelerinde-dava-sureci/) yazısında anlatılmıştır.
 - Dava şartı: Arabuluculuk son tutanağının aslı veya onaylı örneği dava dilekçesine eklenir; eklenmemişse mahkeme bir haftalık kesin süre verir, süresinde sunulmazsa dava usulden reddedilir (7036 m. 3/2).
 - Süreler: Artırım tahkikatın sona ermesine kadar yapılabilir. Kanaatimizce bilirkişi raporuna itirazdan sonra ek rapor alınmadan hüküm kurulacağı anlaşılan dosyada artırım bir sonraki duruşmaya bırakılmamalıdır. Zamanaşımı için [işçilik alacaklarında zamanaşımı](/yazilar/iscilik-alacaklarinda-zamanasimi/) yazısına bakılabilir.
-- Harç türü: Alacak talepleri nispi harca tabidir; nispi karar ve ilam harcının dörtte biri peşin alınır (492 m. 28). Artırılan fark üzerinden de nispi harç tamamlanır. Harç ödenmedikçe müteakip işlemler yapılmayacağından (492 m. 32), kanaatimizce harcı tamamlanmamış artırım hüküm altına alınmaz. Tutarlar her yıl yeniden belirlendiğinden işlem tarihindeki tarife esas alınır.
+- Harç türü: Alacak talepleri nispi harca tabidir; nispi karar ve ilam harcının dörtte biri peşin alınır (492 m. 28/1-a). Artırılan fark üzerinden de nispi harç tamamlanır. Harç ödenmedikçe müteakip işlemler yapılmayacağından (492 m. 32), kanaatimizce harcı tamamlanmamış artırım hüküm altına alınmaz. Tutarlar her yıl yeniden belirlendiğinden işlem tarihindeki tarife esas alınır.
 - İspat: Fazla çalışma ve gerçek ücret gibi vakıaları kural olarak işçi ispat eder. Dava türünün değişmesi ispat yükünü değiştirmez.
 - Geçici hukuki koruma: İşçilik alacakları için genel şartlarla ihtiyati haciz istenebilir. Kanaatimizce kısmi davada talep, dava edilen tutarla uyumlu kurulmalı; artırımdan sonra ek bir talep değerlendirilebilir.
 - Kanun yolu: Artırımın usule aykırı olarak reddedildiği veya kabul edildiği iddiası, hükme karşı istinaf dilekçesinde ayrı bir başlık altında gerekçelendirilmelidir. Süreler için [istinaf ve temyiz süreleri](/yazilar/hukuk-davalarinda-istinaf-ve-temyiz-sureleri/) yazısına bakılabilir.
@@ -139,6 +140,6 @@ Davacı vekili açısından en sık hata, belirsiz alacak davasının kalıbın�
 
 Bilirkişi raporu geldiğinde rapora itiraz ile artırım aynı dilekçede yapılabilir. Kanaatimizce rapordaki hesap tartışmalıysa, ek rapordan sonraki kesin hesabı beklemek daha doğrudur; ancak tahkikatın sona ermesi riski varsa artırım rapordaki tutar üzerinden yapılmalı, itiraz ayrıca sürdürülmelidir. Bilirkişi raporuna itirazın usulü [bilirkişi raporuna itiraz](/yazilar/bilirkisi-raporuna-itiraz/) yazısında anlatılmıştır.
 
-İşveren vekilinin muhtemel savunmaları da öngörülmelidir. İşveren, davanın tam eda davası olarak açıldığını ve m. 109/4'ün uygulanamayacağını, artırım hakkının daha önce kullanıldığını, tahkikatın sona erdiğini, artırımla arabuluculuğa götürülmemiş bir kalemin istendiğini ileri sürebilir. Derdest kısmi davalarda ise 31.07.2026'dan önce dolmuş zamanaşımının yeni hükümle ortadan kalkmayacağını savunacaktır. Zamanaşımı def'i cevap dilekçesinde açıkça ileri sürülmelidir; artırım dilekçesine karşı da zamanaşımı savunması ihtiyaten tekrarlanabilir.
+İşveren vekilinin muhtemel savunmaları da öngörülmelidir. İşveren, davanın tam eda davası olarak açıldığını ve m. 109/4'ün uygulanamayacağını, artırım hakkının daha önce kullanıldığını, tahkikatın sona erdiğini, artırımla arabuluculuğa götürülmemiş bir kalemin istendiğini ileri sürebilir. Derdest kısmi davalarda ise 31.07.2026'dan önce dolmuş zamanaşımının yeni hükümle ortadan kalkmayacağını savunabilir. Zamanaşımı def'i cevap dilekçesinde açıkça ileri sürülmelidir; artırım dilekçesine karşı da zamanaşımı savunması ihtiyaten tekrarlanabilir.
 
 Gerçek bir dosyaya dayanmayan bir örnek vermek gerekirse: işçi Eylül 2026'da kıdem, ihbar, fazla çalışma ve hafta tatili kalemlerini sayarak arabulucuya başvurmuş, anlaşma sağlanamamış olsun. Dava dilekçesinde kıdem ve ihbar tazminatı bordrodaki ücretten hesaplanarak tam, fazla çalışma ve hafta tatili ise kısmi olarak istenebilir. Bilirkişi raporu fazla çalışma için kısmi tutarın birkaç katını hesaplarsa, davacı iki kalemi tek artırım dilekçesiyle, harcını tamamlayarak artırır; zamanaşımı bu kısım için de dava tarihinde kesilmiş sayılır. Rapordan sonra genel tatil ücretinin de istenmesi gerektiği anlaşılırsa, bu kalem arabuluculuk başvurusunda yer almadığından artırımla eklenemez.
