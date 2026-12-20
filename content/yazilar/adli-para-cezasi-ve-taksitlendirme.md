@@ -6,6 +6,7 @@ kisaca:
   - "Hâkim bir yılı geçmeyen mehil verebilir ya da cezanın iki yılı aşmayan sürede en az dört taksitle ödenmesine karar verebilir."
   - "Ödenmeyen kısım hapse çevrilir; hükümlü önce kamuya yararlı işte çalıştırılır ve iki saat çalışma bir güne sayılır."
 tarih: 2026-10-17
+guncelleme: 2026-12-20
 alan: ceza-hukuku
 dayanak:
   - ad: "5237 sayılı Türk Ceza Kanunu m. 52"
@@ -28,7 +29,7 @@ dayanak:
   - ad: "5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun m. 20"
     not: "Tebligat ve adres değişikliğini bildirme yükümlülüğü"
   - ad: "5352 sayılı Adli Sicil Kanunu m. 9"
-    not: "Adli para cezasına mahkûmiyetin doğrudan arşive kaydedilmesi"
+    not: "İnfazla adli sicil kaydının arşive alınması; yabancı mahkeme kararlarında doğrudan arşiv kaydı (m. 9/3)"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5352&MevzuatTur=1&MevzuatTertip=5"
 sss:
   - soru: "Ödeme emrine rağmen ödemezsem doğrudan cezaevine mi girerim?"
@@ -38,7 +39,7 @@ sss:
   - soru: "Çocuğa verilen adli para cezası ödenmezse hapse çevrilir mi?"
     cevap: "Hayır. Çocuklar hakkında hükmedilen adli para cezası ödenmezse hapse çevrilemez. Bu durumda ceza, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'a göre tahsil edilmek üzere mahallin en büyük mal memuruna gönderilir."
   - soru: "Adli para cezası sabıka kaydında görünür mü?"
-    cevap: "Adli Sicil Kanunu'na göre adli para cezasına mahkûmiyet hükümleri, adli sicil kaydına alınmadan doğrudan arşive kaydedilir. Arşiv kaydı ise yalnızca kanunda sayılan kişi ve kurumlarca, belirli amaçlarla istenebilir."
+    cevap: "Türk mahkemesince verilen ve kesinleşen adli para cezası adli sicile kaydedilir; ceza infaz edilince kayıt arşive alınır. Adli sicile alınmadan doğrudan arşive kayıt kuralı (5352 m. 9/3), yabancı mahkemelerce Türk vatandaşları hakkında verilen kararlara ilişkindir. Arşiv kaydı ise yalnızca kanunda sayılan kişi ve kurumlarca, belirli amaçlarla istenebilir."
 ---
 Türk Ceza Kanunu'na (TCK) göre suç karşılığında verilen cezalar hapis ve adli para cezasıdır. Adli para cezası, ceza mahkemesinin bir suç nedeniyle verdiği ve Devlet Hazinesine ödenen paradır. Mağdura ödenen bir tazminat değildir; mağdurun zararı ayrıca istenebilir. Trafik cezası gibi idari para cezalarıyla da karıştırılmamalıdır. Bir suç nedeniyle mahkûmiyet kararıyla verildiği için ödenmemesinin sonuçları da farklıdır: ödenmeyen adli para cezası hapse çevrilebilir.
 

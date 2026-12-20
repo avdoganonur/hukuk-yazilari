@@ -7,6 +7,7 @@ kisaca:
   - "Denetim süresi bir yıldan az, üç yıldan fazla olamaz ve mahkûm olunan ceza süresinden kısa olamaz."
   - "Denetim süresi kurallara uygun geçirilirse ceza infaz edilmiş sayılır."
 tarih: 2026-10-17
+guncelleme: 2026-12-20
 alan: ceza-hukuku
 dayanak:
   - ad: "5237 sayılı Türk Ceza Kanunu m. 51"
@@ -20,13 +21,13 @@ dayanak:
     not: "Açıklanması geri bırakılan hükümde hapis cezasının ertelenememesi"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5"
   - ad: "5352 sayılı Adli Sicil Kanunu m. 9"
-    not: "Ertelemeye ilişkin hükümlerin doğrudan arşive kaydedilmesi"
+    not: "İnfazla adli sicil kaydının arşive alınması; yabancı mahkeme kararlarında doğrudan arşiv kaydı (m. 9/3)"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5352&MevzuatTur=1&MevzuatTertip=5"
   - ad: "5352 sayılı Adli Sicil Kanunu m. 10"
     not: "Arşiv bilgilerini isteyebilecek olanlar"
 sss:
   - soru: "Ertelenen ceza sabıka kaydında görünür mü?"
-    cevap: "Adli Sicil Kanunu'na göre cezanın ertelenmesine ilişkin hükümler adli sicil kaydına alınmadan doğrudan arşive kaydedilir. Arşiv bilgilerini kişinin kendisi, bir soruşturma veya kovuşturma kapsamında savcılıklar ve mahkemeler, yetkili seçim kurulları ve özel kanunlarda gösterilen hâllerde ilgili kamu kurumları isteyebilir."
+    cevap: "Türk mahkemesince verilen ve kesinleşen erteleme kararı adli sicile kaydedilir. Denetim süresi yükümlülüklere uygun veya iyi hâlli geçirilirse ceza infaz edilmiş sayılır (TCK m. 51/8) ve kayıt arşive alınır. Adli sicile alınmadan doğrudan arşive kayıt kuralı (5352 m. 9/3), yabancı mahkemelerce Türk vatandaşları hakkında verilen kararlara ilişkindir. Arşiv bilgilerini kişinin kendisi, bir soruşturma veya kovuşturma kapsamında savcılıklar ve mahkemeler, yetkili seçim kurulları ve özel kanunlarda gösterilen hâllerde ilgili kamu kurumları isteyebilir."
   - soru: "Denetim süresi içinde taksirli bir suç işlersem erteleme bozulur mu?"
     cevap: "Kanun, ertelenen cezanın infaz kurumunda çektirilmesi için denetim süresi içinde kasıtlı bir suç işlenmesini ya da yükümlülüklere infaz hâkiminin uyarısına rağmen uymamakta ısrar edilmesini arar. Taksirli bir suç bu iki hâlden biri değildir."
   - soru: "Daha önce adli para cezası almıştım. Cezam ertelenebilir mi?"
