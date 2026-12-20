@@ -125,3 +125,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - grup-sirketlerinde-calisma-ve-organik-bag (19.12)
 - universite-ogrencisine-verilen-disiplin-cezasina-itiraz (19.12)
 - isyerinin-kapanmasi-nedeniyle-is-sozlesmesinin-sona-ermesi (19.12)
+- ise-alim-surecinde-ayrimcilik-ve-adayin-haklari (20.12)
+- iscinin-gorev-yolculugu-ve-yolda-gecen-sure (20.12)
+- isyerinde-kiyafet-ve-dis-gorunum-kurallari (20.12)
+- ise-alimda-ve-calisirken-adli-sicil-kaydi (20.12)
+- okulda-ogrencinin-zarar-gormesi-ve-tazminat (20.12)
