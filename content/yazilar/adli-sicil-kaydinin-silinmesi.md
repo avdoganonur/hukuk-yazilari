@@ -6,6 +6,7 @@ kisaca:
   - "Hak yoksunluğu doğurmayan mahkûmiyetlerde arşiv kaydı, arşive alınma şartlarının oluştuğu tarihten itibaren beş yıl geçince silinir."
   - "Hak yoksunluğu doğuran mahkûmiyetlerde bu süre, yasaklanmış hakların geri verilmesi kararı alınmışsa on beş, alınmamışsa otuz yıldır."
 tarih: 2026-10-17
+guncelleme: 2026-12-20
 alan: ceza-hukuku
 dayanak:
   - ad: "5352 sayılı Adli Sicil Kanunu m. 4"
@@ -36,7 +37,7 @@ sss:
   - soru: "Cezamı çektim. Sabıka kaydım silinir mi?"
     cevap: "Cezanın infazı tamamlandığında kayıt adli sicilden silinir ve arşive alınır. Arşiv kaydı ise ayrı bir süreye tabidir. Özel kanunlarda bir hak yoksunluğuna yol açmayan mahkûmiyetlerde arşiv kaydı, arşive alınma şartlarının oluştuğu tarihten itibaren beş yıl geçince tamamen silinir. Anayasanın 76. maddesi ya da Türk Ceza Kanunu dışındaki kanunlar bakımından hak yoksunluğu doğuran mahkûmiyetlerde bu süre, yasaklanmış hakların geri verilmesi kararı alınmışsa on beş, alınmamışsa otuz yıldır."
   - soru: "Adli para cezası aldım. Bu sabıka kaydımda görünür mü?"
-    cevap: "Kanuna göre adli para cezasına mahkûmiyet hükümleri ile cezanın ertelendiği hükümler, adli sicile alınmadan doğrudan arşive kaydedilir. Arşiv kaydı ise yalnızca kişinin kendisi ya da yetkili vekili, soruşturma ve kovuşturma kapsamında yargı mercileri, yetkili seçim kurulları ve özel kanunların izin verdiği hâllerde kamu kurumları tarafından istenebilir."
+    cevap: "Türk mahkemesince verilen ve kesinleşen adli para cezası adli sicile kaydedilir; ceza infaz edilince kayıt arşive alınır. Doğrudan arşive kayıt kuralı yabancı mahkemelerce Türk vatandaşları hakkında verilen kararlara ilişkindir. Arşiv kaydı ise yalnızca kişinin kendisi ya da yetkili vekili, soruşturma ve kovuşturma kapsamında yargı mercileri, yetkili seçim kurulları ve özel kanunların izin verdiği hâllerde kamu kurumları tarafından istenebilir."
   - soru: "Hükmün açıklanmasının geri bırakılması kararı sabıka kaydına girer mi?"
     cevap: "Bu kararlar ile kamu davasının açılmasının ertelenmesi kararları adli sicilde ayrı olarak kaydedilir. Kanun, bu kayıtların yalnızca bir soruşturma veya kovuşturmayla bağlantılı olarak mahkeme, hâkim ya da cumhuriyet başsavcılığı istediğinde verileceğini söyler."
   - soru: "Özel bir işveren sabıka kaydımı doğrudan sorgulayabilir mi?"
@@ -63,7 +64,7 @@ Adli sicildeki bilgiler şu hâllerde Adli Sicil ve İstatistik Genel Müdürlü
 
 Genel af da kaydı doğrudan yok etmez, arşive taşır. Kişinin ölümü hâlinde ise adli sicil bilgileri tamamen silinir.
 
-Adli para cezasına mahkûmiyet hükümleri ve cezanın ertelendiği hükümler için aynı maddede ayrı bir kural vardır: kanun bu hükümlerin adli sicil kaydına alınmadan doğrudan arşive kaydedileceğini söyler.
+Aynı maddenin üçüncü fıkrası, Türk vatandaşları hakkında yabancı mahkemelerce verilen kararlar için ayrı bir kural koyar: bu kararlardan adli para cezasına mahkûmiyet ve cezanın ertelenmesine ilişkin olanlar, adli sicil kaydına alınmadan doğrudan arşive kaydedilir.
 
 Arşiv kaydı, adli sicil kaydına göre daha dar bir çevreye açıktır (m. 10). Arşiv bilgilerini kullanılış amacını belirterek kişinin kendisi ya da vekâletnamede açıkça yetkilendirilmiş vekili isteyebilir. Bunun dışında soruşturma veya kovuşturma kapsamında cumhuriyet başsavcılıkları, hâkim ve mahkemeler, yetkili seçim kurulları ve özel kanunlarda gösterilen hâllerde ilgili kamu kurumları da isteyebilir. Kanunda açıkça belirtilmedikçe, bir kişi hakkında karar verilirken yakınının adli sicil ve arşiv kayıtları istenemez. On sekiz yaşından küçüklerin kayıtlarını ise yalnızca yargı mercileri soruşturma ve kovuşturma kapsamında isteyebilir.
 
