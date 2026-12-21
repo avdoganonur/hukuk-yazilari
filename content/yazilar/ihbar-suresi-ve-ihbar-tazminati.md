@@ -25,6 +25,8 @@ dayanak:
     not: "İşçinin haklı nedenle derhal feshi"
   - ad: "4857 sayılı İş Kanunu m. 25"
     not: "İşverenin haklı nedenle derhal feshi"
+  - ad: "4857 sayılı İş Kanunu m. 26"
+    not: "Ahlak ve iyiniyet kurallarına aykırılığa dayanan derhal fesihte altı iş günü ve bir yıllık süreler"
   - ad: "4857 sayılı İş Kanunu m. 27"
     not: "Yeni iş arama izni"
   - ad: "4857 sayılı İş Kanunu m. 32"

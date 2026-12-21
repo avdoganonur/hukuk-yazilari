@@ -19,6 +19,8 @@ dayanak:
     not: "Belirli süreli sözleşmenin zincirleme yapılması"
   - ad: "4857 sayılı İş Kanunu m. 18"
     not: "İş güvencesinin kapsamı: otuz işçi, altı aylık kıdem, belirsiz süreli sözleşme; kıdemin birleştirilmesi"
+  - ad: "4857 sayılı İş Kanunu m. 20"
+    not: "İşe iade davasında feshin geçerli sebebe dayandığını ispat yükünün işverende olması"
   - ad: "4857 sayılı İş Kanunu m. 109"
     not: "Fesih sonucunu doğuracak bildirimlerin yazılı yapılması (7555 s.K. m. 23 ile değişik)"
   - ad: "4857 sayılı İş Kanunu m. ek 3"
@@ -61,13 +63,13 @@ Eşiklerin hesabı da tartışma konusudur. Altı aylık kıdemin hesabında ayn
 
 Tazminat işverenin feshi için öngörülmüştür. 17. madde belirsiz süreli sözleşmelerin feshini düzenlediğinden belirli süreli sözleşmeler kural olarak kapsam dışıdır; ancak esaslı bir neden olmadan üst üste yapılan belirli süreli sözleşme başlangıçtan itibaren belirsiz süreli sayılır (m. 11).
 
-Anayasa Mahkemesi, m. 17/6'nın ikinci tümcesine yönelik itiraz başvurusunu reddetmiştir (AYM, E.2006/11, K.2006/17, 07.02.2006; RG 15.12.2006/26377). Kararda "İş güvencesi kapsamında olan ve olmayan işçilerin hukuksal konumları aynı olmadığından" aralarında eşitlik karşılaştırması yapılamayacağı belirtilmiştir.
+Anayasa Mahkemesi, m. 17/6'nın ikinci tümcesindeki "...18, 19, 20 ve 21 inci maddelerinin uygulanma alanı dışında kalan işçilerin..." ibaresine yönelik itiraz başvurusunu reddetmiştir (AYM, E.2006/11, K.2006/17, 07.02.2006; RG 15.12.2006/26377). Kararda "İş güvencesi kapsamında olan ve olmayan işçilerin hukuksal konumları aynı olmadığından" aralarında eşitlik karşılaştırması yapılamayacağı belirtilmiştir.
 
 ## Fesih hakkının kötüye kullanılması ölçütü
 
 Kanun kötüniyetin tanımını yapmaz. Dayanak, herkesin haklarını kullanırken dürüstlük kurallarına uymak zorunda olduğunu ve bir hakkın açıkça kötüye kullanılmasını hukuk düzeninin korumadığını öngören TMK m. 2'dir. İş güvencesi dışındaki işçi için işverenin geçerli sebep gösterme yükümlülüğü bulunmadığından, feshin sebepsiz ya da haksız görünmesi onu tek başına kötüniyetli yapmaz. Aranan, fesih hakkının dürüstlük kuralına aykırı biçimde, gerçek amacından saptırılarak kullanılmasıdır.
 
-Öğretide aktarıldığına göre kanun gerekçesinde işçinin işvereni şikâyet etmesi, dava açması veya tanıklık yapması kötüniyet örneği olarak gösterilmiş; Yargıtay kararlarında sendika üyeliği, hamilelik, SGK'ya şikâyet ve sigortasız çalıştırmaya itiraz gibi hâller de kötüniyetli fesih sayılmıştır (Dinkırcı, Sakarya Üniversitesi Hukuk Fakültesi Dergisi, C. 9, S. 2, 2021). Bakanlığın 2025 tarihli iş teftiş el kitabında da hamilelik, doğum izni, askerlik, yasal hakların aranması ve siyasi görüş nedeniyle yapılan feshin kötüniyet sayılabileceği belirtilmektedir. Liste sınırlı değildir. Kanaatimizce altı aylık kıdemin dolmasından hemen önce, başka bir açıklaması bulunmayan fesih de iş güvencesine kavuşmayı önleme amacı taşıdığı ölçüde bu kapsamda değerlendirilebilir.
+Öğretide aktarıldığına göre kanun gerekçesinde işçinin işvereni şikâyet etmesi, dava açması veya tanıklık yapması kötüniyet örneği olarak gösterilmiş; Yargıtay kararlarında sendika üyeliği, hamilelik ve sigortasız çalıştırılma nedeniyle SGK'ya şikâyet gibi hâller de kötüniyetli fesih sayılmıştır (Dinkırcı, Sakarya Üniversitesi Hukuk Fakültesi Dergisi, C. 9, S. 2, 2021). Bakanlık Rehberlik ve Teftiş Başkanlığı ile ILO Türkiye Ofisinin hazırladığı Aralık 2025 tarihli iş teftiş ve rehberlik el kitabında da hamilelik, doğum izni, askerlik, yasal hakların aranması ve siyasi görüş nedeniyle yapılan feshin kötüniyet sayılabileceği belirtilmektedir. Liste sınırlı değildir. Kanaatimizce altı aylık kıdemin dolmasından hemen önce, başka bir açıklaması bulunmayan fesih de iş güvencesine kavuşmayı önleme amacı taşıdığı ölçüde bu kapsamda değerlendirilebilir.
 
 Değerlendirme olayın bütününe bakılarak yapılır. Fesih tarihi ile işçinin hak talebi, şikâyeti, rapor alması veya gebeliğini bildirmesi arasındaki zaman yakınlığı, işverenin gösterdiği gerekçenin tutarlılığı ve aynı dönemde başka işçilerin durumu belirleyici olur. Gebelik nedeniyle fesih ayrıca [hamile işçinin işten çıkarılması yazısında](/yazilar/hamile-iscinin-isten-cikarilmasi/) ele alınmıştır.
 
