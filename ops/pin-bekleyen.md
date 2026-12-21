@@ -130,3 +130,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - isyerinde-kiyafet-ve-dis-gorunum-kurallari (20.12)
 - ise-alimda-ve-calisirken-adli-sicil-kaydi (20.12)
 - okulda-ogrencinin-zarar-gormesi-ve-tazminat (20.12)
+- hirsizlik-ve-zimmet-suphesiyle-is-sozlesmesinin-feshi (21.12)
+- isyerinde-kavga-ve-hakaret-nedeniyle-fesih (21.12)
+- sirket-ortagi-mudur-ve-yonetim-kurulu-uyesinin-isci-sayilmasi (21.12)
+- iscinin-sirket-araciyla-kaza-yapmasi-ve-trafik-cezalari (21.12)
+- dugun-salonu-ve-organizasyon-sozlesmesinin-iptali (21.12)
