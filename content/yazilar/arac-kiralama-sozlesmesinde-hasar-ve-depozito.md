@@ -6,6 +6,7 @@ kisaca:
   - "Kiraya veren aracı geri alırken gözden geçirip eksiklikleri hemen ve yazılı bildirmezse kiracı kural olarak sorumluluktan kurtulur."
   - "Konut ve çatılı işyeri kiralarındaki güvence sınırı araç kiralamada uygulanmaz; depozito ve provizyon şartları sözleşme denetimiyle sınırlanır."
 tarih: 2026-12-14
+guncelleme: 2026-12-21
 alan: tuketici-hukuku
 dayanak:
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 20"
@@ -124,7 +125,7 @@ Araç kiralamada güvence çoğunlukla nakit depozito yerine kredi kartı üzeri
 
 Asıl sorun, kiralama şirketinin hasar, trafik cezası ya da ek ücret gerekçesiyle provizyonu tahsile dönüştürmesidir. Sözleşmede kiracının buna önceden yetki verdiği bir kayıt bulunması, alacağın varlığını ve miktarını ispat yükünü kaldırmaz. Kanaatimizce hasar tutarını tek taraflı belirleme ve bunu kiracıya bildirmeksizin karttan çekme yetkisi veren kayıt, tüketici sözleşmesinde 6502 m. 5 bakımından ciddi bir dengesizlik yaratır. Bu durumda kiracı, çekilen tutarın iadesini istirdat talebiyle, henüz çekilmemiş bir alacak için ise menfi tespit talebiyle ileri sürebilir. Kart çıkaran kuruluşa itiraz süreçleri ayrıca işletilebilir; ancak bu yol hukuki uyuşmazlığı sonuçlandırmaz.
 
-Trafik cezaları ve köprü-otoyol geçiş ücretleri ayrı bir kalemdir. Kira süresi içinde işlenen ihlal nedeniyle düzenlenen idari para cezası çoğu kez plaka üzerinden araç sahibi adına tebliğ edilir. Kiralama şirketi bu cezayı ödemişse, kira süresi içindeki kullanımdan doğduğu ölçüde kiracıdan isteyebilir; bu talebin dayanağı sözleşme ve sözleşmeye aykırı kullanımdır. Geçiş ücretleri bakımından da aynı ilke geçerlidir: kira süresi içinde yapılan geçişin ücreti kiracıya aittir, ihlalli geçiş nedeniyle doğan ceza da sözleşmeye aykırı kullanım sayılabilir.
+Trafik cezaları ve köprü-otoyol geçiş ücretleri ayrı bir kalemdir. 7574 sayılı Kanunla KTK m. 116'ya eklenen hükme göre, ihlal tarihinde aracın kiralandığı kolluk kayıtlarından tespit edilir ve kiracının tebligata elverişli adresi bulunursa tutanak kiracı adına düzenlenip ceza kiracıdan tahsil edilir; bu şartlar oluşmazsa tebligat plaka üzerinden araç sahibine yapılır. Kiralama şirketi cezayı ödemek zorunda kalmışsa, kira süresi içindeki kullanımdan doğduğu ölçüde kiracıdan isteyebilir; bu talebin dayanağı sözleşme ve sözleşmeye aykırı kullanımdır. Geçiş ücretleri bakımından da aynı ilke geçerlidir: kira süresi içinde yapılan geçişin ücreti kiracıya aittir, ihlalli geçiş nedeniyle doğan ceza da sözleşmeye aykırı kullanım sayılabilir.
 
 Bu kalemlerde sık rastlanan sorunlar ise şunlardır:
 

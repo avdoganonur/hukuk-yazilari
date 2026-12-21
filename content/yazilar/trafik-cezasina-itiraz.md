@@ -6,6 +6,7 @@ kisaca:
   - "Süresinde itiraz edilmezse ceza kesinleşir; başvuru harca tabi değildir."
   - "Ceza ödeme süresi içinde ödenirse yüzde yirmi beş indirim uygulanır; ödeme yapmak itiraz hakkını etkilemez."
 tarih: 2026-10-17
+guncelleme: 2026-12-21
 alan: vergi-hukuku
 dayanak:
   - ad: "5326 sayılı Kabahatler Kanunu m. 17"
@@ -22,12 +23,12 @@ dayanak:
   - ad: "5326 sayılı Kabahatler Kanunu m. 31"
     not: "Harç, masraf ve vekâlet ücreti"
   - ad: "2918 sayılı Karayolları Trafik Kanunu m. 114"
-    not: "Tutanak düzenlemeye yetkili personel"
+    not: "Tutanak düzenlemeye yetkili personel; tutanakta personel tanıtım numarası (7574)"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2918&MevzuatTur=1&MevzuatTertip=5"
   - ad: "2918 sayılı Karayolları Trafik Kanunu m. 115"
     not: "Para cezalarının ödenme süresi ve gecikme faizi"
   - ad: "2918 sayılı Karayolları Trafik Kanunu m. 116"
-    not: "Plakaya göre tutanak düzenlenmesi ve tebligat"
+    not: "Plakaya göre tutanak düzenlenmesi ve tebligat; kiralık araçta kiracı adına düzenleme (7574)"
   - ad: "5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun m. 10"
     not: "Sulh ceza hâkimliği"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5235&MevzuatTur=1&MevzuatTertip=5"
@@ -35,7 +36,7 @@ sss:
   - soru: "Cezayı indirimli ödersem itiraz hakkımı kaybeder miyim?"
     cevap: "Hayır. Kabahatler Kanunu, ödeme yapılmasının kişinin karara karşı kanun yoluna başvurma hakkını etkilemediğini açıkça söyler. İtiraz kabul edilip ceza kaldırılırsa, ödenen tutarın iadesi gündeme gelir."
   - soru: "Arabayı o gün başkası kullanıyordu, ceza bana mı yazılır?"
-    cevap: "Sürücüsü tespit edilemeyen araçlara tutanak plakaya göre düzenlenir ve tebligat, trafik kaydında araç sahibi görünen kişiye yapılır. Aracın ihlal tarihinde kiralanmış olduğu kanunda sayılan kayıtlardan tespit edilebiliyor ve kiracının tebligata uygun adresi varsa, 2026'da yapılan değişiklikle tutanak kiracı adına düzenlenir. Bunun dışındaki durumlarda aracı başkasının kullandığı iddiası, itiraz dilekçesinde delilleriyle birlikte ileri sürülmelidir."
+    cevap: "Sürücüsü tespit edilemeyen araçlara tutanak plakaya göre düzenlenir ve tebligat, trafik kaydında araç sahibi görünen kişiye yapılır. Aracın ihlal tarihinde kiralanmış olduğu kanunda sayılan kayıtlardan tespit edilebiliyor ve kiracının tebligata uygun adresi varsa, 7574 sayılı Kanunla 2026'da yapılan değişiklikle tutanak kiracı adına düzenlenir ve ceza kiracıdan tahsil edilir. Bunun dışındaki durumlarda aracı başkasının kullandığı iddiası, itiraz dilekçesinde delilleriyle birlikte ileri sürülmelidir."
   - soru: "Ödeme süresi geçerse ne olur?"
     cevap: "Trafik para cezası derhâl ödenmezse, tutanağın tebliğinden itibaren bir ay içinde ödenmelidir. Bu sürede ödenmeyen cezaya her ay için yüzde beş gecikme faizi eklenir; ay kesirleri tam ay sayılır ve bu şekilde bulunan tutar cezanın iki katını geçemez. Süresinde ödenmeyen cezalar, kamu alacaklarının tahsiline ilişkin 6183 sayılı Kanun'a göre takip edilir."
 ---
@@ -43,9 +44,9 @@ Trafik polisinin ya da jandarmanın düzenlediği ceza tutanağı, adına "trafi
 
 ## Ceza nasıl tebliğ edilir
 
-Karayolları Trafik Kanunu'na göre tutanağı, yetki alanı içinde emniyet ve jandarma personeli ile kanunda sayılan diğer kamu görevlileri düzenler. Sürücü yolda durdurulup ceza kendisine yerinde bildirilmişse buna tefhim, yani yüze karşı bildirme denir; itiraz süresi bu tarihten başlar.
+Karayolları Trafik Kanunu'na göre tutanağı, yetki alanı içinde emniyet ve jandarma personeli ile kanunda sayılan diğer kamu görevlileri düzenler. 7574 sayılı Kanunla yapılan değişiklikten sonra tutanaklarda görevlinin açık kimliği yerine personel tanıtım numarası yazılır. Sürücü yolda durdurulup ceza kendisine yerinde bildirilmişse buna tefhim, yani yüze karşı bildirme denir; itiraz süresi bu tarihten başlar.
 
-Sürücüsü tespit edilemeyen araçlarda, örneğin hatalı park ya da kameraya yakalanan ihlallerde tutanak plakaya göre düzenlenir. Tebligat, trafik kaydında araç sahibi görünen kişiye posta yoluyla yapılır. Bu yolla tebliğ edilemeyen tutanaklar, ilgili tahsil dairesinin ilan yerinde liste hâlinde ilan edilir ve ilan tarihini izleyen otuzuncu gün tebligat yapılmış sayılır. Adres bilgilerinizin güncel olmaması, haberiniz olmadan sürenin işlemesine yol açabilir. Bu yüzden tebligat zarfının ya da elektronik tebligatın hangi gün alındığını not etmek, on beş günün hesabında belirleyicidir.
+Sürücüsü tespit edilemeyen araçlarda, örneğin hatalı park ya da kameraya yakalanan ihlallerde tutanak plakaya göre düzenlenir. Tebligat, trafik kaydında araç sahibi görünen kişiye posta yoluyla yapılır. 7574 sayılı Kanunla eklenen hükme göre ise ihlal tarihinde aracın kiralanmış olduğu kanunda gösterilen kolluk kayıtlarından tespit edilir ve kiracının tebligata elverişli adresi bulunursa, tutanak kiracı adına düzenlenip tebliğ edilir ve ceza kiracıdan tahsil edilir. Bu yolla tebliğ edilemeyen tutanaklar, ilgili tahsil dairesinin ilan yerinde liste hâlinde ilan edilir ve ilan tarihini izleyen otuzuncu gün tebligat yapılmış sayılır. Adres bilgilerinizin güncel olmaması, haberiniz olmadan sürenin işlemesine yol açabilir. Bu yüzden tebligat zarfının ya da elektronik tebligatın hangi gün alındığını not etmek, on beş günün hesabında belirleyicidir.
 
 ## İtiraz süresi ve yeri
 
@@ -77,4 +78,4 @@ Kişinin ekonomik durumu müsait değilse, ilk taksidin peşin ödenmesi şartı
 
 Trafik cezaları muhasebe birimlerine, vergi dairelerine ve Gelir İdaresi Başkanlığınca yetkilendirilen bankalar ile PTT aracılığıyla ödenebilir; kredi kartıyla ödeme de mümkündür. Karayolları Trafik Kanunu'na göre tutanağı düzenlemeye yetkili personel trafik idari para cezasını tahsil edemez.
 
-Ceza tutarları her yıl yeniden değerleme oranında artırıldığı için, tutanaktaki rakamın doğruluğu da ihlal tarihindeki tutara göre kontrol edilmelidir. Trafik kazası sonucu yaralanma gibi suç oluşturan olaylar ise bu yazının konusu değildir; onlar ceza yargılamasında ayrıca ele alınır.
+Ceza tutarları yeniden değerleme oranında artırıldığı ve birçok ihlal için 2026'da 7574 sayılı Kanunla yeniden belirlendiği için, tutanaktaki rakamın doğruluğu ihlal tarihinde geçerli güncel tarifeye bakılarak kontrol edilmelidir. Trafik kazası sonucu yaralanma gibi suç oluşturan olaylar ise bu yazının konusu değildir; onlar ceza yargılamasında ayrıca ele alınır.
