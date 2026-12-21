@@ -7,13 +7,14 @@ kisaca:
   - "Aynı yıl içinde ikinci kez 100 puanı dolduranın ehliyeti 4 ay geri alınır; muayene sonucu belirleyicidir."
   - "Aday sürücülük süresinde 75 ceza puanının aşılması ehliyetin iptaline yol açar."
 tarih: 2026-10-19
+guncelleme: 2026-12-21
 alan: vergi-hukuku
 dayanak:
   - ad: "2918 sayılı Karayolları Trafik Kanunu m. 118"
     not: "Ceza puanı sistemi ve sürücü belgesinin geri alınması"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2918&MevzuatTur=1&MevzuatTertip=5"
   - ad: "2918 sayılı Karayolları Trafik Kanunu m. 36"
-    not: "Geri alınan veya iptal edilen belgeyle araç kullanmanın yaptırımı"
+    not: "Geri alınan veya iptal edilen belgeyle araç kullanmanın yaptırımı; izin veren işletene ceza (7574 ile değişik)"
   - ad: "Karayolları Trafik Yönetmeliği m. 167"
     not: "Ceza puanı uygulaması ve belgenin geçici olarak geri alınması"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=8182&MevzuatTur=7&MevzuatTertip=5"
@@ -25,7 +26,7 @@ sss:
   - soru: "Hangi ihlalin kaç puan olduğunu nereden öğrenebilirim?"
     cevap: "Her ihlalin puanı Karayolları Trafik Yönetmeliği'nin ekindeki Sürücülere Uygulanacak Ceza Puanı Cetveli'nde gösterilir. Cetvel yönetmelikle değiştirilebildiği için güncel hâline bakmak gerekir."
   - soru: "Ehliyetim geri alınmışken araç kullanırsam ne olur?"
-    cevap: "Geri alma süresi içinde araç kullandığı tespit edilen sürücüye Karayolları Trafik Kanunu'nun 36. maddesine göre idari para cezası verilir. Belgesi iptal edildiği hâlde araç kullananlar için de aynı maddede ayrı bir yaptırım vardır. Tutarlar kanun değişiklikleriyle güncellendiği için burada yer verilmemiştir."
+    cevap: "Geri alma süresi içinde araç kullandığı tespit edilen sürücüye Karayolları Trafik Kanunu'nun 36. maddesine göre idari para cezası verilir. 7574 sayılı Kanunla değişik hâliyle aynı madde, belgesi iptal edildiği hâlde araç kullananlara da aynı yaptırımı öngörür; bu hâllerde aracın sürülmesine izin veren işletene de ayrıca idari para cezası verilir. Tutarlar için güncel tarifeye bakılmalıdır."
   - soru: "Haksız bulduğum bir cezanın puanı da işlenir mi?"
     cevap: "Puan, sürücüye uygulanan ceza için verilir. Bu yüzden haksız olduğunu düşündüğünüz bir cezaya süresi içinde itiraz etmek, puan hesabı bakımından da önem taşır. İtiraz süresi ve usulü ayrı bir yazıda anlatılıyor."
 ---
@@ -58,13 +59,13 @@ Puan hesabıyla ilgili iki ayrıntı daha vardır:
 
 ## Ölümlü kazada ayrı kural
 
-Ceza puanından bağımsız bir geri alma hâli daha vardır. Ölümle sonuçlanan bir trafik kazasına asli kusurlu olarak sebebiyet veren sürücünün belgesi 1 yıl süreyle geri alınır (KTK m. 118). Yönetmeliğe göre bu geri almaya ilgili mahkeme karar verir. Burada puanın kaç olduğuna bakılmaz; tek bir kaza yeterlidir. Kazadan doğan ceza davası ise ayrı bir yargılamadır.
+Ceza puanından bağımsız geri alma hâlleri de vardır. 7574 sayılı Kanunla yapılan değişikliklerden sonra Kanun; bazı şerit ve yön kurallarının ihlali (m. 46), kırmızı ışık ihlalinin bir yıl içinde tekrarlanması (m. 47), belirli sınırları aşan hız ihlalleri (m. 51) ve emniyet kemeri ihlalinin tekrarı (m. 78) gibi hâllerde puandan bağımsız olarak belgenin geri alınmasını öngörür; alkol ve uyuşturucuya ilişkin hâller m. 48'de ayrıca düzenlenir. Süre ve şartlar için ilgili maddenin güncel metnine bakılmalıdır. Bunlardan biri de ölümlü kazadır: Ölümle sonuçlanan bir trafik kazasına asli kusurlu olarak sebebiyet veren sürücünün belgesi 1 yıl süreyle geri alınır (KTK m. 118). Yönetmeliğe göre bu geri almaya ilgili mahkeme karar verir. Burada puanın kaç olduğuna bakılmaz; tek bir kaza yeterlidir. Kazadan doğan ceza davası ise ayrı bir yargılamadır.
 
 ## Geri alma süresince araç kullanmak
 
 Belgenin geri alınması bir tutanakla tespit edilir ve belge süre sonunda imza karşılığı sürücüye teslim edilir. Belge işlem sırasında sürücünün yanında değilse ya da başka bir nedenle teslim alınamazsa geri alma işlemi bilgisayar kayıtlarına işlenir. Yani belgenin fiziken sürücüde kalması, geri almanın hüküm doğurmadığı anlamına gelmez.
 
-Geri alma süresi içinde araç kullandığı tespit edilen sürücüye Karayolları Trafik Kanunu'nun 36. maddesine göre idari para cezası verilir. Bu ceza, sürücü belgesi hiç olmadan araç kullanmaya öngörülen cezadan daha ağırdır. Tutarlar kanun değişiklikleriyle güncellendiği için burada rakam verilmemiştir.
+Belgesi geçici olarak veya tedbiren geri alınmışken araç kullandığı tespit edilen sürücüye, 7574 sayılı Kanunla değişik Karayolları Trafik Kanunu'nun 36. maddesine göre idari para cezası verilir; belgesi iptal edilmiş olduğu hâlde araç kullanan da aynı yaptırıma tabidir. Bu ceza, sürücü belgesi hiç olmadan araç kullanmaya öngörülen cezadan daha ağırdır. Aynı maddeye göre bu kişilerin aracı sürmesine izin veren işletene de tescil plakası üzerinden ayrıca idari para cezası verilir. Tutarlar için güncel tarifeye bakılmalıdır.
 
 ## Yeni sürücüler: aday sürücülük ve 75 puan
 
