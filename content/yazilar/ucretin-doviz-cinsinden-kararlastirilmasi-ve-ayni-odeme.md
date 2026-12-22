@@ -4,7 +4,7 @@ aciklama: "4857 m. 32, 32 sayılı Karar ve Tebliğ m. 8 istisnaları, kur fark�
 kisaca:
   - "4857 m. 32 uyarınca ücret kural olarak Türk parasıyla ödenir; döviz kararlaştırılmışsa ödeme günündeki rayiçle Türk parası ödenebilir."
   - "32 sayılı Karar m. 4/g yurt içindeki iş sözleşmelerinde döviz ücreti yasaklar; yurt dışında ifa ve gemi adamları gibi istisnalar Tebliğ m. 8'dedir."
-  - "Yemek, konut ve yakacak gibi ayni yardımlar parayla ödenen ücretin yerini tutmaz, ancak kıdem tazminatında ücrete eklenir."
+  - "Yemek, konut ve yakacak gibi ayni yardımlar parayla ödenen ücretin yerini tutmaz, ancak süreklilik taşıdıkça kıdem tazminatında ücrete eklenir."
   - "Döviz olarak istenen alacakta 3095 m. 4/a uyarınca o paranın bir yıl vadeli mevduatına uygulanan en yüksek faiz istenir."
 tarih: 2026-12-22
 alan: is-hukuku
@@ -43,7 +43,7 @@ sss:
   - soru: "İşyerinde verilen yemek veya lojman, eksik ödenen ücretin yerine sayılabilir mi?"
     cevap: "Hayır. 4857 m. 32 ücreti parayla ödenen tutar olarak tanımlar; ayni yardım parayla ödenmesi gereken ücretin karşılığı olarak mahsup edilemez. Asgari Ücret Yönetmeliği de sosyal yardımlar sebebiyle asgari ücretten indirim yapılmasını yasaklar. Bu yardımlar ise süreklilik taşıdıkları ölçüde kıdem tazminatı hesabında giydirilmiş ücrete eklenir."
   - soru: "Döviz ücretli işçinin kıdem tazminatı dolar olarak istenebilir mi?"
-    cevap: "Öğretide aktarılan Yargıtay kararlarına göre işçinin talebi hâlinde istenebilir; kıdem tazminatının Türk parasıyla ödenmesini zorunlu kılan bir hüküm bulunmadığı kabul edilmektedir. Tavan denetimi fesih tarihindeki Türk lirası karşılığı üzerinden yapılır. Tavanı aşan tutar tavanla sınırlanır ve aynı kurla yabancı paraya çevrilir. Bu talebe döviz mevduatı faizi uygulanır."
+    cevap: "Öğretide aktarılan Yargıtay kararlarına göre işçinin talebi hâlinde istenebilir. Tavan denetimi fesih tarihindeki Türk lirası karşılığı üzerinden yapılır. Tavanı aşan tutar tavanla sınırlanır ve aynı kurla yabancı paraya çevrilir. Kanaatimizce döviz olarak istenen kıdem tazminatına da 3095 m. 4/a'daki döviz mevduatı faizi uygulanmalıdır."
 ---
 Ücretin döviz olarak kararlaştırıldığı dosyalar artık yalnız yurt dışı şantiye işçileriyle sınırlı değildir. Yabancı sermayeli şirketlerin yazılım ekipleri, serbest bölgedeki işyerleri, gemi adamları ve yabancı uyruklu çalışanlar döviz ücretin olağan görüldüğü alanlardır. Uyuşmazlık çoğu zaman üç noktada çıkar: döviz ücret kaydının geçerliliği, işverenin dövizi hangi kurla Türk lirasına çevirdiği ve kıdem tazminatının hangi para birimi üzerinden hesaplanacağı. Bunlara, ücretin bir kısmının yemek, konut veya yakacak gibi ayni edimlerle karşılandığı dosyalarda ayni ödemenin sınırları eklenir.
 
@@ -83,13 +83,13 @@ Kanaatimizce kur farkı alacağı bağımsız bir alacak türü değildir; ücre
 
 4857 m. 32/1'deki tanım ücreti para ile ödenen tutara bağlar. Bu tanım, ücretin üretilen malla, yiyecekle veya başka bir ayni edimle ödenmesini dışlar. Üçüncü fıkradaki "diğer herhangi bir şekilde ödenemez" ifadesi de kanaatimizce paranın yerine geçirilen her türlü ödeme aracını, bu arada işyerinde harcanabilen kartları ve altın gibi değerleri kapsar. İşverenin işçiye kendi ürününden vermesi, ücretin bir kısmı olarak kabul edilemez; böyle bir ödeme işverenin parayla ödeme borcunu sona erdirmez.
 
-Ayni yardım ise bundan farklıdır. İşyerinde verilen yemek, lojman, yakacak, giyim gibi edimler ücretin yerine geçmeyen, ona ek olarak sağlanan menfaatlerdir. Asgari Ücret Yönetmeliği m. 12 uyarınca işçilere sağlanan sosyal yardımlar sebebiyle asgari ücretten indirim yapılamaz; ayrıntı [asgari ücret yazısındadır](/yazilar/asgari-ucret-ve-asgari-ucretin-altinda-odeme/). Özkaraca da iş sözleşmesindeki ayni kömür veya altın yardımı kayıtlarının 32 sayılı Karar yasağının kapsamına girmediğini, ancak nakdi ücretin gizlenmesine yönelik düzenlemelerin yasak kapsamında kalacağını belirtir.
+Ayni yardım ise bundan farklıdır. İşyerinde verilen yemek, lojman, yakacak, giyim gibi edimler ücretin yerine geçmeyen, ona ek olarak sağlanan menfaatlerdir. Asgari Ücret Yönetmeliği m. 12 uyarınca işçilere sağlanan sosyal yardımlar sebebiyle asgari ücretten indirim yapılamaz; ayrıntı [asgari ücret yazısındadır](/yazilar/asgari-ucret-ve-asgari-ucretin-altinda-odeme/). Özkaraca da iş sözleşmesindeki ayni kömür veya altın yardımı kayıtlarının 32 sayılı Karar yasağının kapsamına girmediğini, ancak nakden ödenen yakacak, yol veya yemek parası gibi ücret eklerinin ve ücretin bir kısmının sosyal yardım adı altında altın olarak ödenmesi gibi yasağı dolanmaya yönelik düzenlemelerin yasak kapsamında kalacağını belirtir.
 
 Kıdem tazminatı bakımından 1475 m. 14 ücrete ilaveten sağlanan para ve para ile ölçülebilen menfaatleri hesaba katar. Yamakoğlu, Yargıtay uygulamasında ayni menfaatlerin giydirilmiş ücrete katılabilmesi için süreklilik taşıması ve para ile ölçülebilmesi gerektiğini, değerin önce işverenin maliyet kayıtlarından belirlendiğini aktarır. Aynı çalışmada yurt dışı şantiye işçilerinde yemek ve barınma için aylık döviz cinsinden bir değerin kabul edildiği kararlara da yer verilir. Lojmanın sözleşme sona erdikten sonraki durumu [işveren lojmanı yazısının](/yazilar/isveren-lojmani-ve-is-sozlesmesinin-sona-ermesi/) konusudur.
 
 ## Kıdem tazminatında döviz ücret, tavan ve faiz
 
-Döviz ücretli işçinin kıdem tazminatında ilk soru tazminatın hangi para birimiyle isteneceğidir. Yamakoğlu'nun aktardığı Yargıtay uygulamasına göre döviz ücretli işçinin kıdem tazminatı, işçinin talebi hâlinde yabancı para üzerinden hesaplanabilir. Bu kararlarda kıdem tazminatının Türk parasıyla ödenmesini zorunlu kılan bir yasal düzenleme bulunmadığı kabul edilmektedir.
+Döviz ücretli işçinin kıdem tazminatında ilk soru tazminatın hangi para birimiyle isteneceğidir. Yamakoğlu'nun aktardığı Yargıtay uygulamasına göre döviz ücretli işçinin kıdem tazminatı, işçinin talebi hâlinde yabancı para üzerinden hesaplanabilir.
 
 Tavan bakımından yöntem şudur: döviz ücret fesih tarihindeki Merkez Bankası efektif satış kuruyla Türk lirasına çevrilir ve bir yıl için ödenecek tutarın fesih tarihinde geçerli tavanı aşıp aşmadığına bakılır. Tavan aşılıyorsa tutar tavanla sınırlanır ve aynı kurla yeniden yabancı paraya çevrilir. Tavan dönemsel olarak belirlendiğinden rakamı için [kıdem tazminatı tavanı yazısına](/yazilar/kidem-tazminati-tavani/) bakılmalıdır. Kanaatimizce işverenin döviz olarak yaptığı kısmi ödeme de, tavan üzerinden bulunan tutar dövize çevrildikten sonra aynı para biriminde mahsup edilmelidir.
 
