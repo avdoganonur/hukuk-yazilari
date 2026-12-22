@@ -4,13 +4,13 @@ aciklama: "5199 sayılı Kanunun 7527 sonrası hâli, belediyenin hizmet kusuru,
 kisaca:
   - "Sahipsiz hayvan saldırısından doğan zarar, kural olarak idarenin hizmet kusuruna dayanan tam yargı davasıyla istenir."
   - "Dava açmadan önce idareye, öğrenmeden itibaren bir yıl ve her hâlde olaydan itibaren beş yıl içinde başvurulmalıdır."
-  - "7527 sayılı Kanun, sahipsiz hayvanların bakımevine götürülmesini ve sahiplendirilinceye kadar orada tutulmasını zorunlu kıldı."
+  - "7527 sayılı Kanunla, rehabilite edilen köpeklerin alındıkları ortama bırakılması yerine sahiplendirilinceye kadar bakımevinde barındırılması kuralı getirildi."
   - "Hayvanın bakımını ve yönetimini üstlenen bir kişi varsa, ona karşı TBK m. 67 uyarınca adli yargıda dava açılır."
 tarih: 2026-12-22
 alan: tazminat-hukuku
 dayanak:
   - ad: "5199 sayılı Hayvanları Koruma Kanunu m. 6"
-    not: "Sahipsiz hayvanların bakımevine götürülmesi; rehabilite edilen köpeklerin sahiplendirilinceye kadar bakımevinde barındırılması (7527 m. 4)"
+    not: "Sahipsiz hayvanların bakımevine götürülmesi (6/4 ilk cümle); rehabilite edilen köpeklerin sahiplendirilinceye kadar bakımevinde barındırılması (6/4 son cümle, 7527 m. 4)"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5199&MevzuatTur=1&MevzuatTertip=5"
   - ad: "5199 sayılı Hayvanları Koruma Kanunu m. 13"
     not: "Ötanazi; tehlike oluşturan, tedavi edilemeyen hastalığı bulunan veya sahiplenilmesi yasak köpekler (7527 m. 5)"
@@ -27,6 +27,8 @@ dayanak:
     not: "İdari işlemden doğan zararda tam yargı davası"
   - ad: "2577 sayılı İdari Yargılama Usulü Kanunu m. 13"
     not: "İdari eylemden doğan zararda idareye ön başvuru; bir ve beş yıllık süreler"
+  - ad: "2577 sayılı İdari Yargılama Usulü Kanunu m. 16"
+    not: "Tam yargı davasında miktarın nihai karara kadar bir defaya mahsus artırılması, 16/4"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 67"
     not: "Hayvan bulunduranın sorumluluğu ve kurtuluş kanıtı"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5"
@@ -39,7 +41,7 @@ sss:
   - soru: "Saldıran köpeğin hangi belediyenin sınırında yaşadığı bilinmiyorsa kime başvurulur?"
     cevap: "Olay yerindeki ilçe belediyesi, büyükşehir veya il belediyesi ve valilik birlikte muhatap alınabilir. Danıştay Dergisi'nde yayımlanan bir incelemede, Danıştay'ın valiliğin ve büyükşehir belediyesinin davaya dahil edilmesini aradığı kararlar aktarılmaktadır. Kanaatimizce ön başvurunun bütün olası sorumlu idarelere aynı gün yapılması, sonradan husumet tartışmasını önler."
   - soru: "Belediye, bakımevi kurma süresinin 2028 sonuna kadar uzatıldığını ileri sürerek sorumluluktan kurtulabilir mi?"
-    cevap: "Geçici m. 4'teki 31/12/2028 süresi bakımevlerinin kurulması ve iyileştirilmesine ilişkindir. Sahipsiz hayvanların bakımevine götürülmesi zorunluluğu ise 7527 sayılı Kanunun yayımıyla yürürlüğe giren m. 6'da yer alır. Kanaatimizce geçiş süresi hizmet kusuru değerlendirmesinde tartışılabilir, ancak kendi başına sorumluluğu ortadan kaldıran bir sebep sayılmamalıdır; konu yargı kararlarıyla netleşmiş değildir."
+    cevap: "Geçici m. 4'teki 31/12/2028 süresi bakımevlerinin kurulması ve iyileştirilmesine ilişkindir. Sahipsiz hayvanların bakımevine götürülmesi zorunluluğu ise Kanunun ilk metninden beri m. 6/4'te yer almakta; rehabilite edilen köpeklerin sahiplendirilinceye kadar bakımevinde barındırılması kuralı da 7527 sayılı Kanunun yayımıyla yürürlüğe girmiş bulunmaktadır. Kanaatimizce geçiş süresi hizmet kusuru değerlendirmesinde tartışılabilir, ancak kendi başına sorumluluğu ortadan kaldıran bir sebep sayılmamalıdır; konu yargı kararlarıyla netleşmiş değildir."
   - soru: "Köpekten kaçarken araç çarparsa dava hangi yargı yerinde açılır?"
     cevap: "Uyuşmazlık Mahkemesi 07/07/2025 tarihli, E. 2025/337, K. 2025/504 sayılı kararında, köpekten kaçarken motosikletin çarptığı yayanın belediyelere ve valiliğe açtığı davada, zarar trafik kazasından doğduğu için 2918 m. 110 uyarınca adli yargıyı görevli saydı. Karar oyçokluğuyla verildi ve karşı oy, uyuşmazlığın hizmet kusuru nedeniyle idari yargıda görülmesi gerektiğini savundu."
   - soru: "Hayvanın bir sahibi varsa belediyeye de başvurulabilir mi?"
@@ -53,12 +55,12 @@ Hayvan bulunduranın özel hukuk sorumluluğu [hayvanın verdiği zarardan sorum
 
 7527 sayılı Hayvanları Koruma Kanununda Değişiklik Yapılmasına Dair Kanun 30/7/2024'te kabul edildi, 2/8/2024 tarihli ve 32620 sayılı Resmî Gazete'de yayımlandı ve yayımı tarihinde yürürlüğe girdi. Değişikliğin sorumluluk hukukunu ilgilendiren yönü, sahipsiz hayvanın yeniden sokağa bırakılması modelinin terk edilmesidir.
 
-5199 sayılı Kanunun 7527 m. 4 ile değişen 6. maddesinin dördüncü fıkrasına göre sahipsiz veya güçten düşmüş hayvanların en hızlı şekilde yerel yönetimlerce kurulan veya izin verilen hayvan bakımevlerine götürülmesi zorunludur. Aynı fıkraya eklenen cümleyle bakımevine alınan hayvanlar Bakanlık sistemine kaydedilir ve rehabilite edilen köpekler sahiplendirilinceye kadar hayvan bakımevlerinde barındırılır. Fıkradaki "çevreye olabilecek" olumsuz etki ifadesi de "insan ve çevre sağlığı için oluşabilecek" etki olarak değiştirilmiştir.
+5199 sayılı Kanunun 6. maddesinin dördüncü fıkrası, Kanunun ilk metninden beri sahipsiz veya güçten düşmüş hayvanların en hızlı şekilde yerel yönetimlerce kurulan veya izin verilen hayvan bakımevlerine götürülmesini zorunlu tutmaktadır. Fıkranın, hayvanların alındıkları ortama geri bırakılmasını öngören son cümlesi 7527 m. 4 ile değiştirildi: bakımevlerine alınan hayvanlar Bakanlık veri sistemine kaydedilir ve rehabilite edilen köpekler sahiplendirilinceye kadar hayvan bakımevlerinde barındırılır. Aynı maddeyle üçüncü fıkradaki "çevreye olabilecek" olumsuz etki ifadesi de "insan ve çevre sağlığı için oluşabilecek" etki olarak değiştirilmiştir.
 
 Bu kuralı tamamlayan hükümler şunlardır:
 
 - Ek m. 1'in başlığı "Yerel yönetimlerin sorumluluğu" oldu. Birinci fıkraya göre büyükşehir belediyeleri, il belediyeleri ve nüfusu yirmi beş bini aşan belediyeler hayvan bakımevi kurar; 7527 ile fıkraya "sahiplendirilinceye kadar" ibaresi eklendi, ikinci fıkraya il özel idareleri dahil edildi.
-- Ek m. 1'e eklenen fıkrayla, geçici m. 4'te öngörülen kaynağı ayırmayan ya da bu kaynağı sahipsiz hayvanları toplama, bakımevi, rehabilitasyon ve bakım dışında kullanan belediye başkanı, meclis üyeleri ve görevlilere altı aydan iki yıla kadar hapis cezası öngörüldü.
+- Ek m. 1'e eklenen fıkrayla, geçici m. 4'te öngörülen kaynağı ayırmayan ya da bu kaynağı sahipsiz hayvanları toplama, bakımevi, rehabilitasyon ve bakım dışında kullanan belediye başkanı, belediye meclisi üyeleri ve belediye yetkilileri hakkında altı aydan iki yıla kadar hapis cezası öngörüldü.
 - Geçici m. 4 ile kapsamdaki belediyelere bakımevlerini kurma ve mevcutları iyileştirme için 31/12/2028'e kadar süre verildi. Belediyeler kesinleşmiş en son bütçe gelirlerinin binde beşi, büyükşehir belediyeleri binde üçü oranında kaynak ayırır.
 - M. 14'e eklenen (o) bendi, toplanan veya bakımevindeki hayvanların bakımevi dışına bırakılmasını yasakladı.
 - M. 13'ün başlığı "Hayvanların ötanazisi" oldu. Bakımevindeki köpeklerden insan ve hayvanların hayatı ve sağlığı için tehlike teşkil eden ve olumsuz davranışları kontrol edilemeyen, bulaşıcı veya tedavi edilemeyen hastalığı bulunan ya da sahiplenilmesi yasak olanlar hakkında 5996 sayılı Kanunun 9. maddesinin üçüncü fıkrasındaki tedbir uygulanır.
@@ -67,7 +69,7 @@ Anayasa Mahkemesi, 7527 sayılı Kanunun çeşitli hükümlerine karşı açıla
 
 ## Hizmet kusuru ve sorumlu idareler
 
-İdarenin kusurlu sorumluluğunda ölçüt, hizmetin hiç işlememesi, geç işlemesi ya da kötü işlemesidir. Danıştay Dergisi'nde yayımlanan, sokak köpeği saldırısında idarenin sorumluluğunu inceleyen çalışmada da saldırılar bu çerçevede, aşılanmamış ya da toplanmamış hayvanlar yönünden hizmet kusuru olarak değerlendirilmektedir.
+İdarenin kusurlu sorumluluğunda ölçüt, hizmetin hiç işlememesi, geç işlemesi ya da kötü işlemesidir. Danıştay Dergisi'nde yayımlanan, sokak köpeği saldırısında idarenin sorumluluğunu inceleyen çalışmada da saldırılar bu çerçevede, başıboş bırakılmış ya da aşılanmamış hayvanlar yönünden hizmet kusuru olarak değerlendirilmektedir.
 
 7527 öncesinde savunma çoğu zaman şuydu: kısırlaştırılıp aşılanan hayvan, kanun gereği alındığı ortama bırakılmıştır ve belediye kanunun izin verdiği bir şeyi yapmıştır. Bugünkü metin bu savunmanın zeminini daraltmaktadır. Bakımevine götürme zorunluluğu, sahiplendirilinceye kadar barındırma ve bakımevi dışına bırakma yasağı birlikte okunduğunda, kanaatimizce saldırgan davranışı daha önce bildirilmiş bir hayvanın sokakta kalması, kural olarak hizmetin işlememesi niteliğindedir. Belediyenin bu noktada ileri sürebileceği en güçlü savunma, kapasite yetersizliği ve geçici m. 4'teki 2028 süresidir. Bu savunmanın hizmet kusurunu ne ölçüde hafifleteceği yargı kararlarıyla henüz netleşmiş değildir.
 
@@ -115,7 +117,7 @@ Davanın kaderini çoğu zaman olaydan sonraki ilk günlerde toplanan deliller b
 - Dava türü ve görev: Sahipsiz hayvan saldırısında İYUK m. 2/1-b'deki tam yargı davası idare mahkemesinde açılır. Trafik kazası unsuru varsa yukarıdaki Uyuşmazlık Mahkemesi kararı uyarınca adli yargı gündeme gelir. Hayvanın bulunduranı belliyse TBK m. 67 kapsamındaki dava asliye hukuk mahkemesinde açılır.
 - Ön başvuru (dava şartı): İYUK m. 13'e göre dava açmadan önce ilgili idareye, olayı öğrenme tarihinden itibaren bir yıl ve her hâlde olay tarihinden itibaren beş yıl içinde başvurulur. İstek kısmen ya da tamamen reddedilirse ret işleminin tebliğini izleyen günden, otuz gün içinde cevap verilmezse bu sürenin bittiği tarihten itibaren dava açma süresi içinde dava açılmalıdır. Görevsiz adli yargı yerine açılan tam yargı davası görev yönünden reddedilirse, idari yargıda açılacak davada ayrıca ön başvuru aranmaz (m. 13).
 - Süre: Ön başvurudan sonraki dava süresi [idari dava açma süresi yazısında](/yazilar/idari-dava-acma-suresi/), adli yargıdaki zamanaşımı [haksız fiil tazminatında zamanaşımı yazısında](/yazilar/haksiz-fiil-tazminatinda-zamanasimi/) anlatılmıştır.
-- Miktar: Danıştay Dergisi'ndeki incelemede belirsiz bir miktar üzerinden tam yargı davası açılamayacağı ve miktarın karar kesinleşmeden önce bir defaya mahsus artırılabileceği belirtilmektedir. Bu nedenle ön başvuruda ve dava dilekçesinde her kalem için bir miktar yazılmalıdır.
+- Miktar: Danıştay Dergisi'ndeki incelemede belirsiz bir miktar üzerinden tam yargı davası açılamayacağı belirtilmektedir. İYUK m. 16/4 uyarınca dava konusu miktar, nihai karar verilinceye kadar harcı ödenmek suretiyle bir defaya mahsus olmak üzere artırılabilir. Bu nedenle ön başvuruda ve dava dilekçesinde her kalem için bir miktar yazılmalıdır.
 - Harç: İdare mahkemesindeki davada harçlar 492 sayılı Harçlar Kanununa bağlı (1) sayılı tarifeye göre alınır; değeri belli tam yargı davalarında nispi harç gündeme gelir. Tutar yıllık tarifeden kontrol edilmelidir.
 - İspat: Zarar, illiyet bağı ve hizmet kusuru davacı tarafından ortaya konulur; idari yargıda mahkeme re'sen araştırma yapabilir ve idareden kayıt isteyebilir. Zararın miktarı için bilirkişi incelemesi istenir.
 - Kanun yolu: İdare mahkemesi kararına karşı istinaf, şartları varsa temyiz yoluna gidilir. 7589 sayılı Kanunla İYUK m. 45 ve 46'da yapılan değişiklikler [idari yargıda istinaf ve temyiz yazısında](/yazilar/idari-yargida-istinaf-ve-temyiz/) anlatılmıştır.
