@@ -135,3 +135,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - sirket-ortagi-mudur-ve-yonetim-kurulu-uyesinin-isci-sayilmasi (21.12)
 - iscinin-sirket-araciyla-kaza-yapmasi-ve-trafik-cezalari (21.12)
 - dugun-salonu-ve-organizasyon-sozlesmesinin-iptali (21.12)
+- asiri-sicak-ve-soguk-havada-calisma-ve-iscinin-haklari (22.12)
+- isyerinde-sigara-yasagi-ve-is-iliskisine-etkisi (22.12)
+- is-kazasi-veya-hastalik-sonrasi-ise-donus-ve-uygun-is (22.12)
+- ucretin-doviz-cinsinden-kararlastirilmasi-ve-ayni-odeme (22.12)
+- sokak-hayvani-saldirisinda-belediyenin-sorumlulugu (22.12)
