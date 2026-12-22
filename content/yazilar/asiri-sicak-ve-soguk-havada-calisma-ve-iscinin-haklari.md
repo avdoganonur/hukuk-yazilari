@@ -65,7 +65,7 @@ m. 5'teki korunma ilkeleri sıcak ve soğuk bakımından somut bir sıra verir: 
 
 Risk değerlendirmesi m. 10/1'de düzenlenir. İşveren değerlendirmede belirli risklerden etkilenecek çalışanların durumunu, işyerinin tertip ve düzenini ve özel politika gerektiren grupların durumunu dikkate alır. Gebe, emziren, yaşlı, genç ya da kronik hastalığı olan çalışan için aynı sıcaklık farklı bir risk demektir. Uygulamada dosyaya gelen risk değerlendirmesi raporlarında "termal konfor" başlığı çoğu zaman kapalı mekân ofis koşullarına göre doldurulmuş, açık alan ekipleri hiç değerlendirilmemiş olur. Bu boşluk kusur tartışmasının merkezine yerleşir.
 
-Mevzuatta bağlayıcı bir üst sınır bulunmaması tartışmalıdır. Türk Tabipleri Birliği ve bir işçi sendikasının Ağustos 2026'da Bakanlığa gönderdiği ortak yazıda, mesleki ısı stresine karşı bağlayıcı üst sınır, ölçüm yöntemi ve çalışmanın durdurulma koşullarını belirleyen özel bir düzenleme bulunmadığı belirtilerek düzenleme talep edilmiştir. Çalışma ve Sosyal Güvenlik Bakanlığı İş Sağlığı ve Güvenliği Genel Müdürlüğü ile İSGÜM'ün sıcak ve nemli ortamlarda çalışmaya ilişkin rehberi su, mola, gölgelik, alışma süreci ve sıcak saatlerde çalışmama gibi öneriler içerir; ancak bu rehber bağlayıcı bir mevzuat metni değildir. Kanaatimizce rehberdeki öneriler, işverenin "bilinen ve önlenebilir risk" karşısındaki özen ölçüsünü göstermesi bakımından bilirkişi incelemesinde kullanılabilir.
+İklim koşullarına ilişkin yönetmelik hükümleri ortam sıcaklığının işe ve harcanan güce uygun olmasını ve sıcaklığın değiştirilemediği hâllerde koruyucu tedbir alınmasını öngörür; bu hükümlerde sayısal bir sıcaklık eşiği öngörülmemiştir. İşyeri Bina ve Eklentileri Yönetmeliği Ek-1 m. 19, termal konfor şartlarının ölçülmesi ve değerlendirilmesinde TS EN 27243 standardından yararlanılabileceğini belirtmekle yetinir. Çalışma ve Sosyal Güvenlik Bakanlığı İş Sağlığı ve Güvenliği Genel Müdürlüğü ile İSGÜM'ün sıcak ve nemli ortamlarda çalışmanın sağlık etkilerine ilişkin rehberi su, mola, gölgelik, alışma süreci ve günün en sıcak saatlerinde açık alan çalışmasından kaçınma gibi öneriler içerir; ancak bu yayın Resmî Gazete'de yayımlanmış bir düzenleyici işlem değil, bir rehberdir. Kanaatimizce rehberdeki öneriler, işverenin "bilinen ve önlenebilir risk" karşısındaki özen ölçüsünü göstermesi bakımından bilirkişi incelemesinde kullanılabilir.
 
 ## Yönetmeliklerdeki termal konfor ve hava koşulları hükümleri
 
@@ -84,7 +84,7 @@ Yapı İşlerinde İş Sağlığı ve Güvenliği Yönetmeliği (RG 05.10.2013/2
 
 - Ek-4 A m. 39: ortam sıcaklığı çalışma süresince yapılan işe ve harcanan fiziksel güce uygun olur; işin niteliği nedeniyle sıcaklık değiştirilemiyorsa çalışanları fazla sıcak veya soğuktan koruyacak tedbirler alınır.
 - Ek-4 A m. 59: gerekli hâllerde kolay ulaşılabilen dinlenme veya barınma yerleri sağlanır; bu imkân yoksa iş aralarında dinlenilebilecek uygun yerler sağlanır.
-- Ek-4 A m. 61: barınma amacıyla çadır ve branda kullanılmaz.
+- Ek-4 A m. 61: dinlenme ve barınma tesisleri yanıcı olmayan malzemeden yapılır; barınma amacıyla çadır ve branda kullanılmaz. Yerleşim yerleri dışındaki yol, demiryolu, köprü gibi açık alan işleri için yanmaz çadır istisnası öngörülmüştür.
 - Ek-4 A m. 69: çalışılan yerlerde ve barakalarda yeterli miktarda içme suyu ve mümkünse alkolsüz başka bir içecek bulundurulur.
 - Ek-4 B-II m. 16: açık mekânlarda çalışanların sağlık ve güvenliğini olumsuz etkileyebilecek hava koşullarından korunması sağlanır; kuvvetli rüzgâr alan işyerlerinde gerekli tedbirler alınmadan çalışma yapılmaz.
 
@@ -118,7 +118,7 @@ Uzun süreli maruziyetten doğan hastalıklar ise farklı değerlendirilir. 5510
 
 ## Haklı fesih ve idari yaptırım
 
-6331 m. 13/4'e göre talebine rağmen gerekli tedbirler alınmayan çalışan, tabi olduğu kanun hükümlerine göre iş sözleşmesini feshedebilir. 4857 m. 24'te iki bent öne çıkar. (I)-(a) bendi, iş sözleşmesinin konusu olan işin yapılmasının işin niteliğinden doğan bir sebeple işçinin sağlığı veya yaşayışı için tehlikeli olması hâlini düzenler. (II)-(f) bendi ise çalışma şartlarının uygulanmamasını haklı neden sayar.
+6331 m. 13/4'e göre talebine rağmen gerekli tedbirler alınmayan çalışan, tabi olduğu kanun hükümlerine göre iş sözleşmesini feshedebilir. 4857 m. 24'te iki bent öne çıkar. (I)-(a) bendi, iş sözleşmesinin konusu olan işin yapılmasının işin niteliğinden doğan bir sebeple işçinin sağlığı veya yaşayışı için tehlikeli olması hâlini düzenler. (II)-(f) bendi ise çalışma şartlarının uygulanmamasını haklı neden sayar. İş Kanunu kapsamı dışında kalan tarım işçisi bakımından ise fesih, Türk Borçlar Kanununun hizmet sözleşmesine ilişkin hükümlerine göre değerlendirilir.
 
 Kanaatimizce iklim koşullarında ayrım şöyle yapılmalıdır. Tedbir alınsa bile işin kendisi işçinin sağlık durumu bakımından tehlikeliyse, örneğin işyeri hekimi raporuyla sıcak ortamda çalışmaması gereken bir işçi bu işte tutuluyorsa, (I)-(a) uygundur. Su, gölgelik, mola, koruyucu giysi gibi tedbirlerin alınmaması ise (II)-(f) kapsamında değerlendirilir. Ayrım süre bakımından önemlidir: 4857 m. 26/1'deki altı iş günlük ve bir yıllık süreler ahlak ve iyiniyet kurallarına uymayan hâllere dayanan fesih için öngörülmüştür. Mevsimsel bir eksiklikte, yaz sonunda tedbirsizlik kendiliğinden ortadan kalktıktan sonra yapılan fesih bu süre itirazıyla karşılaşabilir. Feshin genel şartları [işçinin haklı nedenle derhal feshi yazısındadır](/yazilar/iscinin-hakli-nedenle-derhal-feshi/).
 
@@ -126,7 +126,7 @@ Kanaatimizce iklim koşullarında ayrım şöyle yapılmalıdır. Tedbir alınsa
 
 ## Usul
 
-- Görev ve yetki: İşçilik alacakları ile iş kazası ve meslek hastalığından doğan davalar iş mahkemesinde görülür. İş kazası tazminat davalarında kazanın veya zararın meydana geldiği yer ile işçinin yerleşim yeri mahkemesi de yetkilidir; bu, gezici mevsimlik işçi için önemli bir kolaylıktır.
+- Görev ve yetki: İşçilik alacakları ile iş kazası ve meslek hastalığından doğan davalar iş mahkemesinde görülür. İş kazası tazminat davalarında kazanın veya zararın meydana geldiği yer ile zarar gören işçinin yerleşim yeri mahkemesi de yetkilidir (7036 m. 6); bu, gezici mevsimlik işçi için önemli bir kolaylıktır.
 - Dava şartı: Kaçınma dönemi ücreti ve haklı feshe dayanan kıdem tazminatı gibi işçilik alacaklarında arabulucuya başvuru dava şartıdır. İş kazası veya meslek hastalığından doğan maddi ve manevi tazminat ile tespit, itiraz ve rücu davalarında bu şart aranmaz (7036 m. 3). Ayrıntı [zorunlu arabuluculuk yazısındadır](/yazilar/iscilik-alacaklarinda-zorunlu-arabuluculuk/).
 - Tespit davası: Olay SGK tarafından iş kazası sayılmazsa [iş kazası tespit davası](/yazilar/is-kazasi-tespit-davasi/) açılır; bu davada Kurum da taraf olur.
 - Süreler: Fesih için 4857 m. 26/1'deki süreler gözetilir. Zamanaşımı alacak türüne göre değişir ve arabuluculuk süresince durur.
