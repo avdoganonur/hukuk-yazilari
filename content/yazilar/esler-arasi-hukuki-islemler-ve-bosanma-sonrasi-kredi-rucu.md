@@ -80,7 +80,7 @@ Maddenin ağırlığı "kanunda aksine hüküm bulunmadıkça" kaydındadır. Ö
 - Paylı mülkiyet: Aksi kararlaştırılmadıkça eşlerden biri, diğerinin rızası olmadan paylı mülkiyet konusu maldaki payı üzerinde tasarruf edemez (TMK m. 223/2).
 - Hâkim kararıyla sınırlama: Hâkim, ailenin ekonomik varlığının korunması veya evlilik birliğinden doğan malî bir yükümlülüğün yerine getirilmesi için, eşlerden birinin istemi üzerine belirli malvarlığı değerlerine ilişkin tasarrufların diğer eşin rızasına bağlı olduğuna karar verebilir (TMK m. 199).
 
-Bu sınırlar eşler arasındaki borç ilişkisini kurmayı yasaklamaz; belirli işlemleri diğer eşin rızasına bağlar. Kanaatimizce kredi uyuşmazlıklarında pratik önemi en yüksek olan kefalettir. Banka, eşlerden birini borçlu, diğerini kefil olarak gösterdiyse ödeyen eşin rücu hakkı müteselsil borçluluğa göre değil, kefalet hükümlerine göre belirlenir.
+Bu sınırlar eşler arasındaki borç ilişkisini kurmayı yasaklamaz; belirli işlemleri diğer eşin rızasına bağlar. Kanaatimizce kredi uyuşmazlıklarında pratik önemi en yüksek olan kefalettir. Banka, eşlerden birini borçlu, diğerini kefil olarak gösterdiyse ödeme yapan kefil eşin rücu hakkı müteselsil borçluluğa göre değil, kefalet hükümlerine göre belirlenir.
 
 ## Eşler arasındaki borçların muacceliyeti ve ispatı
 
@@ -100,7 +100,7 @@ Eşler bakımından belirleyici olan, eşit pay karinesinin "hukuki ilişkinin n
 
 Boşanma protokolünde kredinin hangi eş tarafından ödeneceği yazılmışsa bu hüküm eşler arasında TBK m. 167'deki "aksi kararlaştırılmadıkça" kaydı kapsamında bir anlaşmadır. Protokol bankaya karşı sonuç doğurmasa da, krediyi üstlenmeyen eş bankaya ödeme yapmak zorunda kalırsa ödediğinin tamamını üstlenen eşten isteyebilir. Kanaatimizce protokolde kredinin numarası, bankası ve üstlenme kapsamı açıkça yazılmadıkça bu sonuç tartışmaya açık kalır. Protokolün genel içeriği [anlaşmalı boşanma ve protokol](/yazilar/anlasmali-bosanma-sartlari-ve-protokol/) yazısında anlatılmıştır.
 
-Eşlerden biri borçlu değil kefil ise TBK m. 596 uygulanır. Kefil, alacaklıya ifada bulunduğu ölçüde onun haklarına halef olur ve bu hakları asıl borç muaccel olunca kullanabilir. Kefil ile asıl borçlu arasındaki hukuki ilişkiden doğan istem ve savunmalar saklıdır. Kefil eş, borçlu eşe karşı payı oranında değil, ödediğinin tamamı için başvurur; bu yönüyle sonuç müteselsil borçluluktan farklıdır.
+Eşlerden biri borçlu değil kefil ise TBK m. 596 uygulanır. Kefil, alacaklıya ifada bulunduğu ölçüde onun haklarına halef olur ve bu hakları asıl borç muaccel olunca kullanabilir. Kefil ile asıl borçlu arasındaki hukuki ilişkiden doğan istem ve savunmalar saklıdır. Kefil eş, borçlu eşe karşı kural olarak payı oranında değil, ödediğinin tamamı için başvurur; bu yönüyle sonuç müteselsil borçluluktan farklıdır.
 
 ## Taksitin ödendiği döneme göre tasfiye ile rücu ayrımı
 
@@ -110,7 +110,7 @@ Aynı kredi için farklı dönemlerde ödenen taksitler farklı hukuki yollara t
 
 İkinci dönem, boşanma davasının açılmasından boşanma kararının kesinleşmesine kadar geçen süredir. Boşanmada mal rejimi dava tarihinden geçerli olarak sona erer (TMK m. 225/2). Bu tarihten sonra yapılan ödemeler artık rejim içinde değildir. Kredi edinilmiş bir mala ilişkinse, rejim sonrası ödemelerin tasfiye hesabına etkisi kredili konut yazısında anlatılan yöntemle belirlenir. Kredi bir mala bağlı değilse, örneğin tatil ya da borç kapama amacıyla çekilmiş bir ihtiyaç kredisiyse, ödeyen eşin talebi kanaatimizce TBK m. 167'ye dayanan bir rücu alacağıdır.
 
-Üçüncü dönem, boşanma kararının kesinleşmesinden sonrasıdır. Bu aşamada taraflar artık eş değildir; ödeyen eski eşin talebi doğrudan müteselsil borçluluk ya da kefalet hükümlerine dayanır.
+Üçüncü dönem, boşanma kararının kesinleşmesinden sonrasıdır. Bu aşamada taraflar artık eş değildir; aynı ödeme tasfiye hesabında dikkate alınmadıkça ödeyen eski eşin talebi kanaatimizce doğrudan müteselsil borçluluk ya da kefalet hükümlerine dayanır.
 
 İkinci dönemdeki ödemeler en çok hata yapılan kısımdır. Kredi edinilmiş bir mala ilişkin olduğu hâlde ödeyen eş bir yandan tasfiye davasında bu taksitlerin kişisel katkı sayılmasını, öte yandan ayrı bir alacak davasında aynı taksitlerin yarısını isterse, kanaatimizce mükerrer tahsil sonucu doğar. Her ödemenin yalnız bir davada ve yalnız bir yöntemle talep edilmesi gerekir.
 
@@ -133,7 +133,7 @@ TBK m. 153 uyarınca evlilik devam ettiği sürece eşlerin birbirinden alacakla
 ## Usul
 
 - Görevli mahkeme: Aile mahkemeleri, TMK'nın İkinci Kitabı (Üçüncü Kısım hariç) ile 4722 sayılı Kanundan doğan aile hukukuna ilişkin dava ve işlere bakar (4787 m. 4). Malvarlığı haklarına ilişkin davalarda genel görevli mahkeme asliye hukuk mahkemesidir (HMK m. 2/1). Göreve ilişkin kurallar kamu düzenindendir (HMK m. 1); mahkeme görevini her aşamada kendiliğinden inceler.
-- Görev ayrımı: Denkleştirme, katılma alacağı ve rejim sonrası ödemelerin tasfiye hesabına etkisi mal rejiminden doğduğundan aile mahkemesinde görülür. Öğretide aktarılan bir kararda eşlerin ortak banka hesabından doğan alacak davası da mal rejimi tasfiyesiyle ilgili görülerek aile mahkemesinin görevinde sayılmıştır (Arslan, Türk Aile Mahkemelerinin Yapısı ve Yargılama Usulü, Ankara Barosu Dergisi, 2010/1). Boşanmanın kesinleşmesinden sonra ödenen ve bir mala bağlı olmayan kredi taksitleri için TBK m. 167'ye dayanan rücu davasının kanaatimizce genel mahkemede görülmesi gerekir; ancak bu ayrım uygulamada tartışmalıdır. Görevsizlik kararı verilirse kesinleşmeden itibaren iki hafta içinde dosyanın görevli mahkemeye gönderilmesi istenmelidir; aksi hâlde dava açılmamış sayılır (HMK m. 20/1).
+- Görev ayrımı: Denkleştirme, katılma alacağı ve rejim sonrası ödemelerin tasfiye hesabına etkisi mal rejiminden doğduğundan aile mahkemesinde görülür. Öğretide aktarılan bir kararda kooperatif payı ve eşlerin ortak banka hesabından doğan alacak davası da mal rejimi tasfiyesiyle ilgili görülerek aile mahkemesinin görevinde sayılmıştır (Arslan, Türk Aile Mahkemelerinin Yapısı ve Yargılama Usulü, Ankara Barosu Dergisi, 2010/1). Boşanmanın kesinleşmesinden sonra ödenen ve bir mala bağlı olmayan kredi taksitleri için TBK m. 167'ye dayanan rücu davasının kanaatimizce genel mahkemede görülmesi gerekir; ancak bu ayrım uygulamada tartışmalıdır. Görevsizlik kararı verilirse, kararın kesin olup olmamasına ve kanun yoluna başvurulup başvurulmamasına göre HMK m. 20/1'de belirlenen tarihten itibaren iki hafta içinde dosyanın görevli mahkemeye gönderilmesi istenmelidir; aksi hâlde dava açılmamış sayılır (HMK m. 20/1).
 - Aile mahkemesi bulunmayan yerler: Bu yerlerde aile mahkemesine ait davalara asliye hukuk mahkemesi bakar; dilekçede mahkemenin hangi sıfatla görev yapacağı gösterilmelidir.
 - Zamanaşımı: Genel süre on yıldır (TBK m. 146); evlilik sürerken işlemez (TBK m. 153). Kefil eşte süre ödeme anında başlar (TBK m. 596/5).
 - Harç: Rücu alacağı para alacağı olduğundan nispi harca tabidir; tutar dava tarihindeki tarifeye göre belirlenir.
