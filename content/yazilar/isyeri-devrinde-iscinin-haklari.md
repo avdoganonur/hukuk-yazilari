@@ -7,6 +7,7 @@ kisaca:
   - "Devirden önce doğan borçlardan eski ve yeni işveren birlikte sorumludur; eski işverenin sorumluluğu iki yılla sınırlıdır."
   - "İşveren iş sözleşmesini sırf işyerinin devredilmesi nedeniyle feshedemez."
 tarih: 2026-10-17
+guncelleme: 2026-12-23
 alan: is-hukuku
 dayanak:
   - ad: "4857 sayılı İş Kanunu m. 6"
@@ -55,7 +56,7 @@ Kıdem tazminatı için 1475 sayılı Kanun'da ayrıca bir düzenleme bulunur. B
 
 Bir örnekle açıklayalım: Bir işçi altı yıl eski işverenin yanında çalışmış, işyeri devredildikten sonra üç yıl da yeni işverenle çalışmış olsun. Sözleşme kıdem tazminatı gerektirecek şekilde sona erdiğinde tazminat dokuz yıl üzerinden hesaplanır. Eski işveren bu tutarın yalnızca kendi dönemine ait altı yıllık kısmından ve devir tarihindeki ücret üzerinden sorumlu olur.
 
-Bir istisnaya dikkat etmek gerekir. Tüzel kişiliğin birleşme, katılma ya da tür değiştirme yoluyla sona ermesi hâlinde birlikte sorumluluk hükümleri uygulanmaz. Bir şirketin başka bir şirketle birleşmesi ya da türünün değişmesi, örneğin limited şirketin anonim şirkete dönüşmesi, böyle durumlardır.
+Bir istisnaya dikkat etmek gerekir. Tüzel kişiliğin birleşme, katılma ya da tür değiştirme yoluyla sona ermesi hâlinde birlikte sorumluluk hükümleri uygulanmaz. Bir şirketin başka bir şirketle birleşmesi ya da türünün değişmesi, örneğin limited şirketin anonim şirkete dönüşmesi, böyle durumlardır. Ancak ticaret şirketlerinin birleşmesi ve bölünmesinde işçinin alacakları bakımından 6102 sayılı Türk Ticaret Kanunu'nun 178. maddesi ayrıca uygulanır ve bu hüküm devreden ile devralan şirketin müteselsil sorumluluğunu düzenler. Ayrıntısı [şirket birleşmesi ve bölünmesinde işçinin hakları](/yazilar/sirket-birlesmesi-ve-bolunmesinde-iscinin-haklari/) yazısında anlatılmıştır.
 
 ## Devir, tek başına fesih sebebi değildir
 
