@@ -13,7 +13,7 @@ dayanak:
     not: "Uzaktan çalışmanın tanımı, sözleşmenin içeriği, eşit davranma ve iş sağlığı ve güvenliği"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
   - ad: "Uzaktan Çalışma Yönetmeliği m. 5–9"
-    not: "Sözleşmenin şekli, çalışma mekânı, malzeme ve iş araçları, giderler, çalışma süresi"
+    not: "Sözleşmenin şekli, çalışma mekânı, malzeme ve iş araçları, giderler, çalışma süresi; m. 9/2 karma çalışma (RG 25.09.2026/33381)"
   - ad: "Uzaktan Çalışma Yönetmeliği m. 11–14"
     not: "Verilerin korunması, iş sağlığı ve güvenliği, yapılamayacak işler, çalışma şeklinin değiştirilmesi"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 414"
