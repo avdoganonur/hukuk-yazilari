@@ -140,3 +140,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - is-kazasi-veya-hastalik-sonrasi-ise-donus-ve-uygun-is (22.12)
 - ucretin-doviz-cinsinden-kararlastirilmasi-ve-ayni-odeme (22.12)
 - sokak-hayvani-saldirisinda-belediyenin-sorumlulugu (22.12)
+- is-sozlesmesi-kurulduktan-sonra-ise-baslamama (23.12)
+- is-davalarinda-tanik-delili (23.12)
+- sirket-birlesmesi-ve-bolunmesinde-iscinin-haklari (23.12)
+- mesai-disinda-is-mesajlari-ve-ulasilabilir-olma (23.12)
+- esler-arasi-hukuki-islemler-ve-bosanma-sonrasi-kredi-rucu (23.12)
