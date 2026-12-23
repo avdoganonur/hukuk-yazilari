@@ -90,7 +90,7 @@ Mesai dışı iletişimde iki farklı durum ayrılmalıdır. Birincisinde işçi
 
 ## Fazla çalışma niteliği ve ispat
 
-Öğretide, işçinin rıza vermediği hâlde mesai dışında mesaj ya da e-postayla çalıştırılması durumunda fazla çalışma veya fazla sürelerle çalışma hükümlerinin uygulanacağı ve ücret ya da serbest zaman hakkının doğacağı kabul edilmektedir (Aktaş). Onayın alınmamış olması işverene bir savunma imkânı vermez; m. 41 her saat fazla çalışma için zamlı ücret öngörür.
+Öğretide, işçinin rıza vermediği hâlde mesai dışında mesaj ya da e-postayla çalıştırılması durumunda fazla çalışma veya fazla sürelerle çalışma hükümlerinin uygulanacağı ve ücret ya da serbest zaman hakkının doğacağı belirtilmektedir (Aktaş). Onayın alınmamış olması işverene bir savunma imkânı vermez; m. 41 her saat fazla çalışma için zamlı ücret öngörür.
 
 İspat yükü, fazla çalıştığını ileri süren işçidedir. Mesai dışı çalışmada sıradan delil düzeni çoğu zaman işe yaramaz: PDKS kaydı işçinin işyerinden çıktığını gösterir, tanıklar işçinin evde ne yaptığını bilmez. Bu yüzden ispatın merkezinde elektronik izler bulunur:
 
