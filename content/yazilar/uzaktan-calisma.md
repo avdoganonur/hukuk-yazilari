@@ -6,13 +6,14 @@ kisaca:
   - "Sözleşmede aksi kararlaştırılmadıkça işin yapılması için gereken malzeme ve iş araçlarını işveren sağlar."
   - "Zorunlu giderlerin nasıl karşılanacağı sözleşmede belirtilir; bu giderleri işçiye bırakan anlaşmalar geçersizdir."
 tarih: 2026-10-20
+guncelleme: 2026-12-23
 alan: is-hukuku
 dayanak:
   - ad: "4857 sayılı İş Kanunu m. 14"
     not: "Uzaktan çalışmanın tanımı, sözleşmenin içeriği, eşit davranma ve iş sağlığı ve güvenliği"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5"
   - ad: "Uzaktan Çalışma Yönetmeliği m. 5–9"
-    not: "Sözleşmenin şekli, çalışma mekânı, malzeme ve iş araçları, giderler, çalışma süresi"
+    not: "Sözleşmenin şekli, çalışma mekânı, malzeme ve iş araçları, giderler, çalışma süresi; m. 9/2 karma çalışma (RG 25.09.2026/33381)"
   - ad: "Uzaktan Çalışma Yönetmeliği m. 11–14"
     not: "Verilerin korunması, iş sağlığı ve güvenliği, yapılamayacak işler, çalışma şeklinin değiştirilmesi"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 414"
@@ -44,6 +45,8 @@ Yazılı sözleşmede en azından şu konuların bulunması gerekir:
 - genel ve özel çalışma şartları.
 
 Uzaktan çalışmanın hangi zaman aralığında ve ne kadar süreyle yapılacağı da sözleşmeye yazılır. Taraflar yasal sınırlar içinde kalmak şartıyla çalışma saatlerini birlikte değiştirebilir. Yönetmeliğe göre fazla çalışma, işverenin yazılı talebi ve işçinin kabulüyle, mevzuata uygun biçimde yapılır.
+
+25.09.2026 tarihli ve 33381 sayılı Resmî Gazete'de yayımlanan değişiklikle Yönetmeliğin 9. maddesine eklenen ikinci fıkraya göre, iş görme ediminin bir kısmının işyerinde, bir kısmının uzaktan çalışma usulüyle yerine getirilmesi kararlaştırılabilir. Bu karma çalışmada işçinin işyerinde ve uzaktan çalışacağı günler ile çalışma saatleri iş sözleşmesinde belirlenir.
 
 ## Eşit davranma ve iş sağlığı ve güvenliği
 
