@@ -6,6 +6,7 @@ kisaca:
   - "Açık bononun anlaşmaya aykırı doldurulması, senedi doğrudan elinde tutan işverene karşı ileri sürülebilir."
   - "İrade bozukluğu iddiası tanıkla ispat edilebilir; senet takibe konulursa icra mahkemesi ile menfi tespit yolu ayrı düşünülmelidir."
 tarih: 2026-12-14
+guncelleme: 2026-12-24
 alan: is-hukuku
 dayanak:
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 30"
@@ -73,7 +74,7 @@ Kısa cevap şudur: işe girişte alınan tarihsiz istifa dilekçesi, işçinin 
 
 - Yanılma (m. 30): Sözleşme kurulurken esaslı yanılmaya düşen taraf sözleşmeyle bağlı değildir. Örneğin işçinin, imzaladığı belgenin bir izin dilekçesi ya da kayıt formu olduğu kanaatiyle istifa metnini imzalaması bu kapsamda düşünülebilir.
 - Aldatma (m. 36): Karşı tarafın aldatması sonucu işlem yapan taraf, yanılması esaslı olmasa bile bağlı değildir. İşçiye "bu belge yalnızca dosyada kalacak, haklarınız ödenecek" denilerek istifa imzalatılması tipik örnektir.
-- Korkutma (m. 37–38): Korkutulan kişi, içinde bulunduğu durum bakımından kendisinin veya yakınlarından birinin kişilik haklarına ya da malvarlığına yönelik ağır ve yakın bir zarar tehlikesinin doğduğuna inanmakta haklıysa korkutma gerçekleşmiş sayılır. Bir hakkın veya kanundan doğan bir yetkinin kullanılacağı korkutması ise, ancak karşı tarafın zor durumundan aşırı bir yarar sağlanmışsa korkutma sayılır (m. 38/2).
+- Korkutma (m. 37–38): Korkutulan kişi, içinde bulunduğu durum bakımından kendisinin veya yakınlarından birinin kişilik haklarına ya da malvarlığına yönelik ağır ve yakın bir zarar tehlikesinin doğduğuna inanmakta haklıysa korkutma gerçekleşmiş sayılır. Bir hakkın veya kanundan doğan bir yetkinin kullanılacağı korkutmasıyla işlem yapıldığında ise korkutmanın varlığı, ancak hakkı veya yetkiyi kullanacağını açıklayanın karşı tarafın zor durumundan aşırı bir yarar sağlamış olması hâlinde kabul edilir (m. 38/2).
 
 Son nokta işverenin sık başvurduğu savunmayı doğrudan ilgilendirir. "İstifa etmezsen hakkında suç duyurusunda bulunur, seni haklı nedenle çıkarırız" denilmesi, işverenin gerçekten sahip olduğu bir hakkın kullanılacağı korkutması niteliğindedir. Bu hâlde işçi, istifa karşılığında kıdem ve ihbar tazminatından vazgeçmiş, işveren ise bu suretle aşırı bir yarar elde etmişse m. 38/2 koşulu tartışılabilir. Somut bir isnat olmaksızın yapılan tehditte ise hakkın kullanılması söz konusu değildir; genel kural uygulanır.
 
