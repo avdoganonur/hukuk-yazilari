@@ -7,6 +7,7 @@ kisaca:
   - "İkale fesih olmadığından iş güvencesi hükümleri uygulanmaz; geçersizliği iddia eden işçi bunu ispat eder."
   - "İkale 4447 m. 51'de sayılmadığından İŞKUR uygulamasında işsizlik ödeneğine hak kazandırmaz."
 tarih: 2026-12-05
+guncelleme: 2026-12-24
 alan: is-hukuku
 dayanak:
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 1"
@@ -132,7 +133,7 @@ Kanaatimizce gerçeğe aykırı kod, ilk bakışta işçinin lehine görünse de
 
 İbra, mevcut bir borcu ortadan kaldırır; ikale ise iş sözleşmesini ileriye etkili olarak sona erdirir. Öğretide de ikalenin yalnızca yapıldığı andan sonrası için hüküm doğurduğu, ibranın ise belirli geçerlilik şartlarına bağlandığı, ikale için böyle bir düzenleme bulunmadığı vurgulanmaktadır. İşçinin işverenden alacağına ilişkin ibra sözleşmesinin geçerliliği TBK m. 420 uyarınca yazılı olmasına, sona ermeden başlayarak en az bir ay geçmesine, alacağın türü ve miktarının açıkça belirtilmesine ve ödemenin hak edilen tutarın tamamı olacak şekilde banka aracılığıyla yapılmasına bağlıdır. Bu unsurları taşımayan ibra kesin olarak hükümsüzdür.
 
-Uygulamada ikale protokollerine sıkça "işverenden başka hiçbir alacağım kalmamıştır" kaydı eklenir. Bu kayıt ikalenin değil, ibranın konusudur ve m. 420'ye tabidir. İkale genellikle sona erme tarihinde imzalandığından bir aylık süre şartı baştan karşılanmamış olur; kanaatimizce bu durumda ibra kaydı kesin hükümsüzdür, ikale kısmı ise kendi ölçütlerine göre ayakta kalabilir. Hakkın gerçek tutarda ödendiğini içermeyen ibra sözleşmeleri veya ibra beyanı içeren diğer ödeme belgeleri ise içerdikleri miktarla sınırlı olarak makbuz hükmündedir (m. 420/2). Şartların ayrıntısı [ibraname yazısındadır](/yazilar/ibraname-gecerlilik-sartlari/).
+Uygulamada ikale protokollerine sıkça "işverenden başka hiçbir alacağım kalmamıştır" kaydı eklenir. Bu kayıt ikalenin değil, ibranın konusudur ve m. 420'ye tabidir. İkale genellikle sona erme tarihinde imzalandığından bir aylık süre şartı baştan karşılanmamış olur; kanaatimizce bu durumda ibra kaydı kesin hükümsüzdür, ikale kısmı ise kendi ölçütlerine göre ayakta kalabilir. Hakkın gerçek tutarda ödendiğini içermeyen ibra sözleşmeleri veya ibra beyanı içeren diğer ödeme belgeleri ise içerdikleri miktarla sınırlı olarak makbuz hükmündedir (m. 420/3). Şartların ayrıntısı [ibraname yazısındadır](/yazilar/ibraname-gecerlilik-sartlari/).
 
 Arabuluculukta anlaşma ise farklı bir rejime tabidir. Arabuluculuk faaliyeti sonunda anlaşmaya varılırsa, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz; taraflar ve avukatları ile arabulucunun birlikte imzaladığı anlaşma belgesi icra edilebilirlik şerhi aranmaksızın ilam niteliğinde belge sayılır (6325 m. 18). İkale ise adi bir sözleşmedir; irade sakatlığı ve makul yarar yönünden mahkemede denetlenir ve ifa edilmezse alacak için ayrıca dava ya da takip yoluna gidilmesi gerekir.
 
