@@ -36,6 +36,9 @@ dayanak:
     not: "İrade bozukluğunun bir yıl içinde bildirilmemesi hâlinde sözleşmenin onanmış sayılması"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 420"
     not: "İşçi alacaklarında ibra sözleşmesinin geçerlilik şartları ve makbuz hükmü"
+  - ad: "4721 sayılı Türk Medeni Kanunu m. 6"
+    not: "İspat yükü"
+    baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5"
 sss:
   - soru: "Anlaşma belgesinde yalnız kıdem ve ihbar tazminatı yazıyorsa işçi fazla çalışma ücretini dava edebilir mi?"
     cevap: "6325 m. 18/5 dava yasağını üzerinde anlaşılan hususlarla sınırlar. Kanaatimizce kıdem ve ihbar tazminatında anlaşılıp fazla çalışma ücretinde anlaşılmayan durumda fazla çalışma alacağı için dava açılabilir. Belgede ayrıca genel bir ibra kaydı varsa işveren bunu savunma olarak ileri sürecektir; bu kaydın etkisi tartışmalıdır."
@@ -58,7 +61,7 @@ Belgenin hukuki niteliği öğretide tartışmalıdır. Sulh, ibra ya da kendine
 
 ## Dava yasağının sınırı: belgede sayılmayan kalemler
 
-m. 18/5'in lafzı, yasağı "üzerinde anlaşılan hususlar" ile sınırlar. Kanaatimizce bu ifade, arabuluculuk başvurusunda ileri sürülen her talebi değil, belgede anlaşmaya bağlanan talepleri kapsar. Öğretide de yasağın geniş yorumlanmaması gerektiği savunulmakta; kıdem ve ihbar tazminatında anlaşılıp fazla çalışma ücretinde anlaşılmayan bir durumda, anlaşılmayan alacak için dava açılabileceği belirtilmektedir.
+m. 18/5'in lafzı, yasağı "üzerinde anlaşılan hususlar" ile sınırlar. Kanaatimizce bu ifade, arabuluculuk başvurusunda ileri sürülen her talebi değil, belgede anlaşmaya bağlanan talepleri kapsar. Bu yoruma göre kıdem ve ihbar tazminatında anlaşılıp fazla çalışma ücretinde anlaşılmayan bir durumda, anlaşılmayan alacak için dava açılabilir.
 
 Bu ayrımın pratik sonuçları şunlardır:
 
@@ -70,13 +73,13 @@ Belgede bir kalemin kapsam dışı bırakıldığının açıkça yazılması, t
 
 ## Genel ibra kayıtları ve TBK m. 420 ile ilişki
 
-İşveren tarafının hazırladığı anlaşma metinlerine sıkça "işçinin iş ilişkisinden kaynaklanan her ne ad altında olursa olsun başkaca hiçbir hak ve alacağı kalmamıştır" türünden bir kayıt eklenir. Öğretide aktarıldığına göre bu kaydın amacı, belgede sayılmayan kalemler için ileride açılacak davaları da önlemektir.
+İşveren tarafının hazırladığı anlaşma metinlerine sıkça "işçinin iş ilişkisinden kaynaklanan her ne ad altında olursa olsun başkaca hiçbir hak ve alacağı kalmamıştır" türünden bir kayıt eklenir. Bu kaydın amacı, belgede sayılmayan kalemler için ileride açılacak davaları da önlemektir.
 
 Kaydın etkisi iki yönden tartışılır. Birincisi, kaydın m. 18/5 anlamında "üzerinde anlaşılan husus" sayılıp sayılmayacağıdır. Kanaatimizce somut alacak kalemleri ve tutarları belirtilmeden kurulan genel bir vazgeçme cümlesi, o kalemler hakkında müzakere edildiğini ve anlaşıldığını göstermez; dava yasağı bu yüzden belgede somut olarak anlaşılan kalemlerle sınırlı kalmalıdır. Bu görüş tartışmaya açıktır ve işveren, kaydı imzalayan işçinin bütün alacaklarından vazgeçtiğini savunacaktır.
 
 İkincisi, kaydın TBK m. 420'ye tabi olup olmadığıdır. m. 420/2'ye göre işçinin işverenden alacağına ilişkin ibra sözleşmesinin yazılı olması, sözleşmenin sona ermesinden itibaren en az bir ay geçmiş olması, alacağın türü ve miktarının açıkça belirtilmesi ve ödemenin hak edilen tutarın tamamı olarak banka aracılığıyla yapılması gerekir; bu unsurları taşımayan ibra kesin olarak hükümsüzdür. Hakkın gerçek tutarda ödendiğini içermeyen ibra beyanlı belgeler ise içerdikleri miktarla sınırlı makbuz hükmündedir (m. 420/3).
 
-Uygulamada aktarıldığına göre Yargıtay, 2016 tarihli bir kararında arabuluculuk tutanağını ibra sayarak bir aylık süre şartı nedeniyle kesin hükümsüz bulmuş; 2022 tarihli bir kararında ise ibra hükmünün arabulucu önünde yapılan anlaşmaya uygulanamayacağını, aksi hâlde arabuluculuğun işlevini yitireceğini kabul etmiştir. Öğretide bir görüş, m. 420/2'nin ibra niteliğindeki arabuluculuk belgelerinde uygulanması, sulh ya da ikale niteliğindeki anlaşmalarda ise uygulanmaması gerektiğini savunmaktadır. Başka bir çalışmada m. 420 şartlarını taşımayan genel ibra kayıtlarının anlaşmanın geçersizliği gerekçesi olabileceği belirtilmektedir.
+Öğretide aktarıldığına göre Yargıtay, önceki bazı kararlarında arabuluculuk tutanağını m. 420 açısından ibra olarak değerlendirmiş; 2022 tarihli bir kararında ise ibra hükmünün arabulucu önünde yapılan anlaşmaya uygulanamayacağını, aksi hâlde arabulucu önünde anlaşma imkânının ortadan kalkacağını kabul etmiştir. Öğretide de görüşler ayrılmaktadır: bir görüşe göre ibra hükmü içeren her anlaşma belgesi m. 420 şartlarını taşımalıdır; karşı görüş ise m. 420'nin, özellikle sulh ya da ikale niteliğindeki arabuluculuk anlaşmalarına uygulanmasını yerinde bulmamaktadır.
 
 Kanaatimizce bu tablodan çıkan ölçü şudur: belgede somut olarak sayılıp tutarı belirlenen ve karşılıklı ödünle çözülen kalemler bakımından anlaşma, m. 420'ye değil m. 18'e tabidir. Belgede sayılmayan kalemleri de kapsamaya yönelen genel kayıt ise, o kalemler bakımından bir ibra beyanından ibarettir ve m. 420/2 şartları aranmalıdır. Bu yorum, arabuluculuğun işlevini korurken m. 420'nin işçiyi koruma amacını da boşa çıkarmaz.
 
@@ -86,10 +89,10 @@ Anlaşma belgesine karşı ileri sürülen geçersizlik sebepleri, TBK'nın gene
 
 - Yanılma: Sözleşmenin kurulmasında esaslı yanılmaya düşen taraf sözleşmeyle bağlı değildir (TBK m. 30). Esaslı yanılma hâlleri m. 31'de sayılır. Aynı maddeye göre basit hesap yanlışlıkları sözleşmenin geçerliliğini etkilemez; bunların düzeltilmesiyle yetinilir. Belgedeki bir tutarın yanlış toplanması bu nedenle iptal sebebi değil, düzeltme konusudur.
 - Aldatma: Karşı tarafın aldatmasıyla sözleşme yapan taraf, yanılması esaslı olmasa bile sözleşmeyle bağlı değildir; üçüncü kişinin aldatmasında karşı tarafın bunu bilmesi ya da bilmesi gerekmesi aranır (m. 36). İşçiye hak ettiği tutarın gerçeğe aykırı biçimde gösterildiği hesap tabloları bu başlıkta değerlendirilir.
-- Korkutma: Karşı tarafın ya da üçüncü kişinin korkutmasıyla sözleşme yapan taraf bağlı değildir (m. 37). Korkutulanın, kendisinin veya yakınlarının kişilik haklarına ya da malvarlığına yönelik ağır ve yakın bir zarar tehlikesine inanmakta haklı olması gerekir; bir hakkı kullanma tehdidiyle, zor durumdan aşırı yarar sağlanması da korkutma sayılır (m. 38). Öğretide iş uyuşmazlıklarında en sık ileri sürülen irade bozukluğunun korkutma olduğu, işçinin ekonomik bağımlılığının bu değerlendirmede dikkate alınabileceği belirtilmektedir.
+- Korkutma: Karşı tarafın ya da üçüncü kişinin korkutmasıyla sözleşme yapan taraf bağlı değildir (m. 37). Korkutulanın, kendisinin veya yakınlarının kişilik haklarına ya da malvarlığına yönelik ağır ve yakın bir zarar tehlikesine inanmakta haklı olması gerekir; bir hakkı kullanma tehdidiyle, zor durumdan aşırı yarar sağlanması da korkutma sayılır (m. 38). Kanaatimizce işçinin işverene ekonomik bağımlılığı bu değerlendirmede dikkate alınmalıdır.
 - Aşırı yararlanma: Edimler arasında açık oransızlık bulunması ve bunun zarar görenin zor durumda kalmasından, düşüncesizliğinden ya da deneyimsizliğinden yararlanılarak sağlanması hâlinde zarar gören sözleşmeyle bağlı olmadığını bildirebilir ya da edimlerin denkleştirilmesini isteyebilir (m. 28). Tek başına düşük tutar yetmez; sübjektif unsur da ispatlanmalıdır. Ayrıntı [aşırı yararlanma yazısındadır](/yazilar/asiri-yararlanma-gabin/).
 
-Öğretideki çalışmalarda yargı kararlarından derlenen tipik bir tablo dikkat çeker: iş sözleşmesi henüz feshedilmeden işverence başlatılan arabuluculuk, işyerinde toplu ya da uzaktan yürütülen göstermelik görüşmeler ve geçmiş dönemi tasfiye etmeye yönelik sembolik ödemeler. Aktarıldığına göre bu tür olaylarda işçinin iradesinin serbest olmadığı ya da anlaşmanın yasal şartları taşımayan bir ibra niteliğinde olduğu kabul edilmiştir. Kanaatimizce bu olaylarda iddia, yalnız aşırı yararlanmaya değil, korkutma ve gerektiğinde kanuna dolanma nedeniyle kesin hükümsüzlüğe de dayandırılmalıdır.
+Öğretide aktarılan yargı kararlarında, iş ilişkisi devam ederken işverence başlatılan ya da gerçek bir fesih olmaksızın çıkış ve yeniden giriş yapılarak sonuçlandırılan arabuluculuklarda anlaşma belgesinin geçersiz sayıldığı görülmektedir. Kanaatimizce bu olaylarda ve işyerinde toplu olarak ya da işçi süreç hakkında bilgilendirilmeden yürütülen görüşmelerde iddia, yalnız aşırı yararlanmaya değil, korkutma ve gerektiğinde kanuna dolanma nedeniyle kesin hükümsüzlüğe de dayandırılmalıdır.
 
 Süreler kesindir. Yanılma, aldatma ya da korkutma sebebiyle sözleşmeyle bağlı olmayan taraf, yanılma veya aldatmayı öğrendiği ya da korkutmanın etkisi ortadan kalktığı andan itibaren bir yıl içinde sözleşmeyle bağlı olmadığını bildirmez veya verdiğini geri istemezse sözleşmeyi onamış sayılır (m. 39). Aşırı yararlanmada süre, düşüncesizlik ya da deneyimsizliğin öğrenildiği veya zor durumun ortadan kalktığı tarihten itibaren bir yıl ve her hâlde sözleşmenin kurulmasından itibaren beş yıldır (m. 28). Kesin hükümsüzlüğün ileri sürülmesi bir süreye bağlı değildir.
 
@@ -101,17 +104,17 @@ Belge taraflar, avukatları ve arabulucu tarafından birlikte imzalanmışsa ila
 
 Öğretide, anlaşma belgesindeki borç için ifa davası açılabileceği de belirtilmektedir. Kanaatimizce eda hükmü içermeyen ya da şerh alınamayan bir belgede bu yol işlevseldir. Ödeme planı içeren belgelerde muacceliyet kaydı ve faiz hükmü bulunmuyorsa her taksit kendi vadesinde istenebilir; bu konu [kıdem tazminatının taksitle ödenmesi yazısında](/yazilar/kidem-tazminatinin-odeme-zamani-ve-taksitle-odenmesi/) ele alınmıştır.
 
-İşveren tarafında ise tersi bir sorun doğar: işçi belgeye dayanarak takip yapmış, işveren de belgenin geçersiz olduğunu düşünüyordur. Öğretide icra edilebilirlik şerhi aşamasında iptal sebeplerinin incelenemeyeceği, ancak ilamlı takipte bile menfi tespit davası açılabileceği belirtilmektedir. İptal kararı verilirse belgeye dayalı takip devam edemez. Menfi tespitin genel şartları [menfi tespit ve istirdat davası yazısındadır](/yazilar/menfi-tespit-ve-istirdat-davasi/).
+İşveren tarafında ise tersi bir sorun doğar: işçi belgeye dayanarak takip yapmış, işveren de belgenin geçersiz olduğunu düşünüyordur. Öğretide icra edilebilirlik şerhi aşamasında iptal sebeplerinin incelenemeyeceği, ancak ilamlı takipte bile menfi tespit davası açılabileceği belirtilmektedir. Kanaatimizce iptal kararı verilirse belgeye dayalı takip dayanaksız kalır. Menfi tespitin genel şartları [menfi tespit ve istirdat davası yazısındadır](/yazilar/menfi-tespit-ve-istirdat-davasi/).
 
 İşe iade konusunda yapılan anlaşmalarda 4857 m. 21'in aradığı unsurlar (işe başlatma tarihi, boşta geçen süre ücreti ve işe başlatmama tazminatının parasal miktarı) belirlenmemişse anlaşma sağlanamamış sayılır. Bu durumda dava yasağı da doğmaz; ancak dava süresi işlemeye başlamış olur.
 
 ## Usul
 
-- Görevli mahkeme: İş mahkemeleri, işçi ile işveren arasında iş ilişkisinden doğan her türlü hukuki uyuşmazlığa bakar (7036 m. 5/1-a). Öğretide anlaşma belgesinin geçersizliğinin iş mahkemesinde ileri sürüleceği kabul edilmektedir.
-- Dava şartı: Belgede sayılmayan bir kalem için açılan alacak davasında arabuluculuk dava şartıdır (7036 m. 3/1). Belgenin iptalinden önce yeniden arabulucuya başvurulup başvurulmayacağı ise tartışmalıdır. Öğretide bir görüş, geçersizlik kararı hâlinde arabuluculuğun yeniden tüketilmesini gerekli görmemekte ve bu konuda kanuni düzenleme önermektedir; başka bir çalışmada iptalin bir anlaşamama tutanağı yerine geçmediği vurgulanmaktadır. Kanaatimizce iptalle birlikte alacak da istenecekse, alacak talepleri için arabulucuya başvurularak son tutanağın dosyaya eklenmesi usulden ret riskini azaltır.
+- Görevli mahkeme: İş mahkemeleri, işçi ile işveren arasında iş ilişkisinden doğan her türlü hukuki uyuşmazlığa bakar (7036 m. 5/1-a). Anlaşma belgesinin geçersizliği de iş ilişkisinden doğan bir uyuşmazlık olduğundan, kanaatimizce iş mahkemesinde ileri sürülür.
+- Dava şartı: Belgede sayılmayan bir kalem için açılan alacak davasında arabuluculuk dava şartıdır (7036 m. 3/1). Belgenin iptaliyle birlikte alacak istendiğinde yeniden arabulucuya başvurulup başvurulmayacağı ise öğretide tartışmalıdır ve bu konuda açık bir kanuni düzenleme yoktur. Kanaatimizce iptalle birlikte alacak da istenecekse, alacak talepleri için arabulucuya başvurularak son tutanağın dosyaya eklenmesi usulden ret riskini azaltır.
 - Süreler: İrade bozukluğunda bir yıl (TBK m. 39), aşırı yararlanmada bir yıl ve beş yıl (m. 28); kesin hükümsüzlükte süre yoktur. Alacakların kendi zamanaşımı ayrıca izlenmelidir; ayrıntı [işçilik alacaklarında zamanaşımı yazısındadır](/yazilar/iscilik-alacaklarinda-zamanasimi/).
 - Harç: İptal talebinin yanında para alacağı istenirse bu kısım için nispi harç alınır; tutar dava tarihindeki tarifeye göre belirlenir.
-- İspat: Öğretide aktarılan yargı kararlarına göre irade sakatlığını ispat yükü, bunu ileri süren davacı işçidedir. Görüşmenin yeri, saati ve süresi, fesih tarihi ile arabuluculuk başvurusunun tarihi, ödemenin hesaplanan alacakla oranı ve işçinin o tarihteki durumu tanık ve belgelerle ortaya konulmalıdır.
+- İspat: Genel kural gereği (TMK m. 6) irade sakatlığını ispat yükü, bunu ileri süren davacı işçidedir. Görüşmenin yeri, saati ve süresi, fesih tarihi ile arabuluculuk başvurusunun tarihi, ödemenin hesaplanan alacakla oranı ve işçinin o tarihteki durumu tanık ve belgelerle ortaya konulmalıdır.
 - Tedbir: Belgeye dayalı ilamlı takibe karşı açılan menfi tespit davasında şartları varsa ihtiyati tedbir talep edilebilir.
 - Kanun yolu: İlk derece kararına karşı istinaf, şartları varsa temyiz yoluna gidilir.
 
