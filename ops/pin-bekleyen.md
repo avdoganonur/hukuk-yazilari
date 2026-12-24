@@ -145,3 +145,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - sirket-birlesmesi-ve-bolunmesinde-iscinin-haklari (23.12)
 - mesai-disinda-is-mesajlari-ve-ulasilabilir-olma (23.12)
 - esler-arasi-hukuki-islemler-ve-bosanma-sonrasi-kredi-rucu (23.12)
+- komsu-tasinmaza-tasan-yapi-ve-tecavuzlu-insaat (24.12)
+- isverenin-baskisiyla-alinan-istifa-ve-iradenin-sakatligi (24.12)
+- iscinin-isyerinde-gizlice-ses-ve-goruntu-kaydi-almasi (24.12)
+- arabuluculuk-anlasma-belgesinin-kapsami-ve-gecersizligi (24.12)
+- iscilik-alacaginin-tahsili-ve-isverenin-mal-kacirmasi (24.12)
