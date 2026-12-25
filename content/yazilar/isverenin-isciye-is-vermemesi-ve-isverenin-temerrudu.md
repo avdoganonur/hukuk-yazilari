@@ -41,9 +41,9 @@ sss:
   - soru: "Temerrüt döneminde işçi başka bir işte çalışırsa ücret alacağı düşer mi?"
     cevap: "Düşmez, ama azalır. TBK m. 408 uyarınca işçinin başka bir iş yaparak elde ettiği yararlar ücretinden indirilir. Öğretide çalışma saatleri dışında zaten elde edilen gelirin indirilmeyeceği ve indirilecek kalemleri ispat yükünün işverende olduğu belirtilmektedir."
   - soru: "İşçinin her gün işyerine gidip çalışmayı teklif etmesi gerekir mi?"
-    cevap: "Hayır. Kural fiilî teklif olmakla birlikte, işverenin işçiyi kabul etmeyeceğini açıkça bildirdiği, işçiyi işten çıkardığı ya da işyerini kapattığı hâllerde sözlü teklifin yeterli olduğu ve her gün yeniden teklif beklenmeyeceği öğretide kabul edilmektedir. İspat açısından tek bir yazılı ve tarihli bildirim yine de yapılmalıdır."
+    cevap: "Kanaatimizce gerekmez. Kural fiilî teklif olmakla birlikte, işverenin işçiyi kabul etmeyeceğini açıkça bildirdiği, işçiyi işten çıkardığı ya da işyerini kapattığı hâllerde sözlü teklifin yeterli olduğu öğretide kabul edilmektedir; bu hâllerde her gün yeniden teklif beklenmemelidir. İspat açısından tek bir yazılı ve tarihli bildirim yine de yapılmalıdır."
   - soru: "Pasif göreve alınan işçi haklı fesihte ihbar tazminatı alabilir mi?"
-    cevap: "Hayır. Çalışma şartlarının uygulanmaması gerekçesiyle m. 24/II-f uyarınca derhal fesheden işçi, şartları varsa kıdem tazminatına hak kazanır, ihbar tazminatı isteyemez. Değişikliği reddetmesi üzerine sözleşmeyi işveren feshederse durum farklıdır ve ihbar tazminatı da gündeme gelir."
+    cevap: "Hayır. Çalışma şartlarının uygulanmaması gerekçesiyle m. 24/II-f uyarınca derhal fesheden işçi, şartları varsa kıdem tazminatına hak kazanır, ihbar tazminatı isteyemez. Değişikliği reddetmesi üzerine sözleşmeyi işveren feshederse durum farklıdır; bildirim süresine uyulmamışsa ihbar tazminatı da gündeme gelir."
 ---
 İş sözleşmesinde işverenin asıl borcu ücret ödemektir. Bu yüzden uygulamada sık karşılaşılan bir tablo hukuken iki ayrı soruya ayrılır: işveren işçiyi işyerine almıyor, "şimdilik evde bekle" diyor, masasını boşaltıp kendisine hiçbir iş vermiyor ya da onu niteliğiyle ilgisi olmayan pasif bir göreve kaydırıyor. Ücret ödenmiyorsa ilk soru ücrettir ve cevabını TBK m. 408 verir. Ücret ödenmeye devam ediyorsa tartışma, işçinin fiilen çalıştırılmasını isteyip isteyemeyeceğine, değişikliğin 4857 sayılı İş Kanunu m. 22 anlamında esaslı olup olmadığına ve işçinin m. 24/II-f uyarınca derhal fesih hakkına kayar.
 
@@ -53,15 +53,15 @@ Bu yazı işverenin temerrüdünü ve iş verilmemesini ele alır. İşçinin r�
 
 TBK m. 408'e göre işveren, iş görmenin ifasını kendi kusuruyla engellerse veya iş görmenin kabulünde temerrüde düşerse işçiye ücretini ödemekle yükümlüdür ve işçi bu nedenle kaybedilen süreyi sonradan çalışarak telafi etmek zorunda değildir. Aynı hükmün ikinci cümlesi bir mahsup düzenler: işçinin engelleme veya temerrüt yüzünden yapmaktan kurtulduğu giderler ile başka bir iş yaparak elde ettiği ya da bilerek elde etmekten kaçındığı yararlar ücretinden indirilir.
 
-İşverenin işi kabulden kaçınması bir alacaklı temerrüdüdür ve borca aykırılık niteliği taşımaz. TBK m. 106 vd.'daki genel hükümler yardımcı olarak uygulanır, m. 408 ise iş sözleşmesine özgü bir düzenlemedir; bu nedenle işçi genel hükümlerdeki sözleşmeden dönme yoluna başvuramaz, elindeki imkânlar fesih ve ücret talebidir (Yılmaz Tekin, ESOGÜ SBD 2023/2, s. 468-469).
+İşverenin işi kabulden kaçınması bir alacaklı temerrüdüdür ve borca aykırılık niteliği taşımaz. TBK m. 106 vd.'daki genel hükümler yardımcı olarak uygulanır, m. 408 ise iş sözleşmesine özgü bir düzenlemedir; bu nedenle işçi genel hükümlerdeki sözleşmeden dönme yoluna başvuramaz, elindeki imkânlar fesih ve ücret talebidir (Yılmaz Tekin, ESOGÜ SBD 2023/2, s. 467-468, 474).
 
-Maddenin lafzındaki "kusuruyla" ifadesi kusur arandığı izlenimi verir. Öğretide alacaklı temerrüdünde kusurun aranmadığı, belirleyici olanın kabulden kaçınmanın haklı bir nedene dayanıp dayanmadığı olduğu savunulmaktadır. Aynı görüşe göre sipariş azalması, teknik ya da kişisel nedenler işletme riski kapsamında kalır ve haklı neden sayılmaz; resmî makamların yabancı işçinin çalıştırılmasını yasaklaması ise haklı nedendir (Yılmaz Tekin, s. 469, 471). İşverenin çalışma ortamını, araç ve gereci hazırlamaması da temerrüt doğurur (Yılmaz Tekin, s. 468; Algın, Başkent Üniversitesi YL Tezi, 2020, s. 28-29).
+Maddenin lafzındaki "kusuruyla" ifadesi kusur arandığı izlenimi verir. Öğretide alacaklı temerrüdünde kusurun aranmadığı, belirleyici olanın kabulden kaçınmanın haklı bir nedene dayanıp dayanmadığı olduğu savunulmaktadır (Yılmaz Tekin, s. 470-471; Algın, s. 40). Aynı görüşe göre sipariş azalması, teknik ya da kişisel nedenler işletme riski kapsamında kalır ve haklı neden sayılmaz; resmî makamların yabancı işçinin çalıştırılmasını yasaklaması ise haklı nedendir (Yılmaz Tekin, s. 469, 471). İşverenin çalışma ortamını, araç ve gereci hazırlamaması da temerrüt doğurur (Yılmaz Tekin, s. 468; Algın, Başkent Üniversitesi YL Tezi, 2020, s. 28-29).
 
 Temerrüt ile zorlayıcı sebep arasındaki sınır bu noktada çizilir. Deprem, sel ya da idari kapatma gibi işin işverenin etki alanı dışında durduğu hâller m. 408'in değil, 4857 m. 40 ve m. 24/III'ün konusudur. Hammadde eksikliği, elektrik kesintisi ve tedarikçideki grev gibi olayların kabulden kaçınmayı haklı kılmadığı öğretide aktarılmaktadır (Algın, s. 27). Kanaatimizce işverenin "iş yok" savunması, olayın dışsal ve kaçınılmaz olduğunu göstermedikçe m. 408 kapsamında değerlendirilmelidir.
 
 ## Çalışmaya hazır olma ve ifa teklifi
 
-İşverenin temerrüde düşmesi için işçinin edimini gereği gibi sunmuş olması gerekir. Kural fiilî tekliftir: işçi sözleşmedeki yer ve zamanda işyerinde hazır bulunur. İşveren işçiyi kabul etmeyeceğini açıkça bildirmişse, işçiyi işyerinden çıkarmışsa ya da işyerini kapatmışsa sözlü teklif yeterlidir ve işçiden her gün yeniden teklifte bulunması beklenmez. İşverenin yapması gereken hazırlıkların hatırlatılması da yeterli sayılmaktadır (Yılmaz Tekin, s. 469-470; Algın, s. 25-28).
+İşverenin temerrüde düşmesi için işçinin edimini gereği gibi sunmuş olması gerekir. Kural fiilî tekliftir: işçi sözleşmedeki yer ve zamanda işyerinde hazır bulunur. İşveren işçiyi kabul etmeyeceğini açıkça bildirmişse, işçiyi işyerinden çıkarmışsa ya da işyerini kapatmışsa sözlü teklif yeterlidir. İşverenin yapması gereken hazırlıkların hatırlatılması da yeterli sayılmaktadır (Yılmaz Tekin, s. 469-470; Algın, s. 25-28). Kanaatimizce bu hâllerde işçiden her gün yeniden teklifte bulunması beklenemez.
 
 "Evde bekle" talimatı tam da bu tür bir kabul etmeme beyanıdır. Bu talimatı alan işçinin işyerine gitmeye zorlanması anlamsızdır; ancak talimatın sözlü verildiği dosyalarda ispat güçlüğü doğar. İşçinin çalışmaya hazır olduğunu, talimatın tarihini ve kimden geldiğini gösteren yazılı bir bildirim yapması bu yüzden belirleyicidir. Bildirim KEP, noter ihtarnamesi veya kurumsal e-posta yoluyla yapılabilir; giriş kartı kayıtları, vardiya çizelgeleri ve tanık anlatımı da delil olarak kullanılır. İhtarnamenin şekli ve tebliği [noterden ihtarname yazısında](/yazilar/noterden-ihtarname-cekmek/) anlatılmıştır.
 
@@ -69,7 +69,7 @@ Temerrüdün bir de bitiş noktası vardır. İşçinin iş görme borcundan kur
 
 ## Ücretin kapsamı ve mahsup
 
-Temerrüt hâlinde ödenen para tazminat değil, ücrettir. İşçinin zararını ispat etmesi gerekmez, işveren de kusursuzluğunu ispat ederek kurtulamaz (Yılmaz Tekin, s. 472; Algın, s. 74'te Senyen'in görüşü olarak). İstenebilecek tutar, işçi çalışmış olsaydı alacağı ücrettir; primler ve ücret ekleri dahildir, yalnız fiilî çalışmaya bağlı yemek parası ve koruyucu giysi gibi katkılar kapsam dışında kalır (Yılmaz Tekin, s. 472; Algın, s. 74-75).
+Temerrüt hâlinde ödenen para tazminat değil, ücrettir (Yılmaz Tekin, s. 472; Algın, s. 74'te Senyen'in görüşü olarak). Bu nedenle işçinin zararını ispat etmesi gerekmez, işveren de kusursuzluğunu ispat ederek kurtulamaz (Yılmaz Tekin, s. 472). İstenebilecek tutar, işçi çalışmış olsaydı alacağı ücrettir; primler ve ücret ekleri dahildir, yalnız fiilî çalışmaya bağlı yemek parası ve koruyucu giysi gibi katkılar kapsam dışında kalır (Yılmaz Tekin, s. 472; Algın, s. 74-75).
 
 Mahsup üç kalemden oluşur:
 
@@ -87,7 +87,7 @@ Mahsup üç kalemden oluşur:
 
 Pasif görev dosyalarında karşılaştırma şu unsurlar üzerinden yapılmalıdır: işçinin sözleşmedeki unvanı ve görev tanımı, yönettiği ekip ve imza yetkisi, işin gerektirdiği mesleki bilgi, işyerindeki konumu ve itibarı. Kanaatimizce bir mühendisin projeden alınıp arşiv düzenlemeye, bir yöneticinin ekibi ve yetkileri elinden alınarak masasız bir odaya verilmesi, ücreti değişmese de esaslı değişikliktir. Buna karşılık sözleşmede geniş tanımlanmış görev kapsamında kalan, kısa süreli ve objektif bir gerekçeye dayanan yer değiştirme yönetim hakkının sınırları içinde kalabilir. Talimat hakkı ile esaslı değişiklik arasındaki ayrım [işverenin talimat hakkı yazısında](/yazilar/isverenin-talimat-hakki-ve-sinirlari/) işlenmiştir.
 
-İşçi değişikliği kabul etmezse işveren, değişikliğin geçerli bir nedene dayandığını ya da başka bir fesih nedeninin bulunduğunu yazılı olarak açıklayıp bildirim süresine uyarak sözleşmeyi feshedebilir; işçi bu fesih karşısında m. 17-21 hükümlerine göre dava açabilir (m. 22/1). Bu ihtimalde ihbar ve kıdem tazminatı birlikte gündeme gelir.
+İşçi değişikliği kabul etmezse işveren, değişikliğin geçerli bir nedene dayandığını ya da başka bir fesih nedeninin bulunduğunu yazılı olarak açıklayıp bildirim süresine uyarak sözleşmeyi feshedebilir; işçi bu fesih karşısında m. 17-21 hükümlerine göre dava açabilir (m. 22/1). Bu ihtimalde şartları varsa kıdem tazminatı, bildirim süresine uyulmamışsa ihbar tazminatı da gündeme gelir.
 
 ## Haklı fesih: m. 24/II-e ve II-f
 
@@ -99,7 +99,7 @@ Ahlak ve iyiniyet kurallarına uymayan hâllere dayanan fesih hakkı, öğrenmed
 
 ## İşçinin iş görme hakkı tartışması
 
-Kanunda işçiye genel olarak fiilen çalıştırılmayı talep etme hakkı tanıyan açık bir hüküm yoktur. İşverene açıkça yeterli iş verme borcu yükleyen düzenleme, yukarıda anılan parça başı ve götürü iş hükmüdür. Zamana göre ücret alan işçi bakımından öğretide, işverenin yeterli iş vermemesinin kural olarak fesih hakkı doğurmadığı; Akyiğit'e göre ise çalışmanın işçinin mesleki gelişimi için gerekli olduğu hâllerde işçiye fesih hakkı tanınabileceği aktarılmaktadır (Algın, s. 72). İşverenin işçinin kişiliğini koruma borcu kapsamında uygun çalışma ortamı sağlamamasının işçiye iş görmekten kaçınma ve ücret hakkı verdiği de belirtilmektedir (Yılmaz Tekin, s. 468).
+Kanunda işçiye genel olarak fiilen çalıştırılmayı talep etme hakkı tanıyan açık bir hüküm yoktur. İşverene açıkça yeterli iş verme borcu yükleyen düzenleme, yukarıda anılan parça başı ve götürü iş hükmüdür. Öğretide m. 24/II-f'nin parça başı ve iş tutarı üzerinden ücrete ilişkin ilk hâlinin zamana göre ücret alan işçiye uygulanmadığı belirtilmekte; çalışmanın işçinin mesleki yeteneği ve gelişimi için gerekli olduğu hâllerde derhal fesih hakkı tanınması gerektiğini savunan bir görüş de aktarılmaktadır (Algın, s. 72). İşverenin işçinin kişiliğini koruma borcu kapsamında uygun çalışma ortamı sağlamamasının işçiye iş görmekten kaçınma ve ücret hakkı verdiği de belirtilmektedir (Yılmaz Tekin, s. 468).
 
 Kanaatimizce tartışmanın pratik sonucu, ücretini alan işçinin işverene "beni çalıştır" diye bir eda davası açmasından çok, iş verilmemesinin hangi noktada çalışma şartlarının uygulanmaması ve kişilik hakkı ihlali sayılacağıdır. Mesleki becerisini kullanarak çalışmak işçinin sözleşmedeki konumunun bir parçasıysa (ör. hekim, pilot, mühendis, sanatçı) uzun süre iş verilmemesi bu konumu boşaltır ve m. 22 ile m. 24/II-f'nin konusu olur. İşverenin, işçiyi dışlamak ya da istifaya zorlamak için iş vermemesi ise TBK m. 417'deki kişiliği koruma ve psikolojik tacizi önleme borcunun ihlalidir; bu yönün ölçütleri ve manevi tazminat [mobbing yazısında](/yazilar/mobbing-isyerinde-psikolojik-taciz/) anlatılmıştır.
 
@@ -127,7 +127,7 @@ Talep sonucu örnekleri:
 
 - iş ilişkisi sürüyorsa: temerrüt dönemine ait ücret alacağı, ay ay ve TBK m. 408 gösterilerek, m. 34 faiziyle,
 - işçi m. 24/II-e veya II-f uyarınca feshettiyse: ödenmeyen ücretler ile kıdem tazminatı; ihbar tazminatı istenmez,
-- işveren değişikliği reddeden işçiyi feshettiyse: kıdem ve ihbar tazminatı, iş güvencesi varsa işe iade ve buna bağlı alacaklar,
+- işveren değişikliği reddeden işçiyi feshettiyse: kıdem tazminatı, bildirim süresine uyulmamışsa ihbar tazminatı, iş güvencesi varsa işe iade ve buna bağlı alacaklar,
 - dışlama ve itibar kaybı ispatlanabiliyorsa: TBK m. 417 dayanağıyla manevi tazminat.
 
 Sık yapılan hatalar:
