@@ -6,6 +6,7 @@ kisaca:
   - "Bağımsız bir kira sözleşmesiyle verilen konutta ise konut kirasının koruyucu hükümleri uygulanır; iş ilişkisinin bitmesi tek başına tahliye sebebi değildir."
   - "Görevli mahkeme tartışmalıdır; öğretide savunulan bir görüşe göre iş sözleşmesine dayanan tahsiste iş mahkemesi, ayrı kira ilişkisinde sulh hukuk mahkemesi görevlidir."
 tarih: 2026-12-09
+guncelleme: 2026-12-25
 alan: is-hukuku
 dayanak:
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 443"
@@ -163,4 +164,4 @@ Konut sözleşme devam ederken geri alınmış veya kullanımı fiilen engellenm
 
 Sık yapılan hatalar şunlardır: konutun tahsis belgesinin hiç düzenlenmemesi ya da iş sözleşmesine atıf içermemesi, sözleşme bittikten sonra kira adıyla düzenli bedel tahsil edilmesi, tahliye ve para alacağının arabuluculuk yapılmadan birlikte dava edilmesi, ayrı kira sözleşmesine rağmen davanın iş mahkemesinde açılması ve görevsizlik kararından sonra iki haftalık sürenin kaçırılması. İşverenin kilit değiştirerek ya da hizmetleri keserek fiilen tahliye yoluna gitmesi ise davayı işveren aleyhine çevirebilir.
 
-Gerçek bir dosyaya dayanmayan bir örnekte, bir sitenin yönetimi kapıcıya iş sözleşmesinde "görevi süresince" ücretsiz konut tahsis etmiş, sözleşme işverence bildirim süreli olarak feshedilmiş olsun. İşveren fesihle birlikte otuz günlük boşaltma süresi tanımış, kapıcı ise kıdem tazminatı ödenene kadar çıkmayacağını bildirmiş olsun. Kanaatimizce tahliye talebi iş mahkemesinde görülür, kapıcının alacağı konutu alıkoyma hakkı vermez ve kullanım bedeli ancak makul sürenin bitiminden itibaren istenebilir. Buna karşılık konutun emsal kira değeri, kapıcının kıdem tazminatına esas ücretine eklenmelidir.
+Gerçek bir dosyaya dayanmayan bir örnekte, bir sitenin yönetimi kapıcıya iş sözleşmesinde "görevi süresince" ücretsiz konut tahsis etmiş, sözleşme işverence bildirim süreli olarak feshedilmiş olsun. İşveren fesihle birlikte otuz günlük boşaltma süresi tanımış, kapıcı ise kıdem tazminatı ödenene kadar çıkmayacağını bildirmiş olsun. Kanaatimizce tahliye talebi iş mahkemesinde görülür, kapıcının alacağı konutu alıkoyma hakkı vermez ve kullanım bedeli ancak makul sürenin bitiminden itibaren istenebilir. Buna karşılık konutun emsal kira değeri, kapıcının kıdem tazminatına esas ücretine eklenmelidir. Kat mülkiyetine tabi yapılarda ayrıca 634 sayılı Kat Mülkiyeti Kanunu Ek m. 2, sözleşmesi sona eren kapıcının tahsis edilen yeri on beş gün içinde boşaltmasını, boşaltılmazsa mülki amir kararıyla idari yoldan boşaltılmasını öngörür; ayrıntısı [apartman ve site görevlisinin hakları](/yazilar/apartman-ve-site-gorevlisinin-is-hukukundan-dogan-haklari/) yazısındadır.
