@@ -150,3 +150,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - iscinin-isyerinde-gizlice-ses-ve-goruntu-kaydi-almasi (24.12)
 - arabuluculuk-anlasma-belgesinin-kapsami-ve-gecersizligi (24.12)
 - iscilik-alacaginin-tahsili-ve-isverenin-mal-kacirmasi (24.12)
+- banka-calisanlarinin-is-hukukundan-dogan-haklari (25.12)
+- apartman-ve-site-gorevlisinin-is-hukukundan-dogan-haklari (25.12)
+- cocugun-kacirilmasi-ve-alikonulmasi-sucu (25.12)
+- isyeri-ic-yonetmeligi-ve-personel-yonetmeliginin-hukuki-niteligi (25.12)
+- isverenin-isciye-is-vermemesi-ve-isverenin-temerrudu (25.12)
