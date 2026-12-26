@@ -155,3 +155,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - cocugun-kacirilmasi-ve-alikonulmasi-sucu (25.12)
 - isyeri-ic-yonetmeligi-ve-personel-yonetmeliginin-hukuki-niteligi (25.12)
 - isverenin-isciye-is-vermemesi-ve-isverenin-temerrudu (25.12)
+- isyerinde-tutulan-tutanaklarin-delil-degeri (26.12)
+- maas-haczi-muzekkeresinde-isverenin-yukumlulukleri (26.12)
+- is-sozlesmesinin-devri-ve-isveren-degisikligi (26.12)
+- guzellik-merkezi-ve-paket-seans-sozlesmelerinde-tuketici-haklari (26.12)
+- isyerinde-ibadet-ve-dini-inanc-nedeniyle-ayrimcilik (26.12)
