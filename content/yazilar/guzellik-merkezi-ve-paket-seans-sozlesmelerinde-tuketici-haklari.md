@@ -5,7 +5,7 @@ kisaca:
   - "Paket seans sözleşmesi 6502 sayılı Kanun anlamında hizmet sözleşmesidir; ayıplı hizmet hükümleri uygulanır."
   - "Güzellik salonunda yalnız epilasyon amaçlı, sınırları belirlenmiş IPL ve diyot lazer kullanılabilir; tıbbi işlem yapılamaz."
   - "Taksitle satışta yedi günlük cayma hakkı vardır; tüketicinin onayıyla hizmete başlanmışsa bu hak kullanılamaz."
-  - "Tüketici mahkemesinde dava açmadan önce arabulucuya başvurmak dava şartıdır; harç muafiyeti tüketiciye de tanınmıştır."
+  - "Hakem heyeti sınırını aşan uyuşmazlıkta dava açmadan önce arabulucuya başvurmak dava şartıdır; harç muafiyeti tüketiciye de tanınmıştır."
 tarih: 2026-12-26
 alan: tuketici-hukuku
 dayanak:
@@ -86,7 +86,7 @@ Güzellik salonları, İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yöne
 
 - Salonda güzellik uzmanı olan bir sorumlu müdür bulunur.
 - Epilasyonda yalnızca 600–1200 nanometre dalga aralığındaki yoğun atımlı ışık (IPL) cihazları ile sadece epilasyon endikasyonuyla üretilmiş ve 20 J/cm² enerji sınırını geçmeyen seri atışlı diyot lazerler kullanılabilir; sorumlu müdürden cihazların yalnızca tüy alma amacıyla kullanıldığına dair yazılı beyan alınır.
-- Cihazlar yetkili idareye bildirilir; denetimler her yıl şubat ve ağustos aylarında yapılır ve il sağlık müdürlüğü temsilcisi de denetime katılır. Cihazın dalga boyu ve enerji düzeyinin ölçüm raporlarıyla belgelenmesi ve raporların her yıl yenilenmesi aranır.
+- Cihazlar sorumlu müdür tarafından yetkili idareye ve il sağlık müdürlüğüne bildirilir; denetimler her yıl şubat ve ağustos aylarında yapılır ve il sağlık müdürlüğü temsilcisi de denetime katılır. Cihazın dalga boyu ve enerji düzeyinin ölçüm raporlarıyla belgelenmesi aranır; raporlar her yıl ve ayrıca her cihaz alımında veya cihaz başlığı değişiminde yenilenir.
 - Lazer veya IPL ile akne tedavisi, cilt yenileme ve benzeri tıbbi işlemler yapılamaz. Tabip yetkisindeki tıbbi işlemler ile deriye veya deri altına enjeksiyonla müdahale gerektiren işlemler de salonun faaliyet alanı dışındadır.
 
 Bu çerçeve tazminat dosyasında belirleyicidir. Konu Danıştay'da uzun süre dava konusu olmuş ve düzenleme bu süreçte değişmiştir; bu nedenle olay tarihindeki metne bakılmalıdır. Salonda bu sınırları aşan bir cihazla ya da yasak bir işlem yapılmışsa, kanaatimizce bu durum işletmenin kusurunu kuvvetle gösteren bir olgudur ve özen borcunun ihlali ayrıca tartışılmadan da ileri sürülebilir. İşlem bir poliklinik veya tıp merkezinde hekim tarafından ya da hekim sorumluluğunda yapılmışsa ilişki hekimlik sözleşmesi niteliğindedir; kusur, aydınlatma ve zamanaşımı [malpraktis yazısındaki](/yazilar/hekim-hatasi-malpraktis-tazminat/) ve [hekimin aydınlatma yükümlülüğü yazısındaki](/yazilar/hekimin-aydinlatma-yukumlulugu/) kurallara göre değerlendirilir.
@@ -113,7 +113,7 @@ Taksitlerin senede bağlanması güzellik merkezi dosyalarında sık görülür.
 
 ## Ayıplı hizmet, yanık ve bedensel zarar
 
-Hizmetin kararlaştırılan veya objektif olarak sahip olması gereken özellikleri taşımaması m. 13 anlamında ayıptır. Etkisiz kalan epilasyon, cihazın yanlış ayarla kullanılması ya da cilt tipine uygun olmayan uygulama bu kapsamda değerlendirilebilir. m. 15 uyarınca tüketici hizmetin yeniden görülmesi, ayıp oranında bedel indirimi veya sözleşmeden dönme haklarından birini seçer ve bunun yanında TBK hükümlerine göre tazminat da isteyebilir.
+Hizmetin kararlaştırılan veya objektif olarak sahip olması gereken özellikleri taşımaması m. 13 anlamında ayıptır. Etkisiz kalan epilasyon, cihazın yanlış ayarla kullanılması ya da cilt tipine uygun olmayan uygulama bu kapsamda değerlendirilebilir. m. 15 uyarınca tüketici hizmetin yeniden görülmesi, hizmet sonucu ortaya çıkan eserin ücretsiz onarımı, ayıp oranında bedel indirimi veya sözleşmeden dönme haklarından birini seçer ve bunun yanında TBK hükümlerine göre tazminat da isteyebilir.
 
 Yanık, leke, iz veya kalıcı pigment değişikliği hâlinde talebin ağırlığı tazminata kayar. Seçimlik hak olarak sözleşmeden dönme seçilir ve ödenen bedelin iadesi istenir; buna ek olarak bedensel zarar kalemleri talep edilir. TBK m. 54 bedensel zararları tedavi giderleri, kazanç kaybı, çalışma gücünün azalmasından ya da yitirilmesinden doğan kayıplar ve ekonomik geleceğin sarsılmasından doğan kayıplar olarak sayar; sayım sınırlı değildir. Yara izinin giderilmesi için yapılan dermatolojik tedavi ve lazer giderleri tedavi gideri kapsamındadır. TBK m. 56/1 uyarınca hâkim, bedensel bütünlüğün zedelenmesi hâlinde olayın özelliklerini göz önünde tutarak manevi tazminata da hükmedebilir; kanaatimizce yüz ve boyun gibi görünür bölgelerdeki izler bu değerlendirmede ayrıca ağırlık taşır.
 
