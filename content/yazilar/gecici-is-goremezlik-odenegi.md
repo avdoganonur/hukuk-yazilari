@@ -7,6 +7,7 @@ kisaca:
   - "Ödenek yatarak tedavide günlük kazancın yarısı, ayakta tedavide üçte ikisidir."
   - "İş güvencesi kapsamındaki işçinin bekleme süresinde hastalık veya kaza nedeniyle devamsızlığı, fesih için geçerli sebep sayılmaz."
 tarih: 2026-10-17
+guncelleme: 2026-12-27
 alan: is-hukuku
 dayanak:
   - ad: "5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu m. 18"
@@ -28,7 +29,7 @@ dayanak:
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1475&MevzuatTur=1&MevzuatTertip=5"
 sss:
   - soru: "Raporlu olduğum günlerde işveren bana maaş ödemek zorunda mı?"
-    cevap: "Kanunda böyle bir zorunluluk yoktur. İş Kanunu, işçinin iş sözleşmesi askıda kaldığı için işe gidemediği sürelerde ücret işlemeyeceğini söyler. Bu dönemde gelir kaybını karşılayan, SGK'nın ödediği geçici iş göremezlik ödeneğidir. Toplu iş sözleşmesi ya da bireysel iş sözleşmesi işçi lehine bir ödeme öngörüyorsa o hüküm ayrıca uygulanır."
+    cevap: "Kural olarak hayır. İş Kanunu, işçinin iş sözleşmesi askıda kaldığı için işe gidemediği sürelerde ücret işlemeyeceğini söyler. Bu dönemde gelir kaybını karşılayan, SGK'nın ödediği geçici iş göremezlik ödeneğidir. Aylık ücretli işçide ise bu ödenek ücretten mahsup edilir (İş Kanunu m. 48/2, 49/4); kanaatimizce ödenekle karşılanmayan kısmı işveren öder. Toplu iş sözleşmesi ya da bireysel iş sözleşmesi işçi lehine bir ödeme öngörüyorsa o hüküm ayrıca uygulanır."
   - soru: "Hastalık raporunun ilk iki günü için ödenek alabilir miyim?"
     cevap: "Hastalık hâlinde ödenek, iş göremezliğin üçüncü gününden başlar; ilk iki gün için SGK ödeme yapmaz. İş kazası ve meslek hastalığında ise ödenek raporun ilk gününden itibaren her gün için verilir."
   - soru: "Raporluyken işten çıkarılırsam kıdem tazminatı alır mıyım?"
@@ -36,7 +37,7 @@ sss:
   - soru: "Raporda geçen süre yıllık izin hakkımı azaltır mı?"
     cevap: "Hastalık ya da kaza nedeniyle işe gidilemeyen günler, yıllık izin hakkının hesabında çalışılmış gibi sayılır. Ancak bekleme süresini aşan kısım bu hesaba katılmaz."
 ---
-Hastalanan ya da kaza geçiren bir işçi, hekimden istirahat raporu aldığında aklına iki soru gelir: Bu günlerde geçimini nasıl sağlayacak ve işini kaybetme riski var mı? İlk sorunun cevabı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nda (5510 sayılı Kanun), ikincisinin cevabı İş Kanunu'ndadır. İki kanun birbirine bağlı çalışır: SGK ödeme yaparken iş sözleşmesi bir süre askıda kalır, yani sözleşme sona ermez ama işçi çalışmaz, işveren de ücret ödemez.
+Hastalanan ya da kaza geçiren bir işçi, hekimden istirahat raporu aldığında aklına iki soru gelir: Bu günlerde geçimini nasıl sağlayacak ve işini kaybetme riski var mı? İlk sorunun cevabı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nda (5510 sayılı Kanun), ikincisinin cevabı İş Kanunu'ndadır. İki kanun birbirine bağlı çalışır: SGK ödeme yaparken iş sözleşmesi bir süre askıda kalır, yani sözleşme sona ermez ama işçi çalışmaz, işveren de kural olarak ücret ödemez.
 
 ## Geçici iş göremezlik ödeneği nedir?
 
@@ -60,7 +61,7 @@ Prime esas kazancın alt sınırı her dönem yeniden belirlenir. Alt sınır de
 
 ## Rapor süresince iş sözleşmesi ne olur?
 
-Raporlu işçi devamsız sayılmaz; işe gelmemesinin haklı bir sebebi vardır. İş Kanunu bu dönemde işverenin ücret ödeme yükümlülüğünü kaldırır: 25. maddenin (I) numaralı bendinin son cümlesine göre işçinin iş sözleşmesinin askıda kalması nedeniyle işine gidemediği süreler için ücret işlemez. İşçinin bu dönemdeki geliri SGK ödeneğidir.
+Raporlu işçi devamsız sayılmaz; işe gelmemesinin haklı bir sebebi vardır. İş Kanunu bu dönemde işverenin ücret ödeme yükümlülüğünü kaldırır: 25. maddenin (I) numaralı bendinin son cümlesine göre işçinin iş sözleşmesinin askıda kalması nedeniyle işine gidemediği süreler için ücret işlemez. İşçinin bu dönemdeki geliri SGK ödeneğidir. Aylık ücretli işçide ise Kanun, hastalık nedeniyle çalışılmayan günler için ödenen geçici iş göremezlik ödeneğinin ücretten mahsup edileceğini öngörür (m. 48/2, 49/4); kanaatimizce ödenekle karşılanmayan kısmı işveren öder. Ayrıntılar için [hastalık raporu süresince işçinin ücreti](/yazilar/hastalik-raporu-suresince-iscinin-ucreti/) yazısına bakabilirsiniz.
 
 İşverenin sağlık sebebiyle sözleşmeyi hemen sona erdirmesi ise sınırlıdır. Kanun, işçinin kendi kastından, düzensiz yaşayışından ya da içkiye düşkünlüğünden doğan hastalıklarla diğer hastalıkları birbirinden ayırır.
 
