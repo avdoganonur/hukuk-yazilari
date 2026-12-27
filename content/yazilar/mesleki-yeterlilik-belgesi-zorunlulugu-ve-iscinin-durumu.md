@@ -20,7 +20,7 @@ dayanak:
   - ad: "6331 sayılı İş Sağlığı ve Güvenliği Kanunu m. 26"
     not: "m. 17'ye aykırılıkta çalışan başına idari para cezası; cezayı veren merci"
   - ad: "4447 sayılı İşsizlik Sigortası Kanunu m. ek 3"
-    not: "Belge zorunluluğu getirilen mesleklerde sınav ücreti ve belge masrafının İşsizlik Sigortası Fonundan karşılanması (süreli destek)"
+    not: "Belge zorunluluğu getirilen mesleklerde sınav ücreti ve belge masrafının İşsizlik Sigortası Fonundan karşılanması (31/12/2021 tarihine kadar öngörülen süreli destek)"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4447&MevzuatTur=1&MevzuatTertip=5"
   - ad: "4857 sayılı İş Kanunu m. 18"
     not: "İşçinin yeterliliğinden kaynaklanan geçerli neden"
@@ -46,7 +46,7 @@ sss:
   - soru: "Belgesiz işçi çalıştıran işverene verilen ceza işyeri başına mı, işçi başına mı hesaplanır?"
     cevap: "İşçi başına. 5544 ek m. 1'in dördüncü fıkrası, aykırı davranan işveren veya işveren vekiline her çalışan için idari para cezası verileceğini öngörür. Ceza Çalışma ve İş Kurumu il müdürünce verilir ve tebliğden itibaren bir ay içinde ödenir. Tutar yeniden değerleme ile her yıl değiştiğinden burada yazılmamıştır."
   - soru: "MYK sınav ücretini işveren işçinin ücretinden kesebilir mi?"
-    cevap: "Kanaatimizce hayır. Belge zorunluluğu işverenin kimi çalıştırabileceğine ilişkin bir yükümlülüktür ve 6331 m. 17/7 eğitim maliyetinin çalışana yansıtılamayacağını öngörür. MYK belgesinin sınav ücretinin bu hükmün kapsamında olup olmadığı tartışılabilir; ancak işçinin rızası olmadan ücretten mahsup zaten mümkün değildir. Ayrıca belirli dönemlerde 4447 ek m. 3 uyarınca ücretin İşsizlik Sigortası Fonundan karşılanması öngörülmüştür."
+    cevap: "Kanaatimizce hayır. Belge zorunluluğu işverenin kimi çalıştırabileceğine ilişkin bir yükümlülüktür ve 6331 m. 17/7 eğitim maliyetinin çalışana yansıtılamayacağını öngörür. MYK belgesinin sınav ücretinin bu hükmün kapsamında olup olmadığı tartışılabilir; ancak işçinin rızası olmadan ücretten mahsup zaten mümkün değildir. Ayrıca 31/12/2021 tarihine kadar yapılan sınavlar için 4447 ek m. 3 uyarınca ücretin İşsizlik Sigortası Fonundan karşılanması öngörülmüştü."
   - soru: "Belgesi olmayan işçi iş kazası geçirirse işveren kendiliğinden tam kusurlu mu sayılır?"
     cevap: "Hayır, ama ağır bir aleyhe veriyle yargılamaya girer. Belgesiz çalıştırma 5544 ek m. 1 ve 6331 m. 17/3'e aykırılıktır ve kusur dağılımında işveren yükümlülüğü olarak değerlendirilir. Kanaatimizce belirleyici olan, kazanın belgenin ölçtüğü bilgi ve beceri eksikliğiyle illiyet bağı içinde olup olmadığıdır; bu bağ kusur raporunda ayrıca tartışılmalıdır."
 ---
@@ -75,7 +75,7 @@ Son dönemdeki değişiklikler şunlardır:
 
 Yürürlük ile zorunluluğun başlangıcı karıştırılmamalıdır. Tebliğler yayımı tarihinde yürürlüğe girer, ama belgesiz çalıştırma yasağı on iki aylık sürenin sonunda doğar. Bu süre içinde yapılan denetimde ek m. 1'e dayalı ceza verilemez. Meslek listeleri tebliğ eklerinde yer aldığından, somut dosyada işçinin yaptığı işin hangi ulusal yeterliliğe ve hangi tebliğe karşılık geldiği, Resmî Gazete'deki ek liste üzerinden tek tek eşleştirilmelidir.
 
-5544 ek m. 1/1 ve tebliğlerin güncel 3. maddesi, MYK belgesi yerine geçen üç durum sayar:
+5544 ek m. 1/1, ustalık belgesi sahiplerini ve meslekî ve teknik eğitim mezunlarını belge şartından muaf tutar; tebliğlerin güncel 3. maddesi bunlara kurs bitirme belgesi sahiplerini de ekleyerek MYK belgesi yerine geçen üç durum sayar:
 
 - 3308 sayılı Mesleki Eğitim Kanununa göre ustalık belgesi alanlar.
 - Milli Eğitim Bakanlığına bağlı meslekî ve teknik eğitim okulları ile üniversitelerin meslekî ve teknik eğitim veren okul ve bölümlerinden mezun olanlar.
@@ -97,7 +97,7 @@ Aynı olgu 6331 m. 17'ye aykırılık olarak da görülebilir. 6331 m. 26/1-(ğ)
 
 5544 sayılı Kanunda sınav ve belge ücretini açıkça işverene ya da işçiye yükleyen bir hüküm yoktur. Belge, sınavda başarılı olan bireye verilir; ama çalıştırma yasağı işverene yöneliktir. Kanaatimizce bu yapı, belgelendirme maliyetini işverenin kendi yasal yükümlülüğünün gideri olarak görmeye elverişlidir. 6331 m. 17/7'ye göre bu madde kapsamındaki eğitimin maliyeti çalışana yansıtılamaz ve eğitim süreleri çalışma süresinden sayılır. MYK sınavının bu hükmün kapsamında "eğitim" sayılıp sayılmadığı tartışmaya açıktır. İşverenin bu gideri sonradan işçiden istemesi, eğitim gideri yazısında anlatılan geçerlilik denetimine tabidir.
 
-Teşvik yönünden 4447 sayılı İşsizlik Sigortası Kanunu ek m. 3, belge zorunluluğu getirilen mesleklerde yetkilendirilmiş belgelendirme kuruluşlarının sınavlarında başarılı olan kişilerin sınav ücreti ve belge masrafının İşsizlik Sigortası Fonundan karşılanmasını öngörmüştür. MYK dokümanlarına göre destekten kişi bir kez yararlanır, yalnızca başarılı olanlar için ödeme yapılır ve tutar kanunda gösterilen üst sınırla bağlıdır. MYK'nın ücret iadesi kılavuzunda ücretin işveren gibi üçüncü kişilerce de ödenebileceği belirtilmektedir. Destek kanunda belirli bir tarihe kadar öngörülmüş ve dönem dönem uzatılmıştır. Somut olayda sınav tarihinde desteğin yürürlükte olup olmadığı, ek m. 3'ün güncel metni ve MYK duyurularından ayrıca kontrol edilmelidir.
+Teşvik yönünden 4447 sayılı İşsizlik Sigortası Kanunu ek m. 3, belge zorunluluğu getirilen mesleklerde yetkilendirilmiş belgelendirme kuruluşlarının sınavlarında başarılı olan kişilerin sınav ücreti ve belge masrafının İşsizlik Sigortası Fonundan karşılanmasını öngörmüştür. MYK dokümanlarına göre destekten kişi bir kez yararlanabiliyor, yalnızca başarılı olanlar için ödeme yapılıyor ve tutar kanunda gösterilen üst sınırla bağlı tutuluyordu. MYK'nın ücret iadesi kılavuzunda ücretin işveren gibi üçüncü kişilerce de ödenebileceği belirtilmektedir. Destek kanunda süreli olarak öngörülmüş, 7061 ve 7226 sayılı Kanunlarla uzatılarak 31/12/2021 tarihine kadar getirilmiştir; Bakanlığın konsolide metninde bu tarihten sonrası için bir uzatma yer almamaktadır. Bu nedenle destek, kural olarak bu tarihe kadar yapılan sınavlarla ilgili eski dosyalarda gündeme gelir; kanaatimizce daha sonraki bir sınav için destekten söz eden taraf, yeni bir yasal dayanağı göstermelidir.
 
 ## Belgesiz çalıştırma ve iş kazasında kusur
 
