@@ -160,3 +160,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - is-sozlesmesinin-devri-ve-isveren-degisikligi (26.12)
 - guzellik-merkezi-ve-paket-seans-sozlesmelerinde-tuketici-haklari (26.12)
 - isyerinde-ibadet-ve-dini-inanc-nedeniyle-ayrimcilik (26.12)
+- hastalik-raporu-suresince-iscinin-ucreti (27.12)
+- mesleki-yeterlilik-belgesi-zorunlulugu-ve-iscinin-durumu (27.12)
+- sahte-fatura-iddiasiyla-yapilan-vergi-tarhiyatina-karsi-dava (27.12)
+- mesai-sirasinda-kisisel-telefon-kullanimi-nedeniyle-fesih (27.12)
+- is-davalarinda-istinaf-ve-temyiz (27.12)
