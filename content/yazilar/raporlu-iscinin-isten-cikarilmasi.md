@@ -7,6 +7,7 @@ kisaca:
   - "Bekleme süresi içinde hastalık ya da kaza nedeniyle işe gelmemek, iş güvencesi bakımından geçerli fesih sebebi değildir."
   - "Bekleme süresi dolduktan sonra yapılan sağlık nedenli fesihte de işçi kıdem tazminatına hak kazanır."
 tarih: 2026-10-19
+guncelleme: 2026-12-27
 alan: is-hukuku
 dayanak:
   - ad: "4857 sayılı İş Kanunu m. 25"
@@ -25,7 +26,7 @@ sss:
   - soru: "Bekleme süresi dolunca işveren beni işten çıkarmak zorunda mı?"
     cevap: "Hayır. Kanun, bekleme süresi aşıldıktan sonra işveren için bir fesih hakkı doğduğunu söyler; bu bir zorunluluk değildir. İşveren sözleşmeyi sürdürebilir. İşçi iyileşip işe döndüğünde iş ilişkisi kaldığı yerden devam eder."
   - soru: "Raporlu olduğum günler için işveren maaş öder mi?"
-    cevap: "Kanuna göre iş sözleşmesinin askıda kalması nedeniyle işçinin işine gidemediği süreler için ücret işlemez. Bu dönemde sigortalı işçinin gelir kaybı, şartları varsa Sosyal Güvenlik Kurumunun ödediği geçici iş göremezlik ödeneğiyle karşılanır."
+    cevap: "Kanuna göre iş sözleşmesinin askıda kalması nedeniyle işçinin işine gidemediği süreler için ücret işlemez. Bu dönemde sigortalı işçinin gelir kaybı, şartları varsa Sosyal Güvenlik Kurumunun ödediği geçici iş göremezlik ödeneğiyle karşılanır. Aylık ücretli işçide ise bu ödenek ücretten mahsup edilir (İş Kanunu m. 48/2, 49/4); kanaatimizce ödenekle karşılanmayan kısmı işveren öder. Ayrıntılar için [hastalık raporu süresince işçinin ücreti](/yazilar/hastalik-raporu-suresince-iscinin-ucreti/) yazısına bakabilirsiniz."
   - soru: "İşveren raporumu kabul etmeyip devamsızlık tutanağı tuttu. Bu geçerli mi?"
     cevap: "Kanunun devamsızlık nedeniyle tanıdığı derhal fesih hakkı, işçinin izin almadan ya da haklı bir sebebe dayanmadan işe gelmemesi hâlinde doğar. Geçerli bir istirahat raporu, işe gelmemenin haklı sebebidir. Raporun işverene ulaştırıldığını ispatlayabilmek için bildirimi kayıt bırakan bir yolla yapmak ve bir örneğini saklamak gerekir."
 ---
