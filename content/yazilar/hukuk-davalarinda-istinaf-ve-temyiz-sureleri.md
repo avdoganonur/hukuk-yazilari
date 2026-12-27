@@ -6,6 +6,7 @@ kisaca:
   - "Parasal sınırın altında kalan bazı malvarlığı davalarında ilk derece kararı kesindir ve istinafa gidilemez."
   - "Temyiz kural olarak kararın icrasını durdurmaz; aile ve kişiler hukuku ile taşınmaz ayni haklarına ilişkin kararlar ise kesinleşmeden uygulanamaz."
 tarih: 2026-10-18
+guncelleme: 2026-12-27
 alan: icra-hukuku
 dayanak:
   - ad: "6100 sayılı Hukuk Muhakemeleri Kanunu m. 341"
@@ -87,7 +88,7 @@ Temyiz, istinaftan daha dar bir yoldur. Kanun bazı kararları temyize kapatmı�
 - Geçici hukuki korumalar, yani ihtiyati tedbir ve ihtiyati haciz hakkındaki kararlar.
 - Bölge adliye mahkemesinin esasa girmeden dosyayı ilk derece mahkemesine geri gönderdiği kararlar.
 
-2026 yılında bu maddede önemli değişiklikler oldu. Anayasa Mahkemesi, temyiz sınırına ilişkin bendi, istinaf başvurusunun kısmen ya da tamamen kabul edildiği hâller yönünden iptal etti. Ardından 7589 sayılı Kanunla maddeye, bölge adliye mahkemesinin istinafı kısmen ya da tamamen kabul edip yeniden esas hakkında karar verdiği durumlar için ayrı bir fıkra eklendi (m. 362/3). Buna göre yeni kararın kabul edilen ya da reddedilen kısmı istinaf parasal sınırını aşıyorsa temyiz yoluna gidilebilir. Ancak temyiz sınırının altında kalan davalarda, bölge adliye mahkemesi kararı ile ilk derece kararı arasındaki fark istinaf sınırını geçmiyorsa ya da yeni karar yalnızca yargılama gideri veya vekâlet ücretine ilişkinse temyize başvurulamaz. Bölge adliye mahkemesi ilk kararı değiştirdiyse, temyiz sınırının altında kalan bir dava için bile temyiz imkânının ayrıca incelenmesi gerekir.
+2026 yılında bu maddede önemli değişiklikler oldu. Anayasa Mahkemesi, temyiz sınırına ilişkin bendi, istinaf başvurusunun kısmen ya da tamamen kabul edildiği hâller yönünden iptal etti. Ardından 7589 sayılı Kanunla maddeye, bölge adliye mahkemesinin istinafı kısmen ya da tamamen kabul edip yeniden esas hakkında karar verdiği durumlar için ayrı bir fıkra eklendi (m. 362/3). Buna göre yeni kararın kabul edilen ya da reddedilen kısmı istinaf parasal sınırını aşıyorsa temyiz yoluna gidilebilir. Ancak bölge adliye mahkemesinin yeniden verdiği karar temyiz sınırının altında kalıyorsa, bu karar ile ilk derece kararı arasındaki fark istinaf sınırını geçmiyorsa ya da yeni karar yalnızca yargılama gideri veya vekâlet ücretine ilişkinse temyize başvurulamaz. Bölge adliye mahkemesi ilk kararı değiştirdiyse, temyiz sınırının altında kalan bir karar için bile temyiz imkânının ayrıca incelenmesi gerekir.
 
 ## Süre hesabında dikkat edilecekler
 
