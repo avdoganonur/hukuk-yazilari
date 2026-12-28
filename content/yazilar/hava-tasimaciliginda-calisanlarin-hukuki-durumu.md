@@ -69,13 +69,13 @@ Bu yazı hava taşımacılığına özgü sorunlara odaklanır. Deniz taşıma i
 
 4857 sayılı Kanun m. 4/1, Kanunun uygulanmayacağı işleri sayarken (a) bendinde "deniz ve hava taşıma işleri"ni ilk sıraya koyar. Aynı maddenin "Şu kadar ki" ile başlayan ikinci kısmı istisnanın sınırını çizer: (b) bendine göre havacılığın bütün yer tesislerinde yürütülen işler Kanun hükümlerine tabidir. Deniz taşımacılığında kıyı, liman ve iskelelerde gemiden karaya ve karadan gemiye yapılan yükleme ve boşaltma işleri için de aynı yönde bir hüküm bulunur.
 
-İstisna işe göre belirlenir, işyerine göre değil. Bir havayolu şirketinin genel müdürlüğünde, bakım hangarında veya çağrı merkezinde çalışanlar, işveren hava taşımacılığı yapsa bile yer tesislerinde çalıştıkları için İş Kanununa tabidir. Buna karşılık istisnanın konusu "taşıma" işidir. Erzincan Binali Yıldırım Üniversitesi Hukuk Fakültesi Dergisinde yayımlanan çalışmada (Kas Uyumaz, 2025), tarım ilaçlaması yapan uçak pilotunun İş Kanununa tabi olduğu belirtilmektedir. Kanaatimizce bu örnek, hava aracında çalışmanın tek başına yeterli olmadığını, yapılan işin yolcu veya yük taşımacılığı niteliğinde olup olmadığına bakılması gerektiğini gösterir.
+İstisna işe göre belirlenir, işyerine göre değil. Bir havayolu şirketinin genel müdürlüğünde, bakım hangarında veya çağrı merkezinde çalışanlar, işveren hava taşımacılığı yapsa bile yer tesislerinde çalıştıkları için İş Kanununa tabidir. Buna karşılık istisnanın konusu "taşıma" işidir. Kanaatimizce tarım ilaçlaması gibi yolcu veya yük taşıma niteliği taşımayan uçuş faaliyetleri bu istisnanın kapsamında değildir. Kanaatimizce bu örnek, hava aracında çalışmanın tek başına yeterli olmadığını, yapılan işin yolcu veya yük taşımacılığı niteliğinde olup olmadığına bakılması gerektiğini gösterir.
 
 ## Uçuş personeli ve yer personeli ayrımı
 
 Öğretide uçuş personeli kavramı geniş tutulmaktadır. Kas Uyumaz, pilot, hostes, kabin amiri, telsizci ve radar uzmanı gibi uçuş personeline TBK'nın hizmet sözleşmesi hükümlerinin uygulandığını, yer tesislerindeki işlerin ise İş Kanununa tabi olduğunu belirtir. Tekirdağ Namık Kemal Üniversitesi Hukuk Fakültesi Dergisinde yayımlanan çalışmada (Şimşek, 2021) da pilotlar, kabin ekibi ve uçuşta görev yapan diğer personelin istisnaya girdiği, yer tesislerinde yürütülen havacılık işlerinin ise İş Kanunu kapsamında kaldığı ifade edilmektedir.
 
-Uygulamada sorun, hem uçuşta hem yerde görev yapan personelde çıkar. Kas Uyumaz'ın aktardığı bir Yargıtay kararında, kabin amiri olarak çalışan davacının asıl ve esas görevinin kabin amirliği olduğu ve bu nedenle 4857 sayılı Kanun kapsamında çalışan sayılmayacağı belirtilmiştir. Kanaatimizce bu yaklaşımda belirleyici olan, işçinin zaman zaman yaptığı yer görevleri değil, sözleşmeyle üstlendiği asıl iştir.
+Uygulamada sorun, hem uçuşta hem yerde görev yapan personelde çıkar. Kanaatimizce uçuş görevinin yanında dönem dönem başka işler de yapan personelde belirleyici olan, kişinin asıl ve esas görevidir. Bu yaklaşımda önemli olan, işçinin zaman zaman yaptığı yer görevleri değil, sözleşmeyle üstlendiği asıl iştir.
 
 Kanaatimizce sınır olaylarda şu ölçütler birlikte değerlendirilmelidir:
 
