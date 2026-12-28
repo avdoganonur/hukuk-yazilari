@@ -75,7 +75,7 @@ Bu yazı hava taşımacılığına özgü sorunlara odaklanır. Deniz taşıma i
 
 Öğretide uçuş personeli kavramı geniş tutulmaktadır. Kas Uyumaz, pilot, hostes, kabin amiri, telsizci ve radar uzmanı gibi uçuş personeline TBK'nın hizmet sözleşmesi hükümlerinin uygulandığını, yer tesislerindeki işlerin ise İş Kanununa tabi olduğunu belirtir. Tekirdağ Namık Kemal Üniversitesi Hukuk Fakültesi Dergisinde yayımlanan çalışmada (Şimşek, 2021) da pilotlar, kabin ekibi ve uçuşta görev yapan diğer personelin istisnaya girdiği, yer tesislerinde yürütülen havacılık işlerinin ise İş Kanunu kapsamında kaldığı ifade edilmektedir.
 
-Uygulamada sorun, hem uçuşta hem yerde görev yapan personelde çıkar. Kas Uyumaz'ın aktardığı bir Yargıtay kararında, kabin amiri olarak çalışan davacının asıl ve esas görevinin kabin amirliği olduğu ve bu nedenle 4857 sayılı Kanun kapsamında çalışan sayılmayacağı belirtilmiştir. Bu yaklaşımda belirleyici olan, işçinin zaman zaman yaptığı yer görevleri değil, sözleşmeyle üstlendiği asıl iştir.
+Uygulamada sorun, hem uçuşta hem yerde görev yapan personelde çıkar. Kas Uyumaz'ın aktardığı bir Yargıtay kararında, kabin amiri olarak çalışan davacının asıl ve esas görevinin kabin amirliği olduğu ve bu nedenle 4857 sayılı Kanun kapsamında çalışan sayılmayacağı belirtilmiştir. Kanaatimizce bu yaklaşımda belirleyici olan, işçinin zaman zaman yaptığı yer görevleri değil, sözleşmeyle üstlendiği asıl iştir.
 
 Kanaatimizce sınır olaylarda şu ölçütler birlikte değerlendirilmelidir:
 
@@ -126,7 +126,7 @@ Havacılıkta eğitim gideri uyuşmazlıkları sıktır: işveren pilota tip eğ
 
 Havacılığa özgü iki nokta vardır. İlk olarak, eğitim işletici şirketin mevzuat gereği personeline aldırmakla yükümlü olduğu bir eğitimse kanaatimizce bu gider işverenin işletme maliyetidir ve işçiye yüklenemez. Tip eğitimi ise pilota başka bir işverende de kullanabileceği bir yetkinlik kazandırdığından bu ayrımda belirleyici olan, eğitimin işçiye ne ölçüde taşınabilir bir değer kattığıdır. İkinci olarak, eğitim giderinin karşılığı olarak öngörülen bağlılık süresinin uzunluğu, havacılıkta eğitim maliyetinin yüksekliği gerekçesiyle savunulur; kanaatimizce bu durum orantılılık denetimini ortadan kaldırmaz, yalnızca ölçünün belirlenmesinde gözetilir.
 
-Bağlılık süresine eklenen ve gerçek giderden bağımsız götürü bir tutar, TBK m. 420/1 uyarınca yalnız işçi aleyhine ceza koşulu olarak geçersizlik tartışmasına konu olur. İşverenin gideri son ücretten kesmesi ise TBK m. 407/2'deki takas yasağına takılır.
+Bağlılık süresine eklenen ve gerçek giderden bağımsız götürü bir tutar, TBK m. 420/1 uyarınca yalnız işçi aleyhine ceza koşulu olarak geçersizlik tartışmasına konu olur. İşverenin gideri işçinin rızası olmadan son ücretten kesmesi ise TBK m. 407/2'deki takas yasağına takılır.
 
 ## Toplu iş sözleşmesi ve sendikal haklar
 
