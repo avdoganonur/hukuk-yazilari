@@ -165,3 +165,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - sahte-fatura-iddiasiyla-yapilan-vergi-tarhiyatina-karsi-dava (27.12)
 - mesai-sirasinda-kisisel-telefon-kullanimi-nedeniyle-fesih (27.12)
 - is-davalarinda-istinaf-ve-temyiz (27.12)
+- mehir-senedi-ve-mehir-alacagi (28.12)
+- vakif-universitesinde-calisan-ogretim-elemaninin-haklari (28.12)
+- hava-tasimaciliginda-calisanlarin-hukuki-durumu (28.12)
+- perakende-magaza-ve-market-calisanlarinin-haklari (28.12)
+- cagri-merkezi-calisanlarinin-is-hukukundan-dogan-haklari (28.12)
