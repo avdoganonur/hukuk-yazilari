@@ -7,6 +7,7 @@ kisaca:
   - "Bu kişiler 5510 m. 5/b ile yalnız kısa vadeli sigorta kollarına tabidir; staj dönemi emeklilikte başlangıç sayılmaz."
   - "Eğitim amacı geri plana itilip üretimde işçi gibi çalıştırılan kişi bakımından iş sözleşmesinin varlığı ileri sürülebilir."
 tarih: 2026-12-11
+guncelleme: 2026-12-29
 alan: is-hukuku
 dayanak:
   - ad: "3308 sayılı Mesleki Eğitim Kanunu m. 3"
@@ -111,7 +112,7 @@ Kanaatimizce izin verilen saatler dışında, il kurulu kararı bulunmaksızın 
 
 ## İşçi sayılmama kuralı ve gerçekte işçi gibi çalıştırma
 
-4857 sayılı İş Kanunu m. 4/1-(f) uyarınca Kanun, iş sağlığı ve güvenliği hükümleri saklı kalmak üzere çıraklar hakkında uygulanmaz. İşletmede meslek eğitimi gören öğrenci ve stajyer ise maddede ayrıca sayılmaz; ancak bunlar da iş sözleşmesine değil meslekî eğitim sözleşmesine veya staj protokolüne dayanan, eğitim amaçlı bir ilişki içindedir. Öğretide bu kişiler işçi değil, "işçi benzeri" kişiler olarak nitelendirilmektedir. Buna karşılık 6331 sayılı İş Sağlığı ve Güvenliği Kanunu m. 2, Kanunun çırak ve stajyerler dahil tüm çalışanlara uygulandığını açıkça belirtir.
+4857 sayılı İş Kanunu m. 4/1-(f) uyarınca Kanun çıraklar hakkında uygulanmaz; iş sağlığı ve güvenliği yönünden çıraklar 6331 sayılı Kanun kapsamındadır. İşletmede meslek eğitimi gören öğrenci ve stajyer ise maddede ayrıca sayılmaz; ancak bunlar da iş sözleşmesine değil meslekî eğitim sözleşmesine veya staj protokolüne dayanan, eğitim amaçlı bir ilişki içindedir. Öğretide bu kişiler işçi değil, "işçi benzeri" kişiler olarak nitelendirilmektedir. Buna karşılık 6331 sayılı İş Sağlığı ve Güvenliği Kanunu m. 2, Kanunun çırak ve stajyerler dahil tüm çalışanlara uygulandığını açıkça belirtir.
 
 İşçi sayılmama kuralı ilişkinin gerçekten eğitim ilişkisi olmasına bağlıdır. TBK m. 19/1'e göre bir sözleşmenin türünün ve içeriğinin belirlenmesinde, tarafların yanlışlıkla veya gerçek amaçlarını gizlemek için kullandıkları sözcüklere bakılmaksızın gerçek ve ortak iradeleri esas alınır. Öğretide, çıraklık sözleşmesi adı altında işgücünden yararlanılmasının muvazaalı bir uygulama olduğu ve bu durumda kişinin işçi sayılıp iş mevzuatının uygulanabileceği belirtilmektedir (Aykaç ve Metin, AHBVÜ İİBF Dergisi 2025).
 
