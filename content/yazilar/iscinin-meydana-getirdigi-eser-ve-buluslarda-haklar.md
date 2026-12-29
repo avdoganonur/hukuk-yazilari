@@ -51,7 +51,9 @@ dayanak:
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 443"
     not: "Sözleşmenin sona ermesinde geri verme yükümlülüğü"
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 444"
-    not: "Sözleşme sonrası rekabet yasağı"
+    not: "Sözleşme sonrası rekabet yasağı; yazılı şekil"
+  - ad: "6098 sayılı Türk Borçlar Kanunu m. 445"
+    not: "Rekabet yasağının yer, zaman ve iş türü bakımından sınırlandırılması"
   - ad: "7036 sayılı İş Mahkemeleri Kanunu m. 5"
     not: "İş mahkemelerinin görevi"
     baglanti: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7036&MevzuatTur=1&MevzuatTertip=5"
@@ -81,7 +83,7 @@ m. 18/2'nin uygulanması için üç unsur birlikte aranır:
 - Eser işçinin "işlerini görürken" meydana getirilmiş olmalıdır. Kanaatimizce burada belirleyici olan mesai saati ya da işyeri değil, eserin işçinin görev tanımıyla ve işverenin verdiği işle bağlantısıdır.
 - Özel sözleşmeden veya işin mahiyetinden aksi anlaşılmamalıdır.
 
-İşin mahiyeti istisnası, hükmün en çok tartışılan kısmıdır. Ankara Üniversitesi Hukuk Fakültesi Dergisinde yayımlanan bir incelemede, öğretide bu istisnanın, işçinin işverenin talimatlarına bağlı kalmadan kendi bağımsız fikrini ifade ettiği durumları kapsayacak biçimde yorumlandığı aktarılmaktadır. Bir gazetede imzalı köşe yazısı yazan muhabirle haber metni derleyen editör arasındaki fark bu yorumla açıklanır.
+İşin mahiyeti istisnası, hükmün en çok tartışılan kısmıdır. Kanaatimizce bu istisna, özellikle işçinin işverenin talimatlarına bağlı kalmadan kendi bağımsız fikrini ifade ettiği durumlarda devreye girer. Bir gazetede imzalı köşe yazısı yazan muhabirle haber metni derleyen editör arasındaki fark kanaatimizce bu yorumla açıklanabilir.
 
 ## Bilgisayar programları ve yazılım geliştiren işçi
 
@@ -117,7 +119,7 @@ Serbest buluşta da çalışanın yükümlülüğü tamamen ortadan kalkmaz. SMK
 
 FSEK m. 18/2'de işçiye ayrıca bir bedel ödenmesini öngören bir hüküm yoktur; işçinin emeğinin karşılığı ücrettir. SMK ise farklıdır: işveren tam hak talep ettiğinde çalışan makul bir bedel isteme hakkı kazanır; kısmi hak talebinde bedel hakkı, işverenin buluşu kullanmasıyla doğar (SMK m. 115). Bedel belirlenirken buluşun ekonomik açıdan değerlendirilebilirliği, çalışanın işletmedeki görevi ve işletmenin buluşun gerçekleştirilmesindeki payı dikkate alınır.
 
-Ayrıntılar 29.09.2017 tarihli Resmî Gazete'de yayımlanan Çalışan Buluşlarına, Yükseköğretim Kurumlarında Gerçekleştirilen Buluşlara ve Kamu Destekli Projelerde Ortaya Çıkan Buluşlara Dair Yönetmelikte düzenlenmiştir. Yönetmeliğin 24. maddesine göre taraflar bedelin miktarı ve ödeme şekli üzerinde yönetmelikte öngörülen iki aylık süre içinde anlaşamazsa uyuşmazlık tahkim yoluyla çözülür; taraflar tahkimden önce arabuluculuğa da başvurabilir. Hacettepe Hukuk Fakültesi Dergisinde yayımlanan bir makalede bu yol zorunlu tahkim olarak nitelendirilmektedir. Tahkim yalnız bedel ve ödeme şekline ilişkindir; buluşun hizmet buluşu olup olmadığı ya da kime ait olduğu tartışması kanaatimizce bu kapsamın dışında kalır.
+Ayrıntılar 29.09.2017 tarihli Resmî Gazete'de yayımlanan Çalışan Buluşlarına, Yükseköğretim Kurumlarında Gerçekleştirilen Buluşlara ve Kamu Destekli Projelerde Ortaya Çıkan Buluşlara Dair Yönetmelikte düzenlenmiştir. Yönetmeliğin 24. maddesine göre taraflar bedelin miktarı ve ödeme şekli üzerinde yönetmelikte öngörülen iki aylık süre içinde anlaşamazsa uyuşmazlık tahkim yoluyla çözülür; taraflar tahkimden önce arabuluculuğa da başvurabilir. Hükmün "tahkim yoluyla çözülür" lafzı karşısında kanaatimizce bu yol zorunlu tahkim niteliğindedir. m. 24/1'deki tahkim bedelin miktarı ve ödeme şekline ilişkindir; buluşun hizmet buluşu olup olmadığı ya da kime ait olduğu tartışması kanaatimizce bu kapsamın dışında kalır.
 
 Sözleşme serbestisi de sınırlıdır. SMK m. 117'ye göre işveren, çalışan aleyhine bu hükümlere aykırı düzenleme yapamaz; hakkaniyete önemli ölçüde aykırı sözleşmeler geçersizdir. Sözleşmenin ya da bedelin hakkaniyete aykırılığına ilişkin itiraz, iş sözleşmesinin bitiminden itibaren en geç altı ay içinde yazılı olarak yapılmalıdır. İş sözleşmesine konan "işçinin tüm buluşları bedelsiz olarak işverene aittir" kaydı bu nedenle bedel hakkını ortadan kaldırmaz.
 
@@ -129,7 +131,7 @@ Pek çok iş sözleşmesinde "işçinin çalıştığı süre içinde meydana ge
 
 m. 18/2 kapsamındaki eserler için işverenin yetkisi zaten kanundan doğar; kayıt ancak teyit işlevi görür. Görev alanı dışında kalan eserlerde ise işverenin hakkı ancak bir devir sözleşmesine dayanabilir. FSEK m. 52, mali haklara ilişkin sözleşme ve tasarrufların yazılı olmasını ve konusu olan hakların ayrı ayrı gösterilmesini şart koşar. Kanaatimizce hakları tek tek saymayan, "her türlü fikri hak" gibi genel bir kayıt bu şartı karşılamakta zorlanır. Buluşlarda ise yukarıda belirtildiği gibi SMK m. 117 çalışan aleyhine düzenlemeye izin vermez.
 
-Fikri hak kaydı ile rekabet yasağı karıştırılmamalıdır. Fikri hak kaydı işçinin geçmişte meydana getirdiği ürünün kime ait olduğunu belirler. TBK m. 444'teki rekabet yasağı ise işçinin sözleşme sona erdikten sonraki faaliyetini sınırlar ve yazılı olma, yer, zaman ve iş türü bakımından sınırlı olma gibi kendi geçerlilik şartlarına tabidir. Geçerli bir rekabet yasağı bulunmasa bile işçi, işverene ait kaynak kodu ya da teknik dokümanı yeni işinde kullanamaz; bunun dayanağı rekabet yasağı değil, işverenin FSEK'ten doğan hakları ve TBK m. 396'daki sır saklama borcudur.
+Fikri hak kaydı ile rekabet yasağı karıştırılmamalıdır. Fikri hak kaydı işçinin geçmişte meydana getirdiği ürünün kime ait olduğunu belirler. TBK m. 444 ve 445'teki rekabet yasağı ise işçinin sözleşme sona erdikten sonraki faaliyetini sınırlar ve yazılı olma (m. 444), yer, zaman ve iş türü bakımından sınırlı olma (m. 445) gibi kendi geçerlilik şartlarına tabidir. Geçerli bir rekabet yasağı bulunmasa bile işçi, işverene ait kaynak kodu ya da teknik dokümanı yeni işinde kullanamaz; bunun dayanağı rekabet yasağı değil, işverenin FSEK'ten doğan hakları ve TBK m. 396/4'teki sır saklama borcudur.
 
 İşten ayrılırken kaynak kod, tasarım dosyası ya da müşteri dokümanı götürülmesi ayrıca TBK hükümlerine aykırıdır. TBK m. 397'ye göre işçi, hizmetin ifasından dolayı elde ettiği şeyleri derhâl işverene teslim etmekle yükümlüdür. TBK m. 443'e göre sözleşme sona erdiğinde taraflardan her biri, hizmetle ilişkili olarak diğerinden aldığı şeyleri geri vermekle yükümlüdür. Kişisel bir depoya ya da buluta kopyalanan kod da kanaatimizce bu yükümlülüğün konusudur; çünkü teslim edilecek olan fiziksel taşıyıcı değil, işverene ait içeriktir. Aynı eylem haksız rekabet yönünden ayrıca değerlendirilebilir; o yol [haksız rekabet davası yazısında](/yazilar/haksiz-rekabet-davasi/) anlatılmıştır.
 
@@ -137,16 +139,16 @@ Fikri hak kaydı ile rekabet yasağı karıştırılmamalıdır. Fikri hak kayd�
 
 ## Usul
 
-Görevli mahkeme, talebin dayanağına göre belirlenir. FSEK m. 76, bu Kanuna dayanan hukuk ve ceza davalarında SMK m. 156/1'de belirtilen mahkemeleri görevli kılar. SMK m. 156'ya göre bu davalarda fikri ve sınai haklar hukuk mahkemesi görevlidir; bu mahkemenin bulunmadığı yerlerde asliye hukuk mahkemesi bakar. Eserin ya da buluşun kime ait olduğunun tespiti, işçinin işverene ait kodu kullanmasının men'i ve buna bağlı tazminat talepleri bu görev kapsamındadır. Hizmet buluşuna ilişkin patent başvurusunun işverene bildirim yapılmadan çalışan tarafından yapılması hâlinde Yönetmelik, SMK m. 110 ve m. 111'e göre dava açılabileceğini belirtir.
+Görevli mahkeme, talebin dayanağına göre belirlenir. FSEK m. 76, bu Kanunun düzenlediği hukuki ilişkilerden doğan dava ve işler ile bu Kanundan kaynaklanan ceza davalarında SMK m. 156/1'de belirtilen mahkemeleri görevli kılar. SMK m. 156'ya göre bu davalarda fikri ve sınai haklar hukuk mahkemesi görevlidir; bu mahkemenin bulunmadığı yerlerde asliye hukuk mahkemesi bakar. Eserin ya da buluşun kime ait olduğunun tespiti, işçinin işverene ait kodu kullanmasının men'i ve buna bağlı tazminat talepleri bu görev kapsamındadır. Hizmet buluşuna ilişkin patent başvurusunun işverene bildirim yapılmadan çalışan tarafından yapılması hâlinde Yönetmelik, SMK m. 110 ve m. 111'e göre dava açılabileceğini belirtir.
 
-7036 sayılı İş Mahkemeleri Kanunu m. 5 ise iş ilişkisi nedeniyle sözleşmeden veya kanundan doğan hukuk uyuşmazlıklarını iş mahkemesine bırakır. Ücret, fazla çalışma, fesih ve fesihten doğan tazminat talepleri iş mahkemesinde kalır. Anadolu Üniversitesi Hukuk Fakültesi Dergisinde yayımlanan bir incelemede, eser sözleşmesinden doğan salt bedel alacaklarında fikri ve sınai haklar mahkemesinin görevli olmadığının Yargıtay uygulamasında kabul edildiği aktarılmaktadır. Kanaatimizce aynı mantıkla, FSEK veya SMK'ya dayanmayan, yalnız iş sözleşmesinden kaynaklanan ek ücret ya da prim talebi iş mahkemesinde görülmeli; SMK'daki makul bedel ise kanundan doğduğu ve önce tahkim yoluna tabi olduğu için ayrı değerlendirilmelidir. Aynı olaydan doğan iki tür talebin aynı dilekçede birleştirilmesi kanaatimizce görev itirazına açık bir dosya yaratır.
+7036 sayılı İş Mahkemeleri Kanunu m. 5/1-a ise işçi ile işveren arasında iş ilişkisi nedeniyle sözleşmeden veya kanundan doğan her türlü hukuk uyuşmazlığını iş mahkemesine bırakır. Ücret, fazla çalışma, fesih ve fesihten doğan tazminat talepleri iş mahkemesinde kalır. Kanaatimizce FSEK veya SMK'ya dayanmayan, yalnız iş sözleşmesinden kaynaklanan ek ücret ya da prim talebi de iş mahkemesinde görülmelidir. SMK'daki makul bedel ise önce Yönetmelik m. 24'teki tahkim yoluna tabi olduğundan ayrı değerlendirilmelidir; hem SMK'dan hem iş ilişkisinden doğan bu tür bir talebin tahkim dışında kalan yönünde iş mahkemesi ile fikri ve sınai haklar mahkemesinden hangisinin görevli olduğu tartışmaya açıktır. Aynı olaydan doğan iki tür talebin aynı dilekçede birleştirilmesi kanaatimizce görev itirazına açık bir dosya yaratır.
 
 Diğer usul noktaları şunlardır:
 
 - İş mahkemesinin görevine giren işçi ve işveren alacaklarında dava açılmadan önce arabulucuya başvurulması dava şartıdır; ayrıntı [zorunlu arabuluculuk yazısındadır](/yazilar/iscilik-alacaklarinda-zorunlu-arabuluculuk/).
 - SMK m. 156, hak sahibinin üçüncü kişilere karşı açacağı davalarda davacının yerleşim yeri ile hukuka aykırı fiilin işlendiği veya etkilerinin görüldüğü yer mahkemesini yetkili kılar.
 - Kaynak kodun kopyalandığı ya da rakip üründe kullanıldığı şüphesinde, delillerin kaybolmaması için delil tespiti ve [ihtiyati tedbir](/yazilar/ihtiyati-tedbir/) yolları dava açılmadan önce değerlendirilmelidir.
-- Bedel uyuşmazlığında tahkime gitmeden doğrudan dava açılırsa karşı taraf tahkim itirazında bulunabilir.
+- Bedel uyuşmazlığında tahkime gitmeden doğrudan dava açılırsa kanaatimizce karşı taraf tahkim itirazında bulunabilir.
 
 ## Dilekçede ve dosyada dikkat edilecekler
 
