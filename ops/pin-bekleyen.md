@@ -170,3 +170,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - hava-tasimaciliginda-calisanlarin-hukuki-durumu (28.12)
 - perakende-magaza-ve-market-calisanlarinin-haklari (28.12)
 - cagri-merkezi-calisanlarinin-is-hukukundan-dogan-haklari (28.12)
+- restoran-ve-kafe-calisanlarinin-haklari (29.12)
+- iscinin-meydana-getirdigi-eser-ve-buluslarda-haklar (29.12)
+- kiracinin-olumu-halinde-kira-sozlesmesinin-durumu (29.12)
+- kuafor-ve-guzellik-salonu-calisanlarinin-haklari (29.12)
+- eczane-calisanlarinin-is-hukukundan-dogan-haklari (29.12)

@@ -36,3 +36,4 @@ Başlık kurumsal ve genel: konuyu adlandırır ("Yayım Sözleşmesinde Yazar v
 ## Notlar
 - Daldaki eski build.py 900–1.200 kelime uyarısı verir; origin/main build.py 21.10.2026 sonrası yazılarda 1.500–2.800 (1.300–3.200 tolerans) kullanır. Uyarı önemsizdir.
 - İç bağlantı kontrolü origin/main'e göre yapılır (çalışma ağacı eksik olabilir).
+- 3308 m. 16/2 ve 16/4 (çırağın ilk kalfalık sınavına girme zorunluluğu, ikinci sınavla sona erme, prim kesilmesi) 7180 s.K. m. 6 ile yürürlükten kaldırıldı (RG 05.07.2019/30822). 4857 m. 4/1-(f)'deki 'iş sağlığı ve güvenliği hükümleri saklı kalmak üzere' ibaresi 6331 m. 37 ile çıkarıldı; çıraklar İSG yönünden 6331 kapsamında. (29.12.2026 denetimi)
