@@ -175,3 +175,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - kiracinin-olumu-halinde-kira-sozlesmesinin-durumu (29.12)
 - kuafor-ve-guzellik-salonu-calisanlarinin-haklari (29.12)
 - eczane-calisanlarinin-is-hukukundan-dogan-haklari (29.12)
+- spor-salonu-ve-fitness-antrenorlerinin-haklari (30.12)
+- lojistik-depo-ve-dagitim-merkezi-calisanlarinin-haklari (30.12)
+- tekstil-ve-konfeksiyon-atolyesi-iscilerinin-haklari (30.12)
+- emlak-danismaninin-hukuki-durumu-ve-prim-alacagi (30.12)
+- isletmelerde-kaygan-zemin-ve-dusme-kazasinda-tazminat (30.12)
