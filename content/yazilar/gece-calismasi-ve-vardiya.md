@@ -6,6 +6,7 @@ kisaca:
   - "Turizm, özel güvenlik, sağlık hizmeti ve sayılan petrol işlerinde işçinin yazılı onayıyla bu süre aşılabilir."
   - "Postası değiştirilecek işçi, kesintisiz en az on bir saat dinlendirilmeden diğer postada çalıştırılamaz."
 tarih: 2026-10-17
+guncelleme: 2026-12-31
 alan: is-hukuku
 dayanak:
   - ad: "4857 sayılı İş Kanunu m. 69"
@@ -32,7 +33,7 @@ Fabrikada, hastanede, otelde ya da güvenlik kulübesinde pek çok kişi gecenin
 
 ## Kanuna göre gece hangi saatleri kapsar
 
-İş Kanunu'nun 69. maddesine göre çalışma hayatında gece, en geç saat 20.00'de başlayıp en erken saat 06.00'ya kadar süren ve her hâlde en fazla on bir saat olan dönemdir. Yani bir işyerinde gece 20.00'de başlayabilir, ama daha geç de başlayabilir; önemli olan, bu dönemin on bir saati aşmamasıdır. Kanun, işin niteliğine ya da bölgenin özelliklerine göre gece döneminin başlangıç ve bitişinin yönetmelikle ayarlanabileceğini de kabul eder.
+İş Kanunu'nun 69. maddesine göre çalışma hayatında gece, en geç saat 20.00'de başlayıp en erken saat 06.00'ya kadar süren ve her hâlde en fazla on bir saat olan dönemdir. Buna göre gece dönemi 20.00'den daha geç başlatılamaz ve 06.00'dan önce bitirilemez; daha erken başlayabilir ya da daha geç bitebilir, ancak her hâlde on bir saati aşamaz. Kanun, işin niteliğine ya da bölgenin özelliklerine göre gece döneminin başlangıç ve bitişinin yönetmelikle ayarlanabileceğini de kabul eder.
 
 Bir postanın gece çalışması sayılması için bütün saatlerin gece döneminde geçmesi gerekmez. Postalar hâlinde çalışmaya ilişkin yönetmelik, çalışma süresinin yarısından çoğu gece dönemine denk gelen postayı gece postası sayar. Örneğin 16.00 ile 24.00 arasındaki bir posta, gecenin 20.00'de başladığı bir işyerinde gece postası sayılmaz; 22.00 ile 06.00 arasındaki posta ise sayılır.
 
