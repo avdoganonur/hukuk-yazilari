@@ -180,3 +180,8 @@ Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metr
 - tekstil-ve-konfeksiyon-atolyesi-iscilerinin-haklari (30.12)
 - emlak-danismaninin-hukuki-durumu-ve-prim-alacagi (30.12)
 - isletmelerde-kaygan-zemin-ve-dusme-kazasinda-tazminat (30.12)
+- akaryakit-istasyonu-calisanlarinin-haklari (31.12)
+- yazilim-ve-bilisim-sektoru-calisanlarinin-haklari (31.12)
+- firin-ve-pastane-iscilerinin-haklari (31.12)
+- temizlik-sirketi-iscilerinin-haklari (31.12)
+- arac-onariminda-ayipli-is-ve-servisin-sorumlulugu (31.12)
