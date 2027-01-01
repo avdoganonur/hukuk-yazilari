@@ -1,27 +1,7 @@
 # Pinterest'e planlanamayan yazılar (Metricool bağlantısı kapalıyken)
 
-Son planlanan pin: 30.12.2026 11:00 (ihaleyle-alinan-tasinmazin-tahliyesi). Metricool ÜCRETSİZ planda (Onur 30.11.2026: "şimdilik eskisinde devam"): ayda en çok 20 planlı gönderi. Her ay başında o ayın 20 hakkını aşağıdaki sıradan, 11:00'de yaklaşık 1,5 günde bir dağıtarak planla; planlanan satırı sil. Kasım'da 1, Aralık'ta 20 hak kullanıldı; sıradaki boş ay Ocak 2027.
+Son planlanan pin: 30.01.2027 11:00 (rusvet-sucu). Metricool ÜCRETSİZ planda (Onur 30.11.2026: "şimdilik eskisinde devam"): ayda en çok 20 planlı gönderi. Her ay başında o ayın 20 hakkını aşağıdaki sıradan, 11:00'de yaklaşık 1,5 günde bir dağıtarak planla; planlanan satırı sil. Kasım'da 1, Aralık'ta 20, Ocak 2027'de 20 hak kullanıldı (01.01.2027'de planlandı); sıradaki boş ay Şubat 2027.
 
-- ruhsatsiz-silah-bulundurma-ve-tasima-sucu (13.11)
-- idarenin-kamu-gorevlisine-rucu-davasi (14.11)
-- sozlesme-gorusmelerinde-kusur-sorumlulugu (14.11)
-- zimmet-sucu (15.11)
-- ucretsiz-izin-uygulamasi-ve-iscinin-haklari (15.11)
-- markanin-hukumsuzlugu-ve-iptali (16.11)
-- vergi-incelemesinde-izaha-davet (16.11)
-- tapu-siciline-guven-ve-iyiniyetli-ucuncu-kisi (17.11)
-- bosanmada-aile-konutunun-kullanim-hakki (17.11)
-- fesihte-savunma-alinmasi-ve-gecerli-neden (18.11)
-- eser-sozlesmesinde-is-sahibinin-fesih-hakki (18.11)
-- satim-sozlesmesinde-saticinin-zapttan-sorumlulugu (19.11)
-- iddianamenin-iadesi-ve-kovusturma-evresine-gecis (19.11)
-- hacizde-yediemin-ve-muhafaza-tedbirleri (20.11)
-- idari-yargida-istinaf-ve-temyiz (20.11)
-- bagli-kredi-sozlesmesinde-kredi-verenin-sorumlulugu (21.11)
-- bosanmada-ortak-velayet (21.11)
-- kat-malikinin-mulkiyetin-devrine-zorlanmasi (22.11)
-- performans-dusuklugu-nedeniyle-fesih (22.11)
-- rusvet-sucu (23.11)
 - ifa-imkansizligi-ve-borcun-sona-ermesi (23.11)
 - vergi-kacakciligi-suclari (24.11)
 - hukuk-davasinda-tanik-delili (24.11)
