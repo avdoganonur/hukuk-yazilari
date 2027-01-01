@@ -165,3 +165,8 @@ Son planlanan pin: 30.01.2027 11:00 (rusvet-sucu). Metricool ÜCRETSİZ planda (
 - firin-ve-pastane-iscilerinin-haklari (31.12)
 - temizlik-sirketi-iscilerinin-haklari (31.12)
 - arac-onariminda-ayipli-is-ve-servisin-sorumlulugu (31.12)
+- oto-servis-ve-tamirhane-calisanlarinin-haklari (01.01)
+- dizi-film-ve-reklam-seti-calisanlarinin-haklari (01.01)
+- dis-hekimi-muayenehanesi-ve-poliklinik-calisanlarinin-haklari (01.01)
+- santiye-sefi-ve-insaat-muhendislerinin-haklari (01.01)
+- kdv-iadesi-ve-iade-talebinin-reddine-karsi-dava (01.01)
