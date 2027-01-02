@@ -7,7 +7,7 @@ kisaca:
   - "Bireyler arası satışta gizli ayıp anlaşılır anlaşılmaz satıcıya bildirilmelidir; ağır kusurlu satıcı sorumsuzluk kaydına dayanamaz."
   - "Tüketici mahkemesinde dava açmadan önce arabulucuya başvuru dava şartıdır; hakem heyetinin görev alanındaki uyuşmazlıklar bunun dışındadır."
 tarih: 2026-10-19
-guncelleme: 2026-12-02
+guncelleme: 2027-01-02
 alan: borclar-hukuku
 dayanak:
   - ad: "6098 sayılı Türk Borçlar Kanunu m. 36"
@@ -112,7 +112,7 @@ Zamanaşımı m. 12'de düzenlenir. Kanunda veya sözleşmede daha uzun süre be
 
 ## Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelik: yetki belgesi ve ekspertiz raporu
 
-13.02.2018 tarihli İkinci El Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelik yürürlükten kaldırılmıştır. Yerine 27.08.2024 tarihli ve 32645 sayılı Resmî Gazete'de yayımlanan Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelik geçmiştir (m. 32). Mevzuattaki eski yönetmeliğe yapılan atıflar yeni yönetmeliğe yapılmış sayılır. Yönetmelikte en son 29.04.2026 tarihli Resmî Gazete'de değişiklik yapılmıştır; dosyada güncel metinden çalışılmalıdır.
+13.02.2018 tarihli İkinci El Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelik yürürlükten kaldırılmıştır. Yerine 27.08.2024 tarihli ve 32645 sayılı Resmî Gazete'de yayımlanan Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelik geçmiştir (m. 32). Mevzuattaki eski yönetmeliğe yapılan atıflar yeni yönetmeliğe yapılmış sayılır. Yönetmelik yürürlüğe girdikten sonra birkaç kez değiştirilmiştir; dosyada güncel metinden çalışılmalıdır.
 
 Yetki belgesi bakımından m. 5/1 açıktır: yetki belgesi olmadan ticari faaliyet kapsamında ikinci el motorlu kara taşıtı pazarlama veya satışı yapılamaz. Kanaatimizce yetki belgesinin bulunmaması satışın özel hukuk bakımından geçerliliğini etkilemez; ancak satıcının ticari faaliyet yürüttüğünü ve tüketici rejiminin uygulanacağını gösteren olgulardan biridir.
 
