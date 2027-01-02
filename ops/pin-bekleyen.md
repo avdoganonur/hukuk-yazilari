@@ -170,3 +170,8 @@ Son planlanan pin: 30.01.2027 11:00 (rusvet-sucu). Metricool ÜCRETSİZ planda (
 - dis-hekimi-muayenehanesi-ve-poliklinik-calisanlarinin-haklari (01.01)
 - santiye-sefi-ve-insaat-muhendislerinin-haklari (01.01)
 - kdv-iadesi-ve-iade-talebinin-reddine-karsi-dava (01.01)
+- huzurevi-ve-bakim-merkezi-calisanlarinin-haklari (02.01)
+- ozel-kurs-ve-rehabilitasyon-merkezi-ogretmenlerinin-haklari (02.01)
+- veteriner-klinigi-ve-pet-sektoru-calisanlarinin-haklari (02.01)
+- mermer-ve-tas-ocagi-iscilerinin-haklari (02.01)
+- hatali-oto-ekspertiz-raporu-ve-ekspertiz-firmasinin-sorumlulugu (02.01)
